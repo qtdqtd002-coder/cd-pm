@@ -1355,43 +1355,43 @@
 "msg": "CD-0273 마감 — 90-close · stage 마감"
 }
 ],
-"dirtyCount": 330,
+"dirtyCount": 441,
 "dirty": [
 {
-"file": "art-lab/legend-std/rig_sd_cut/before_after_seina_durgan_eleanor.mp4",
-"at": "2026-11-29 01:41"
+"file": "art-lab/legend-std/elf_seina/seina_attack_skill_fx.mp4",
+"at": "2026-11-29 08:47"
 },
 {
-"file": "art-lab/legend-std/rig_sd_cut/sd_vs_rig_3legends.jpg",
-"at": "2026-11-29 01:27"
+"file": "studio/orders/CD-0281-뽑기-박스-쿠지-잔여-확률-표기/_shots/kuji_board_drawn_1080x2400.png",
+"at": "2026-11-29 08:46"
 },
 {
-"file": "art-lab/legend-std/beast_nadia/nadia_attack_skill_fx.mp4",
-"at": "2026-11-29 01:00"
+"file": "studio/orders/CD-0281-뽑기-박스-쿠지-잔여-확률-표기/_shots/kuji_board_drawn_1080x1920.png",
+"at": "2026-11-29 08:46"
 },
 {
-"file": "art-lab/legend-std/beast_nadia/legs_tail_fixed.png",
-"at": "2026-11-29 00:57"
+"file": "studio/orders/CD-0281-뽑기-박스-쿠지-잔여-확률-표기/_shots/kuji_board_after_1080x2400.png",
+"at": "2026-11-29 08:46"
 },
 {
-"file": "art-lab/legend-std/beast_nadia/shoulder_fixed.png",
-"at": "2026-11-29 00:46"
+"file": "studio/orders/CD-0281-뽑기-박스-쿠지-잔여-확률-표기/_shots/kuji_board_after.png",
+"at": "2026-11-29 08:46"
 },
 {
-"file": "art-lab/legend-std/beast_nadia/skeleton_keep.json",
-"at": "2026-11-29 00:32"
+"file": "studio/orders/CD-0281-뽑기-박스-쿠지-잔여-확률-표기/_shots/kuji_board_2_1080x2400.png",
+"at": "2026-11-29 08:46"
 },
 {
-"file": "art-lab/legend-std/beast_nadia/arm_fixed_frames.png",
-"at": "2026-11-29 00:17"
+"file": "studio/orders/CD-0281-뽑기-박스-쿠지-잔여-확률-표기/_shots/kuji_board_2.png",
+"at": "2026-11-29 08:46"
 },
 {
-"file": "art-lab/legend-std/beast_nadia/sheet_skill.png",
-"at": "2026-11-29 00:14"
+"file": "studio/orders/CD-0281-뽑기-박스-쿠지-잔여-확률-표기/_shots/kuji_board_1080x2400.png",
+"at": "2026-11-29 08:46"
 }
 ],
-"lastEdit": "2026-11-29 01:41",
-"lastEditTs": 1795884098.5894125,
+"lastEdit": "2026-11-29 08:47",
+"lastEditTs": 1795909641.8384752,
 "lastCommitTs": 1795886136,
 "unpushed": 0,
 "notInMain": 0,
@@ -1402,9 +1402,15 @@
 "lane": "cd-226",
 "session": "",
 "owns": "",
-"order": "CD-0225",
-"head": "4c29271",
+"order": "CD-0226",
+"head": "1d4fed4",
 "commits": [
+{
+"sha": "1d4fed47",
+"at": "2026-11-29 08:26",
+"ts": 1795908392,
+"msg": "CD-0226 주문·기획서·결정 0272 + 빠른 참가 두 번째 보기 최소 3초(Data coopMatch.openDelayMinSeconds 3 · max 5 · 칸 설명·검사·시험)"
+},
 {
 "sha": "4c29271d",
 "at": "2026-11-29 01:08",
@@ -1434,22 +1440,49 @@
 "at": "2026-11-29 00:55",
 "ts": 1795881331,
 "msg": "Merge remote-tracking branch 'origin/main' into cd-225"
-},
-{
-"sha": "6616d8fa",
-"at": "2026-11-29 00:55",
-"ts": 1795881325,
-"msg": "CD-0225 Unity 차례 — EditMode 74/74 · 캡처(찾는 창 글자색·고리 고침) · 개발 빌드 세 장면 통과(같은 난이도 잡힘·해시 같음 / 다른 난이도 60초 timeout / 동시 경합 방장 1) · CoopSession 고침(조회가 로그인 다시 부름·연결 실패 뒤 세션 남음) · .meta"
 }
 ],
-"dirtyCount": 0,
-"dirty": [],
-"lastEdit": "",
-"lastEditTs": 0,
-"lastCommitTs": 1795882086,
-"unpushed": 0,
-"notInMain": 0,
-"today": 18
+"dirtyCount": 15,
+"dirty": [
+{
+"file": "studio/orders/CD-0226-멀티-개발-H-협동-맵-바닥-그림-사막-오아시스-성채-/22-art.md",
+"at": "2026-11-29 08:37"
+},
+{
+"file": "studio/orders/CD-0226-멀티-개발-H-협동-맵-바닥-그림-사막-오아시스-성채-/review/compare.jpg",
+"at": "2026-11-29 08:35"
+},
+{
+"file": "studio/orders/CD-0226-멀티-개발-H-협동-맵-바닥-그림-사막-오아시스-성채-/review/mock_guest_d.jpg",
+"at": "2026-11-29 08:34"
+},
+{
+"file": "studio/orders/CD-0226-멀티-개발-H-협동-맵-바닥-그림-사막-오아시스-성채-/review/mock_host_d.jpg",
+"at": "2026-11-29 08:34"
+},
+{
+"file": "studio/orders/CD-0226-멀티-개발-H-협동-맵-바닥-그림-사막-오아시스-성채-/review/grid_d.jpg",
+"at": "2026-11-29 08:34"
+},
+{
+"file": "studio/orders/CD-0226-멀티-개발-H-협동-맵-바닥-그림-사막-오아시스-성채-/review/sian_board_d.png",
+"at": "2026-11-29 08:34"
+},
+{
+"file": "studio/codex-usage.jsonl",
+"at": "2026-11-29 08:34"
+},
+{
+"file": "art/tools/map_gen.py",
+"at": "2026-11-29 08:33"
+}
+],
+"lastEdit": "2026-11-29 08:37",
+"lastEditTs": 1795909073.0005834,
+"lastCommitTs": 1795908392,
+"unpushed": 1,
+"notInMain": 1,
+"today": 19
 },
 {
 "branch": "cd-260",
@@ -1457,8 +1490,14 @@
 "session": "",
 "owns": "",
 "order": "CD-0260",
-"head": "efce700",
+"head": "a4b5a51",
 "commits": [
+{
+"sha": "a4b5a51f",
+"at": "2026-11-29 08:45",
+"ts": 1795909515,
+"msg": "CD-0285 세이나 단검 → 일러스트의 단도(SD 는 단검만 오려 붙임·키 포즈 4 다시, Codex 6) · 두르간 걷기: 무릎 보호대 치마 앞·어깨·주먹 밑 이음매 채움·망치는 걸음마다 작게 출렁(--track-scale)·보폭 0.65"
+},
 {
 "sha": "efce700f",
 "at": "2026-11-29 01:41",
@@ -1488,36 +1527,56 @@
 "at": "2026-11-29 00:39",
 "ts": 1795880375,
 "msg": "CD-0260 나디아 리그 — 상체+두 팔 가드를 SD 그대로 한 층으로(부품 팔이 SD 와 달라 앞뒤가 어긋나던 것)"
-},
-{
-"sha": "618b8861",
-"at": "2026-11-29 00:21",
-"ts": 1795879288,
-"msg": "Merge remote-tracking branch 'origin/main' into cd-260"
 }
 ],
-"dirtyCount": 1,
+"dirtyCount": 3,
 "dirty": [
+{
+"file": "UnityProject/Assets/_Game/Resources/Rigs/legend_dwarf_durgan_old.png",
+"at": "2026-11-29 08:47"
+},
+{
+"file": "UnityProject/Assets/_Game/Resources/Rigs/legend_dwarf_durgan_old.json",
+"at": "2026-11-29 08:47"
+},
 {
 "file": "studio/checks.json",
 "at": "2026-11-29 01:45"
 }
 ],
-"lastEdit": "2026-11-29 01:45",
-"lastEditTs": 1795884318.2102008,
-"lastCommitTs": 1795884119,
-"unpushed": 15,
-"notInMain": 15,
-"today": 15
+"lastEdit": "2026-11-29 08:47",
+"lastEditTs": 1795909642.0041566,
+"lastCommitTs": 1795909515,
+"unpushed": 16,
+"notInMain": 16,
+"today": 16
 },
 {
 "branch": "cd-281",
 "lane": "cd-281",
 "session": "",
 "owns": "",
-"order": "CD-0273",
-"head": "9ff8ffe",
+"order": "CD-0281",
+"head": "1cbbc15",
 "commits": [
+{
+"sha": "1cbbc15d",
+"at": "2026-11-29 08:45",
+"ts": 1795909550,
+"msg": "CD-0281 마감 — 90-close · EditMode 71 · PlayMode 18"
+},
+{
+"sha": "3a084b47",
+"at": "2026-11-29 08:42",
+"ts": 1795909333,
+"msg": "CD-0281 시험 두 곳(소스 글자 CountWord · 확률 정규식 5자리) · EditMode 71/71 · PlayMode Cd35ShopKuji·Cd15HeroKuji 17/17 · OutgameShopFlow 1/1 · 경품판 캡처"
+},
+{
+"sha": "bb789e75",
+"at": "2026-11-29 08:29",
+"ts": 1795908575,
+"msg": "CD-0281 뽑기 잔여 확률 표기 — 소수점 5자리 · 남은 개수만"
+},
 {
 "sha": "9ff8ffe1",
 "at": "2026-11-29 02:15",
@@ -1535,43 +1594,25 @@
 "at": "2026-11-29 02:07",
 "ts": 1795885626,
 "msg": "CD-0279 마감 — 90-close · EditMode 39 · PlayMode 1"
-},
-{
-"sha": "e50e9f13",
-"at": "2026-11-29 02:06",
-"ts": 1795885582,
-"msg": "CD-0273 도구 시험: 챕터 5 를 빼는 임시 Data 에서 그 스테이지의 조건 우편(chapter_clear_5)도 같이 뺌 — tools 시험 12개 OK"
-},
-{
-"sha": "07706337",
-"at": "2026-11-29 02:03",
-"ts": 1795885418,
-"msg": "CD-0279 표식 5장 카탈로그 등록 · 컴파일 오류(ChipMedal 이름 겹침) 고침 · 캡처로 본 두 곳(열린 카드 남색 면·준비 중 꼬리표) · EditMode 39/39 · PlayMode Cd223CoopShot 1/1(캡처 _shots)"
-},
-{
-"sha": "3ab2443c",
-"at": "2026-11-29 01:57",
-"ts": 1795885045,
-"msg": "CD-0273 마감 — 90-close · stage 마감"
 }
 ],
 "dirtyCount": 2,
 "dirty": [
 {
-"file": "studio/orders/CD-0281-뽑기-박스-쿠지-잔여-확률-표기/00-order.md",
-"at": "2026-11-29 02:16"
+"file": "studio/checks.json",
+"at": "2026-11-29 08:45"
 },
 {
-"file": "studio/orders/CD-0281-뽑기-박스-쿠지-잔여-확률-표기/10-spec.md",
-"at": "2026-11-29 02:16"
+"file": "UnityProject/ProjectSettings/Packages/com.unity.services.vivox/Settings.json",
+"at": "2026-11-29 08:39"
 }
 ],
-"lastEdit": "2026-11-29 02:16",
-"lastEditTs": 1795886190.7151067,
-"lastCommitTs": 1795886136,
-"unpushed": 0,
-"notInMain": 0,
-"today": 47
+"lastEdit": "2026-11-29 08:45",
+"lastEditTs": 1795909533.4525037,
+"lastCommitTs": 1795909550,
+"unpushed": 3,
+"notInMain": 3,
+"today": 50
 },
 {
 "branch": "cd-282",
@@ -1642,8 +1683,14 @@
 "session": "",
 "owns": "",
 "order": "CD-0286",
-"head": "a70104a",
+"head": "82c5e90",
 "commits": [
+{
+"sha": "82c5e906",
+"at": "2026-11-29 08:33",
+"ts": 1795908802,
+"msg": "CD-0286 신참 교환소 3단계 1장×2(훈장 250) + 훈장 고정 지급 +500"
+},
 {
 "sha": "a70104a5",
 "at": "2026-11-29 02:49",
@@ -1673,22 +1720,16 @@
 "at": "2026-11-29 02:06",
 "ts": 1795885582,
 "msg": "CD-0273 도구 시험: 챕터 5 를 빼는 임시 Data 에서 그 스테이지의 조건 우편(chapter_clear_5)도 같이 뺌 — tools 시험 12개 OK"
-},
-{
-"sha": "3ab2443c",
-"at": "2026-11-29 01:57",
-"ts": 1795885045,
-"msg": "CD-0273 마감 — 90-close · stage 마감"
 }
 ],
 "dirtyCount": 0,
 "dirty": [],
 "lastEdit": "",
 "lastEditTs": 0,
-"lastCommitTs": 1795888154,
-"unpushed": 3,
-"notInMain": 3,
-"today": 46
+"lastCommitTs": 1795908802,
+"unpushed": 4,
+"notInMain": 4,
+"today": 47
 },
 {
 "branch": "rel-0126",
@@ -1760,7 +1801,7 @@
 ],
 "recent": {
 "hours": 24,
-"commits": 214,
+"commits": 220,
 "byOrder": [
 [
 "CD-0223",
@@ -1823,6 +1864,10 @@
 5
 ],
 [
+"CD-0286",
+4
+],
+[
 "CD-0273",
 4
 ],
@@ -1847,7 +1892,7 @@
 4
 ],
 [
-"CD-0286",
+"CD-0281",
 3
 ],
 [
@@ -1881,6 +1926,10 @@
 [
 "CD-0220",
 3
+],
+[
+"CD-0285",
+2
 ],
 [
 "CD-0271",
@@ -1923,7 +1972,7 @@
 2
 ],
 [
-"CD-0285",
+"CD-0226",
 1
 ],
 [
@@ -1957,6 +2006,36 @@
 ],
 "latest": [
 {
+"sha": "1cbbc15d",
+"at": "2026-11-29 08:45",
+"msg": "CD-0281 마감 — 90-close · EditMode 71 · PlayMode 18"
+},
+{
+"sha": "a4b5a51f",
+"at": "2026-11-29 08:45",
+"msg": "CD-0285 세이나 단검 → 일러스트의 단도(SD 는 단검만 오려 붙임·키 포즈 4 다시, Codex 6) · 두르간 걷기: 무릎 보호대 치마 앞·어깨·주먹 밑 이음매 채움·망치는 걸음마다 작게 출렁(--track-scale)·보폭 0.65"
+},
+{
+"sha": "3a084b47",
+"at": "2026-11-29 08:42",
+"msg": "CD-0281 시험 두 곳(소스 글자 CountWord · 확률 정규식 5자리) · EditMode 71/71 · PlayMode Cd35ShopKuji·Cd15HeroKuji 17/17 · OutgameShopFlow 1/1 · 경품판 캡처"
+},
+{
+"sha": "82c5e906",
+"at": "2026-11-29 08:33",
+"msg": "CD-0286 신참 교환소 3단계 1장×2(훈장 250) + 훈장 고정 지급 +500"
+},
+{
+"sha": "bb789e75",
+"at": "2026-11-29 08:29",
+"msg": "CD-0281 뽑기 잔여 확률 표기 — 소수점 5자리 · 남은 개수만"
+},
+{
+"sha": "1d4fed47",
+"at": "2026-11-29 08:26",
+"msg": "CD-0226 주문·기획서·결정 0272 + 빠른 참가 두 번째 보기 최소 3초(Data coopMatch.openDelayMinSeconds 3 · max 5 · 칸 설명·검사·시험)"
+},
+{
 "sha": "a70104a5",
 "at": "2026-11-29 02:49",
 "msg": "CD-0286 UnitGrant.cs.meta(Unity 가 만든 것) · EditMode 82/82 (Cd68·Cd219 이벤트·미니게임·Cd220 시즌·Cd36)"
@@ -1975,36 +2054,6 @@
 "sha": "3b36807f",
 "at": "2026-11-29 02:16",
 "msg": "CD-0283 기획서 — 새 main(9ff8ffe1, CD-0279 뒤) 기준 겹침 다시 계산 · 리본 = 이름 줄 위(관제 확정)"
-},
-{
-"sha": "f6b73e32",
-"at": "2026-11-29 02:07",
-"msg": "CD-0279 마감 — 90-close · EditMode 39 · PlayMode 1"
-},
-{
-"sha": "e50e9f13",
-"at": "2026-11-29 02:06",
-"msg": "CD-0273 도구 시험: 챕터 5 를 빼는 임시 Data 에서 그 스테이지의 조건 우편(chapter_clear_5)도 같이 뺌 — tools 시험 12개 OK"
-},
-{
-"sha": "3e1c8798",
-"at": "2026-11-29 02:05",
-"msg": "CD-0283 기획서에 더함 — 협동 대기실 «준비 완료» 리본·로비 채팅 띠 겹침(관제, #121 캡처)"
-},
-{
-"sha": "07706337",
-"at": "2026-11-29 02:03",
-"msg": "CD-0279 표식 5장 카탈로그 등록 · 컴파일 오류(ChipMedal 이름 겹침) 고침 · 캡처로 본 두 곳(열린 카드 남색 면·준비 중 꼬리표) · EditMode 39/39 · PlayMode Cd223CoopShot 1/1(캡처 _shots)"
-},
-{
-"sha": "3ab2443c",
-"at": "2026-11-29 01:57",
-"msg": "CD-0273 마감 — 90-close · stage 마감"
-},
-{
-"sha": "25ee1300",
-"at": "2026-11-29 01:57",
-"msg": "CD-0279 협동 탭·난이도 고르기·대기실 퀄업(난이도 아이콘)"
 }
 ]
 },
@@ -13439,6 +13488,60 @@
 "builtIn": ""
 },
 {
+"id": "CD-0226",
+"title": "멀티 개발 H 협동 맵 바닥 그림 — 사막 오아시스 성채(맑은 낮) + 빠른 참가 간격",
+"branch": "cd-226",
+"updated": "2026-11-29 08:37",
+"files": [
+"00-order.md",
+"10-spec.md",
+"22-art.md",
+"review"
+],
+"milestone": "M4",
+"stage": "제작",
+"route": "full",
+"risk": "low",
+"teams": "art, client",
+"opened": "2026-11-29",
+"closed": "",
+"stageRaw": "제작",
+"stageBad": false,
+"goal": "<p>협동 2인 맵(<code>coop_2p</code>)이 지금 1챕터 그림(<code>map/gate_01</code> 타일)을 빌려 쓰는 것을, 9×15 판에 맞춘 셀화풍 통그림 한 장(사막 오아시스 성채, 맑은 낮)으로 바꾼다. 세 난이도는 같은 그림에 난이도 색조(CD-0266 Core)만 곱한다.</p>",
+"goalShort": "협동 2인 맵(coop_2p)이 지금 1챕터 그림(map/gate_01 타일)을 빌려 쓰는 것을, 9×15 판에 맞춘 셀화풍 통그림 한 장(사막 오아시스 성채, 맑은 낮)으로 바꾼다.",
+"tasks": [
+{
+"id": "art",
+"key": "CD-0226/art",
+"team": "art",
+"title": "§1 시안까지(안내·밑그림·셀화풍 1~2장·격자·미리보기) → 사용자 컨펌 대기",
+"output": "",
+"status": "todo",
+"why": ""
+},
+{
+"id": "art",
+"key": "CD-0226/art",
+"team": "art",
+"title": "컨펌 뒤 마감·back·sway·final·장부",
+"output": "",
+"status": "todo",
+"why": ""
+},
+{
+"id": "client",
+"key": "CD-0226/client",
+"team": "client",
+"title": "§2 viewBoard 연결·도구/시험 맞춤·빠른 참가 간격·캡처(Unity 차례)",
+"output": "",
+"status": "todo",
+"why": ""
+}
+],
+"phase": "doing",
+"builtIn": ""
+},
+{
 "id": "CD-0228",
 "title": "멀티 개발 D2 재접속·방장 이어받기 — 끊김 표시·재접속 스냅샷·방장 끊기면 손님이 이어받기·끊긴 판 나중 정산",
 "branch": "main",
@@ -14818,25 +14921,56 @@
 {
 "id": "CD-0281",
 "title": "뽑기(박스 쿠지) 잔여 확률 표기",
-"branch": "cd-281",
-"updated": "2026-11-29 02:16",
+"branch": "main",
+"updated": "2026-11-29 08:46",
 "files": [
 "00-order.md",
-"10-spec.md"
+"10-spec.md",
+"90-close.md",
+"_qa",
+"_shots"
 ],
 "milestone": "M7",
-"stage": "접수",
+"stage": "마감",
 "route": "fast",
 "risk": "low",
 "teams": "planning, core, client",
 "opened": "2026-11-29",
 "closed": "",
-"stageRaw": "접수",
+"stageRaw": "마감",
 "stageBad": false,
-"goal": "",
-"goalShort": "",
-"tasks": [],
-"phase": "new",
+"goal": "<ol>\n<li>경품판 각 상에 <strong>확률(소수점 5째 자리, «0.36900%»)</strong> 과 <strong>남은 개수(«2/2»)</strong> 만. 상품 이름 글자는 뺀다(그림으로 안다). 칸을 누르면 나오는 후보 안내(토스트)는 그대로.\n</li>\n<li>확률은 Core 가 계산(<code>KujiPrizeView.ChanceE7</code> = <code>Kuji.ChanceE7Of(남은, 남은 전체)</code>, 1/10,000,000 단위·반올림). 화면은 정수로만 «x.xxxxx%» 로 바꾼다(<code>BoxScreen.ChanceWord(long)</code>).\n</li></ol>",
+"goalShort": "1.",
+"tasks": [
+{
+"id": "K1",
+"key": "CD-0281/K1",
+"team": "core",
+"title": "Kuji.ChanceE7Of·ChanceE7Whole·KujiPrizeView.ChanceE7 + KujiTests 1",
+"output": "",
+"status": "done",
+"why": "주문 마감"
+},
+{
+"id": "C1",
+"key": "CD-0281/C1",
+"team": "client",
+"title": "BoxScreen: 상위상 칸·D~G 줄의 이름 → 확률 줄, 작은 글 → 남은/전체, 좁은 칸도 두 줄",
+"output": "",
+"status": "done",
+"why": "주문 마감"
+},
+{
+"id": "C2",
+"key": "CD-0281/C2",
+"team": "client",
+"title": "시험 6곳(옛 «2.00%»·«12.90% · 4/6» 기대값) 새 형식으로",
+"output": "",
+"status": "done",
+"why": "주문 마감"
+}
+],
+"phase": "done",
 "builtIn": ""
 },
 {
@@ -14877,7 +15011,7 @@
 "id": "CD-0285",
 "title": "엘레노어·세이나·두르간 리그(대기·걷기)·키 포즈 다시 점검·폴리싱",
 "branch": "cd-260",
-"updated": "2026-11-29 01:41",
+"updated": "2026-11-29 08:40",
 "files": [
 "00-order.md"
 ],
@@ -18516,6 +18650,17 @@
 "by": "사용자 · 번호는 관제(0271~ 협동 범위)",
 "html": "<ol>\n<li>랜덤 매칭은 지금 협동 방이 쓰는 Multiplayer Services Sessions(Lobby·Relay)의 빠른 참가(<code>MatchmakeSessionAsync</code> QuickJoin + 필터)로 만든다. Unity Matchmaker·대시보드 큐 설정은 쓰지 않는다.\n</li>\n<li>규칙(CD-0176 사용자 답 그대로): 같은 난이도 · 같은 앱 버전과 데이터 해시 · 레벨 차이 처음 10초 ±5 → 20초까지 ±15 → 그 뒤 무관 · 60초 넘으면 «다시 찾기 / 방 만들기». 시간표와 한도는 Data.\n</li>\n<li>잡히면 대기 로비 없이 바로 판 시작(방장 = 방을 연 쪽, 지금 시작·정산 흐름 그대로).\n</li></ol>",
 "branch": "main",
+"dirty": false
+},
+{
+"id": "0272",
+"title": "협동 2인 맵 바닥은 사막 오아시스 성채(맑은 낮)",
+"status": "확정(사용자) — 시안 컨펌은 CD-0226 에서",
+"kind": "confirmed",
+"date": "2026-11-29",
+"by": "사용자 · 번호는 관제(0272~ 협동 범위)",
+"html": "<ol>\n<li>협동 2인 맵(<code>coop_2p</code>, 결정 0126 «가운데 성채 나선» 배치)의 바닥은 사막 오아시스 성채를 그린 셀화풍 통그림 한 장(docs/17)으로 한다. 시간대는 맑은 낮.\n</li>\n<li>세 난이도(보통·악몽·지옥)는 같은 그림에 난이도 색조만 곱한다.\n</li>\n<li>움직임 연출은 챕터 맵과 같은 핵심만(야자수·천막 천 흔들림, 등불 깜빡임, 균열·성채 빛).\n</li></ol>",
+"branch": "cd-226",
 "dirty": false
 },
 {
@@ -35212,33 +35357,6 @@
 "hasFile": true
 },
 {
-"id": "ui/glyph_pass",
-"group": "ui",
-"title": "시즌 패스 표식(리본 메달+별)",
-"brief": "CD-0277 A1: 로비 PASS 키를 다른 레일 키와 같은 흰 실루엣으로(사용자 2026-11-29 «너무 튄다, 포인트만»). docs/03 §8-1 공통+표식 문구, --ref glyph_mission·glyph_settings, 세션 art/raw/ui277. 색은 게임이 시즌 강조색으로",
-"status": "draft",
-"address": "ui/glyph_pass",
-"hasFile": true
-},
-{
-"id": "ui/glyph_event",
-"group": "ui",
-"title": "이벤트 표식(선물 상자+반짝)",
-"brief": "CD-0277 A1: 로비 EVENT 키를 흰 실루엣 표식으로(사용자 2026-11-29). 같은 세션 --resume(art/raw/ui277). 색은 게임이 Data 강조색으로",
-"status": "draft",
-"address": "ui/glyph_event",
-"hasFile": true
-},
-{
-"id": "ui/glyph_complete",
-"group": "ui",
-"title": "완료 표식(원 안 체크)",
-"brief": "CD-0278 A1: COMPLETE 띠의 체크(사용자 2026-11-29 «COMPLETE 디자인이 구리다, 세련되게»). docs/03 §8-1 공통+표식 문구, --ref glyph_mission·glyph_pass, 세션 art/raw/ui278. 색은 게임이 완료색으로",
-"status": "draft",
-"address": "ui/glyph_complete",
-"hasFile": true
-},
-{
 "id": "ui/glyph_mail",
 "group": "ui",
 "title": "우편 표식(봉투)",
@@ -37073,51 +37191,6 @@
 "hasFile": true
 },
 {
-"id": "ui/diff_normal",
-"group": "ui",
-"title": "협동 난이도 «보통» 표식(방패+검)",
-"brief": "CD-0279 A1: 난이도 고르기 창·대기실 난이도 칩(사용자 2026-11-29 «난이도별 상징 아이콘», «협동 UI 퀄업»). docs/03 §8-1 공통+표식 문구, --ref glyph_mission·glyph_pass, 같은 세션 art/raw/ui279 --resume. 흰 실루엣 — 색은 게임이 look.json 으로",
-"status": "draft",
-"address": "ui/diff_normal",
-"hasFile": true
-},
-{
-"id": "ui/diff_nightmare",
-"group": "ui",
-"title": "협동 난이도 «악몽» 표식(가시 초승달+별)",
-"brief": "CD-0279 A1: 난이도 고르기 창·대기실 난이도 칩(사용자 2026-11-29 «난이도별 상징 아이콘», «협동 UI 퀄업»). docs/03 §8-1 공통+표식 문구, --ref glyph_mission·glyph_pass, 같은 세션 art/raw/ui279 --resume. 흰 실루엣 — 색은 게임이 look.json 으로",
-"status": "draft",
-"address": "ui/diff_nightmare",
-"hasFile": true
-},
-{
-"id": "ui/diff_hell",
-"group": "ui",
-"title": "협동 난이도 «지옥» 표식(뿔 가면)",
-"brief": "CD-0279 A1: 난이도 고르기 창·대기실 난이도 칩(사용자 2026-11-29 «난이도별 상징 아이콘», «협동 UI 퀄업»). docs/03 §8-1 공통+표식 문구, --ref glyph_mission·glyph_pass, 같은 세션 art/raw/ui279 --resume. 흰 실루엣 — 색은 게임이 look.json 으로",
-"status": "draft",
-"address": "ui/diff_hell",
-"hasFile": true
-},
-{
-"id": "ui/glyph_join_code",
-"group": "ui",
-"title": "코드로 참가 표식(열쇠)",
-"brief": "CD-0279 A1: 협동 탭 [코드로 참가](사용자 2026-11-29 «난이도별 상징 아이콘», «협동 UI 퀄업»). docs/03 §8-1 공통+표식 문구, --ref glyph_mission·glyph_pass, 같은 세션 art/raw/ui279 --resume. 흰 실루엣 — 색은 게임이 look.json 으로",
-"status": "draft",
-"address": "ui/glyph_join_code",
-"hasFile": true
-},
-{
-"id": "ui/glyph_random",
-"group": "ui",
-"title": "랜덤 매칭 표식(엇갈린 화살)",
-"brief": "CD-0279 A1: 협동 탭 [랜덤 매칭](사용자 2026-11-29 «난이도별 상징 아이콘», «협동 UI 퀄업»). docs/03 §8-1 공통+표식 문구, --ref glyph_mission·glyph_pass, 같은 세션 art/raw/ui279 --resume. 흰 실루엣 — 색은 게임이 look.json 으로",
-"status": "draft",
-"address": "ui/glyph_random",
-"hasFile": true
-},
-{
 "id": "sprite/legend/elf_seina/key_atk_windup",
 "group": "legend",
 "title": "전설 키 포즈 elf_seina/key_atk_windup",
@@ -37341,10 +37414,109 @@
 "status": "confirmed",
 "address": "fx/legend/dwarf_durgan/shard_3",
 "hasFile": true
+},
+{
+"id": "sprite/legend/beast_nadia/key_atk_windup",
+"group": "legend",
+"title": "전설 키 포즈 beast_nadia/key_atk_windup",
+"brief": "",
+"status": "draft",
+"address": "unit/legend/beast_nadia/key_atk_windup",
+"hasFile": true
+},
+{
+"id": "sprite/legend/beast_nadia/key_atk_strike",
+"group": "legend",
+"title": "전설 키 포즈 beast_nadia/key_atk_strike",
+"brief": "",
+"status": "draft",
+"address": "unit/legend/beast_nadia/key_atk_strike",
+"hasFile": true
+},
+{
+"id": "sprite/legend/beast_nadia/key_sk_ready",
+"group": "legend",
+"title": "전설 키 포즈 beast_nadia/key_sk_ready",
+"brief": "",
+"status": "draft",
+"address": "unit/legend/beast_nadia/key_sk_ready",
+"hasFile": true
+},
+{
+"id": "sprite/legend/beast_nadia/key_sk_flash",
+"group": "legend",
+"title": "전설 키 포즈 beast_nadia/key_sk_flash",
+"brief": "",
+"status": "draft",
+"address": "unit/legend/beast_nadia/key_sk_flash",
+"hasFile": true
+},
+{
+"id": "fx/legend/beast_nadia/slash_arc",
+"group": "legend",
+"title": "전설 효과 beast_nadia/slash_arc",
+"brief": "",
+"status": "draft",
+"address": "fx/legend/beast_nadia/slash_arc",
+"hasFile": true
+},
+{
+"id": "fx/legend/beast_nadia/cut_hit",
+"group": "legend",
+"title": "전설 효과 beast_nadia/cut_hit",
+"brief": "",
+"status": "draft",
+"address": "fx/legend/beast_nadia/cut_hit",
+"hasFile": true
+},
+{
+"id": "fx/legend/beast_nadia/leaf_0",
+"group": "legend",
+"title": "전설 효과 beast_nadia/leaf_0",
+"brief": "",
+"status": "draft",
+"address": "fx/legend/beast_nadia/leaf_0",
+"hasFile": true
+},
+{
+"id": "fx/legend/beast_nadia/leaf_1",
+"group": "legend",
+"title": "전설 효과 beast_nadia/leaf_1",
+"brief": "",
+"status": "draft",
+"address": "fx/legend/beast_nadia/leaf_1",
+"hasFile": true
+},
+{
+"id": "fx/legend/beast_nadia/shard_0",
+"group": "legend",
+"title": "전설 효과 beast_nadia/shard_0",
+"brief": "",
+"status": "draft",
+"address": "fx/legend/beast_nadia/shard_0",
+"hasFile": true
+},
+{
+"id": "fx/legend/beast_nadia/shard_1",
+"group": "legend",
+"title": "전설 효과 beast_nadia/shard_1",
+"brief": "",
+"status": "draft",
+"address": "fx/legend/beast_nadia/shard_1",
+"hasFile": true
+},
+{
+"id": "fx/legend/beast_nadia/shard_2",
+"group": "legend",
+"title": "전설 효과 beast_nadia/shard_2",
+"brief": "",
+"status": "draft",
+"address": "fx/legend/beast_nadia/shard_2",
+"hasFile": true
 }
 ],
-"at": "2026-11-29 02:11",
-"branch": "main",
+"at": "2026-11-29 08:44",
+"branch": "cd-260",
 "dirty": false
 },
 "gallery": {
@@ -38550,21 +38722,6 @@
 "w": 512,
 "h": 512
 },
-"ui/glyph_pass": {
-"f": "data/art/4e7ad8b3506f1150fee1.bin",
-"w": 512,
-"h": 512
-},
-"ui/glyph_event": {
-"f": "data/art/ea4869e048a0bcd9cd8a.bin",
-"w": 512,
-"h": 512
-},
-"ui/glyph_complete": {
-"f": "data/art/153f39b5f98a784852cb.bin",
-"w": 512,
-"h": 512
-},
 "ui/glyph_mail": {
 "f": "data/art/bc9395e7fa100ec2c80e.bin",
 "w": 512,
@@ -39545,48 +39702,23 @@
 "w": 512,
 "h": 68
 },
-"ui/diff_normal": {
-"f": "data/art/5eb99b7b0ac9259a8141.bin",
-"w": 512,
-"h": 512
-},
-"ui/diff_nightmare": {
-"f": "data/art/34b0c9b4254f832f674c.bin",
-"w": 512,
-"h": 512
-},
-"ui/diff_hell": {
-"f": "data/art/941207fb0922dfc68de7.bin",
-"w": 512,
-"h": 512
-},
-"ui/glyph_join_code": {
-"f": "data/art/fcb86cae68123f43ffec.bin",
-"w": 512,
-"h": 512
-},
-"ui/glyph_random": {
-"f": "data/art/0f1589f19552f8fa2adb.bin",
-"w": 512,
-"h": 512
-},
 "sprite/legend/elf_seina/key_atk_windup": {
-"f": "data/art/25cc0439df520282226d.bin",
+"f": "data/art/90ba4d2a809c4a0308b7.bin",
 "w": 1000,
 "h": 640
 },
 "sprite/legend/elf_seina/key_atk_strike": {
-"f": "data/art/aa046eed170ed1382882.bin",
+"f": "data/art/65def1f8cebc7a98500e.bin",
 "w": 1000,
 "h": 640
 },
 "sprite/legend/elf_seina/key_sk_ready": {
-"f": "data/art/d3024b5e3c83a2fa0cb6.bin",
+"f": "data/art/0d833fa39aa1647d428d.bin",
 "w": 1000,
 "h": 640
 },
 "sprite/legend/elf_seina/key_sk_flash": {
-"f": "data/art/0a986a5cd617cd26248a.bin",
+"f": "data/art/8950bf3644b3cd1eba00.bin",
 "w": 1000,
 "h": 640
 },
@@ -39694,6 +39826,61 @@
 "f": "data/art/bc52dcb1a944ffafc533.bin",
 "w": 52,
 "h": 50
+},
+"sprite/legend/beast_nadia/key_atk_windup": {
+"f": "data/art/7324520148801561e070.bin",
+"w": 1000,
+"h": 640
+},
+"sprite/legend/beast_nadia/key_atk_strike": {
+"f": "data/art/c120e10dc4d98cdc5a11.bin",
+"w": 1000,
+"h": 640
+},
+"sprite/legend/beast_nadia/key_sk_ready": {
+"f": "data/art/cd03706e6df94028b549.bin",
+"w": 1000,
+"h": 640
+},
+"sprite/legend/beast_nadia/key_sk_flash": {
+"f": "data/art/bb3cfd6c3877937e3dc7.bin",
+"w": 1000,
+"h": 640
+},
+"fx/legend/beast_nadia/slash_arc": {
+"f": "data/art/7c87781a2f5d8bd81423.bin",
+"w": 520,
+"h": 520
+},
+"fx/legend/beast_nadia/cut_hit": {
+"f": "data/art/54383fddc81549711181.bin",
+"w": 361,
+"h": 352
+},
+"fx/legend/beast_nadia/leaf_0": {
+"f": "data/art/7ad15221db67e053f336.bin",
+"w": 107,
+"h": 81
+},
+"fx/legend/beast_nadia/leaf_1": {
+"f": "data/art/972a74248c8938bb18be.bin",
+"w": 62,
+"h": 59
+},
+"fx/legend/beast_nadia/shard_0": {
+"f": "data/art/ed96a08a236dd981cf59.bin",
+"w": 103,
+"h": 116
+},
+"fx/legend/beast_nadia/shard_1": {
+"f": "data/art/970f4e558f3ff40cda88.bin",
+"w": 62,
+"h": 68
+},
+"fx/legend/beast_nadia/shard_2": {
+"f": "data/art/d03b0b7975b1bd8e6831.bin",
+"w": 40,
+"h": 40
 }
 },
 "keyAt": "2026-11-16 17:14"
@@ -42114,11 +42301,11 @@
 "checks": {
 "core": {
 "name": "Core 규칙 (dotnet test)",
-"at": "2026-11-24 22:26",
-"commit": "9609ea9c+수정",
-"passed": 1135,
+"at": "2026-11-29 08:43",
+"commit": "9ff8ffe1+수정",
+"passed": 1423,
 "failed": 0,
-"total": 1136,
+"total": 1424,
 "ok": true
 },
 "unity": {
@@ -42133,8 +42320,8 @@
 },
 "data": {
 "name": "수치 데이터 검사",
-"at": "2026-11-24 22:26",
-"commit": "9609ea9c+수정",
+"at": "2026-11-29 08:43",
+"commit": "9ff8ffe1+수정",
 "passed": 1,
 "failed": 0,
 "total": 1,
@@ -42142,8 +42329,8 @@
 },
 "art": {
 "name": "그림 규격·목록·장부 (art/tools/check.py)",
-"at": "2026-11-24 22:26",
-"commit": "9609ea9c+수정",
+"at": "2026-11-29 08:43",
+"commit": "9ff8ffe1+수정",
 "passed": 1,
 "failed": 0,
 "total": 1,
@@ -42151,8 +42338,8 @@
 },
 "canon": {
 "name": "설정 검사: 금지어·이름 일치 (tools/canon_lint.py)",
-"at": "2026-11-24 22:26",
-"commit": "9609ea9c+수정",
+"at": "2026-11-29 08:43",
+"commit": "9ff8ffe1+수정",
 "passed": 1,
 "failed": 0,
 "total": 1,
@@ -42160,8 +42347,35 @@
 },
 "notices": {
 "name": "공지 파일 검사 (tools/notices_check.py)",
-"at": "2026-11-24 22:26",
-"commit": "9609ea9c+수정",
+"at": "2026-11-29 08:43",
+"commit": "9ff8ffe1+수정",
+"passed": 1,
+"failed": 0,
+"total": 1,
+"ok": true
+},
+"service_status": {
+"name": "점검 파일 검사 (tools/service_status_check.py)",
+"at": "2026-11-29 08:43",
+"commit": "9ff8ffe1+수정",
+"passed": 1,
+"failed": 0,
+"total": 1,
+"ok": true
+},
+"fields": {
+"name": "칸 설명 사전 (tools/workbench/check_fields.py --strict)",
+"at": "2026-11-29 08:43",
+"commit": "9ff8ffe1+수정",
+"passed": 1,
+"failed": 0,
+"total": 1,
+"ok": true
+},
+"hardcode": {
+"name": "하드코딩 래칫 (tools/hardcode_ratchet.py)",
+"at": "2026-11-29 08:43",
+"commit": "9ff8ffe1+수정",
 "passed": 1,
 "failed": 0,
 "total": 1,
@@ -42343,7 +42557,7 @@
 }
 ],
 "releasesUrl": "https://github.com/qtdqtd002-coder/coop-defense/releases",
-"sourceAt": "2026-11-29 02:49",
-"generatedAt": "2026-11-29 04:17",
-"digest": "757bbb4d2117d503"
+"sourceAt": "2026-11-29 08:47",
+"generatedAt": "2026-11-29 08:47",
+"digest": "a08e98635b5944e1"
 }
