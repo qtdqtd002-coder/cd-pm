@@ -1315,9 +1315,27 @@
 "lane": "통합(main)",
 "session": "",
 "owns": "모든 줄기가 합쳐지는 곳 · 최종 빌드",
-"order": "CD-0309",
-"head": "6e4d462",
+"order": "CD-0307",
+"head": "e6529d2",
 "commits": [
+{
+"sha": "e6529d20",
+"at": "2026-12-05 04:13",
+"ts": 1796411602,
+"msg": "기록: CD-0307 병합 — devlog 12-05(전투 손맛) · checks(main 01a26577 check 통과)"
+},
+{
+"sha": "01a26577",
+"at": "2026-12-05 04:07",
+"ts": 1796411248,
+"msg": "병합: cd-0307 — 폴리싱 ② 전투 손맛(#126)"
+},
+{
+"sha": "7f79c61a",
+"at": "2026-12-05 03:59",
+"ts": 1796410787,
+"msg": "CD-0307 마감 — 시험 옛 키(boss→arrival) 고침 · 주석 정리 · 새 .cs 의 .meta · 90-close · stage 마감"
+},
 {
 "sha": "6e4d4626",
 "at": "2026-12-05 03:51",
@@ -1325,34 +1343,16 @@
 "msg": "기록: CD-0306 병합 — devlog 12-05(UI 부품 규격) · checks(main 03ad2ce1 check 통과)"
 },
 {
-"sha": "03ad2ce1",
-"at": "2026-12-05 03:45",
-"ts": 1796409944,
-"msg": "병합: cd-0306 — 폴리싱 ① UI 부품 규격(#125)"
+"sha": "cbb5a7f5",
+"at": "2026-12-05 03:46",
+"ts": 1796410000,
+"msg": "병합: main → cd-0307 (CD-0306 UI 부품 규격 · CD-0309 전설 컷인 v2) — look.json·LookData·validate_data·칸 설명 양쪽 다 살림"
 },
 {
-"sha": "f5994810",
-"at": "2026-12-05 03:35",
-"ts": 1796409354,
-"msg": "기록: CD-0309 병합 — devlog 12-05(폴리싱 시안 게이트·전설 컷인 v2) · checks(main 64790779 check 통과)"
-},
-{
-"sha": "64790779",
-"at": "2026-12-05 03:29",
-"ts": 1796408981,
-"msg": "병합: cd-0309 — 폴리싱 ④ 전설 등장 컷인 v2(#128)"
-},
-{
-"sha": "482c9045",
-"at": "2026-12-05 03:26",
-"ts": 1796408767,
-"msg": "CD-0306 폴리싱 ① UI 부품 규격 반영: 역할로 부르는 버튼 · 분류 탭 · 켬/끔 스위치 · 공용 닫기/뒤로 · 못 누름 거절 반응"
-},
-{
-"sha": "e0fcd5ad",
-"at": "2026-12-05 03:22",
-"ts": 1796408523,
-"msg": "CD-0309 마감: EditMode 필터 11/11 통과 · 90-close · stage 마감 · 새 .cs 의 .meta(Unity 생성)"
+"sha": "1545d0f1",
+"at": "2026-12-05 03:46",
+"ts": 1796409961,
+"msg": "CD-0307 폴리싱 ② 전투 손맛 반영 — look.json combat"
 }
 ],
 "dirtyCount": 528,
@@ -1392,73 +1392,25 @@
 ],
 "lastEdit": "2026-12-04 18:40",
 "lastEditTs": 1796377201.6641426,
-"lastCommitTs": 1796410306,
+"lastCommitTs": 1796411602,
 "unpushed": 0,
 "notInMain": 0,
-"today": 9
-},
-{
-"branch": "cd-0306",
-"lane": "cd-0306",
-"session": "",
-"owns": "",
-"order": "CD-0306",
-"head": "482c904",
-"commits": [
-{
-"sha": "482c9045",
-"at": "2026-12-05 03:26",
-"ts": 1796408767,
-"msg": "CD-0306 폴리싱 ① UI 부품 규격 반영: 역할로 부르는 버튼 · 분류 탭 · 켬/끔 스위치 · 공용 닫기/뒤로 · 못 누름 거절 반응"
-},
-{
-"sha": "4ec920f3",
-"at": "2026-12-05 02:49",
-"ts": 1796406584,
-"msg": "CD-0306 시안 보고: UI 부품 규격 사양(15-draft) · 시안 5장"
-},
-{
-"sha": "fde37c8d",
-"at": "2026-12-02 00:11",
-"ts": 1796137861,
-"msg": "관제: CLAUDE.md 규칙 10 ② 를 결정 0321 에 맞춤 — Codex 리뷰는 주문마다 하지 않고 관제가 빌드 묶음 전에 묶어서"
-},
-{
-"sha": "f77bde7d",
-"at": "2026-12-01 23:52",
-"ts": 1796136736,
-"msg": "관제: CLAUDE.md 관제 세션 찾는 법 — 고정 id 대신 «관리» 섹션 «포트메이츠 관제»(스킬 portmates-control)"
-},
-{
-"sha": "023e2f5a",
-"at": "2026-12-01 00:37",
-"ts": 1796053032,
-"msg": "관제 QA 기록: 0.12.9 배포 뒤 시험 실패 0"
-},
-{
-"sha": "91291049",
-"at": "2026-12-01 00:06",
-"ts": 1796051179,
-"msg": "관제 마감 기록: 0.12.9 배포 devlog · 폰 확인 목록"
-}
-],
-"dirtyCount": 0,
-"dirty": [],
-"lastEdit": "",
-"lastEditTs": 0,
-"lastCommitTs": 1796408767,
-"unpushed": 0,
-"notInMain": 0,
-"today": 2
+"today": 16
 },
 {
 "branch": "cd-0307",
 "lane": "cd-0307",
 "session": "",
 "owns": "",
-"order": "CD-0307",
-"head": "cbb5a7f",
+"order": "CD-0309",
+"head": "7f79c61",
 "commits": [
+{
+"sha": "7f79c61a",
+"at": "2026-12-05 03:59",
+"ts": 1796410787,
+"msg": "CD-0307 마감 — 시험 옛 키(boss→arrival) 고침 · 주석 정리 · 새 .cs 의 .meta · 90-close · stage 마감"
+},
 {
 "sha": "cbb5a7f5",
 "at": "2026-12-05 03:46",
@@ -1488,61 +1440,26 @@
 "at": "2026-12-05 03:29",
 "ts": 1796408981,
 "msg": "병합: cd-0309 — 폴리싱 ④ 전설 등장 컷인 v2(#128)"
-},
-{
-"sha": "482c9045",
-"at": "2026-12-05 03:26",
-"ts": 1796408767,
-"msg": "CD-0306 폴리싱 ① UI 부품 규격 반영: 역할로 부르는 버튼 · 분류 탭 · 켬/끔 스위치 · 공용 닫기/뒤로 · 못 누름 거절 반응"
 }
 ],
-"dirtyCount": 11,
-"dirty": [
-{
-"file": "UnityProject/Assets/_Game/View/BoardView.cs",
-"at": "2026-12-05 03:47"
-},
-{
-"file": "UnityProject/Assets/_Game/View/BoardView.Combat.cs",
-"at": "2026-12-05 03:47"
-},
-{
-"file": "UnityProject/Assets/_Game/UI/MatchScreen.cs",
-"at": "2026-12-05 03:47"
-},
-{
-"file": "UnityProject/Assets/_Game/UI/MatchScreen.Combat.cs",
-"at": "2026-12-05 03:47"
-},
-{
-"file": "UnityProject/Assets/_Game/UI/Match/BossBand.cs",
-"at": "2026-12-05 03:47"
-},
-{
-"file": "UnityProject/Assets/Tests/EditMode/Cd307CombatFeelEditModeTests.cs",
-"at": "2026-12-05 03:47"
-},
-{
-"file": "UnityProject/Assets/Tests/EditMode/Cd307CombatFeelEditModeTests.cs.meta",
-"at": "2026-12-05 03:46"
-},
-{
-"file": "UnityProject/Assets/_Game/UI/Match/BossBand.cs.meta",
-"at": "2026-12-05 03:46"
-}
-],
-"lastEdit": "2026-12-05 03:47",
-"lastEditTs": 1796410066.4700618,
-"lastCommitTs": 1796410000,
-"unpushed": 4,
-"notInMain": 4,
-"today": 12
+"dirtyCount": 0,
+"dirty": [],
+"lastEdit": "",
+"lastEditTs": 0,
+"lastCommitTs": 1796410787,
+"unpushed": 0,
+"notInMain": 0,
+"today": 13
 }
 ],
 "recent": {
 "hours": 24,
-"commits": 10,
+"commits": 12,
 "byOrder": [
+[
+"CD-0307",
+5
+],
 [
 "CD-0309",
 4
@@ -1550,13 +1467,19 @@
 [
 "CD-0306",
 3
-],
-[
-"CD-0307",
-3
 ]
 ],
 "latest": [
+{
+"sha": "e6529d20",
+"at": "2026-12-05 04:13",
+"msg": "기록: CD-0307 병합 — devlog 12-05(전투 손맛) · checks(main 01a26577 check 통과)"
+},
+{
+"sha": "7f79c61a",
+"at": "2026-12-05 03:59",
+"msg": "CD-0307 마감 — 시험 옛 키(boss→arrival) 고침 · 주석 정리 · 새 .cs 의 .meta · 90-close · stage 마감"
+},
 {
 "sha": "6e4d4626",
 "at": "2026-12-05 03:51",
@@ -1596,16 +1519,6 @@
 "sha": "cc6bc3c7",
 "at": "2026-12-05 02:53",
 "msg": "CD-0307 1단계 시안·사양: 전투 손맛(공격·번쩍임·체력 막대·4단계 보라 FX·보스 등장·판 가림·협동 띠) — 15-draft.md + drafts A~F, 코드·Data 반영 없음"
-},
-{
-"sha": "4ec920f3",
-"at": "2026-12-05 02:49",
-"msg": "CD-0306 시안 보고: UI 부품 규격 사양(15-draft) · 시안 5장"
-},
-{
-"sha": "b7b202a2",
-"at": "2026-12-05 02:48",
-"msg": "CD-0309 1단계: 전설 등장 컷인 v2 시안·사양(15-draft.md·drafts) — 반영 전 컨펌용, 게임 코드·Data 안 바꿈"
 }
 ]
 },
@@ -15708,8 +15621,8 @@
 {
 "id": "CD-0307",
 "title": "폴리싱 ② 전투 손맛(#126)",
-"branch": "cd-0307",
-"updated": "2026-12-05 03:30",
+"branch": "main",
+"updated": "2026-12-05 03:59",
 "files": [
 "00-order.md",
 "10-spec.md",
@@ -15718,18 +15631,18 @@
 "drafts"
 ],
 "milestone": "M6",
-"stage": "제작",
+"stage": "마감",
 "route": "fast",
 "risk": "mid",
 "teams": "client, art",
 "opened": "2026-12-05",
-"closed": "",
-"stageRaw": "제작",
+"closed": "2026-12-05",
+"stageRaw": "마감",
 "stageBad": false,
 "goal": "",
 "goalShort": "",
 "tasks": [],
-"phase": "doing",
+"phase": "done",
 "builtIn": ""
 },
 {
@@ -17584,7 +17497,7 @@
 "no": 136,
 "title": "설정 화면 흔들림 끄기(CD-0307 후속)",
 "state": "open",
-"phase": "doing",
+"phase": "done",
 "imp": "mid",
 "orders": [
 "CD-0306",
@@ -42625,9 +42538,9 @@
 {
 "file": "2026-12-05.md",
 "title": "2026-12-05",
-"html": "<h3>폴리싱 묶음 — 시안 게이트로 진행</h3>\n<ul>\n<li>사용자 지시(12-05): 벤치마킹 세션의 폴리싱 계획(주문 11개 CD-0306~0316, 결정서 https://claude.ai/artifact/Whrc5XCP3pBTVyVCA6M4n3)을 진행하되, 반영 전에 시안·사양을 요약 보고 → 컨펌 → 반영. 결정서 시안을 그대로 만들지 말고 실서비스 기준으로 한 번 더 폴리싱.\n</li>\n<li>동시 진행: ① UI 부품 규격(CD-0306) · ② 전투 손맛(CD-0307) · ④ 전설 등장 컷인 v2(CD-0309). 셋 다 시안 보고 → 사용자 «추천안대로» 컨펌 → 반영.\n</li>\n<li>후속 접수: #136 설정 «화면 흔들림 끄기»(CD-0317, ② 시안 결정 ④).\n</li></ul>\n<h3>CD-0309 병합 — 전설 등장 컷인 v2(#128)</h3>\n<ul>\n<li>띠 하나 → 흰 실루엣 → 색 → 칭호·이름 가로, 1.1초 + 퇴장 0.2초(«화면을 누르면 계속» 글자 뺌), 탭 0.2초 안 닫힘, 처음 0.2초 연타 무시.\n</li>\n<li>다듬은 점: 진입 살짝 넘침 · 띠 감속 · 전설 전용 흰빛 번쩍 · 이름 도장 · 어두운 원화용 뒤 빛무리 · 소리 0.40초(색 도는 순간).\n</li>\n<li>값은 <code>look.json legendCutin</code>, 원화별 미세 조정 <code>overrides</code>(기본 비움) · 결정 0345.\n</li>\n<li>확인: merge_check PASS · EditMode 필터 11/11 · 자체 진단 지적 6 고침 6.\n</li>\n<li>남은 것: 실피나·베르밀리아 칭호(결정 0210 3번, 사용자 결정 대기 — 정해지면 Data 한 줄) · PlayMode <code>Cd32LegendTests</code> 한 줄 바뀜 → 빌드 QA 때 PlayMode 묶음에서.\n</li></ul>",
-"at": "2026-12-05 03:46",
-"branch": "cd-0307"
+"html": "<h3>폴리싱 묶음 — 시안 게이트로 진행</h3>\n<ul>\n<li>사용자 지시(12-05): 벤치마킹 세션의 폴리싱 계획(주문 11개 CD-0306~0316, 결정서 https://claude.ai/artifact/Whrc5XCP3pBTVyVCA6M4n3)을 진행하되, 반영 전에 시안·사양을 요약 보고 → 컨펌 → 반영. 결정서 시안을 그대로 만들지 말고 실서비스 기준으로 한 번 더 폴리싱.\n</li>\n<li>동시 진행: ① UI 부품 규격(CD-0306) · ② 전투 손맛(CD-0307) · ④ 전설 등장 컷인 v2(CD-0309). 셋 다 시안 보고 → 사용자 «추천안대로» 컨펌 → 반영.\n</li>\n<li>후속 접수: #136 설정 «화면 흔들림 끄기»(CD-0317, ② 시안 결정 ④).\n</li></ul>\n<h3>CD-0309 병합 — 전설 등장 컷인 v2(#128)</h3>\n<ul>\n<li>띠 하나 → 흰 실루엣 → 색 → 칭호·이름 가로, 1.1초 + 퇴장 0.2초(«화면을 누르면 계속» 글자 뺌), 탭 0.2초 안 닫힘, 처음 0.2초 연타 무시.\n</li>\n<li>다듬은 점: 진입 살짝 넘침 · 띠 감속 · 전설 전용 흰빛 번쩍 · 이름 도장 · 어두운 원화용 뒤 빛무리 · 소리 0.40초(색 도는 순간).\n</li>\n<li>값은 <code>look.json legendCutin</code>, 원화별 미세 조정 <code>overrides</code>(기본 비움) · 결정 0345.\n</li>\n<li>확인: merge_check PASS · EditMode 필터 11/11 · 자체 진단 지적 6 고침 6.\n</li>\n<li>남은 것: 실피나·베르밀리아 칭호(결정 0210 3번, 사용자 결정 대기 — 정해지면 Data 한 줄) · PlayMode <code>Cd32LegendTests</code> 한 줄 바뀜 → 빌드 QA 때 PlayMode 묶음에서.\n</li></ul>\n<h3>CD-0306 병합 — UI 부품 규격(#125)</h3>\n<ul>\n<li>버튼을 역할로 부름: 주요 주황(화면·창마다 1개) · 보조 청록 · 위험 빨강 · 조용 양피지 · 가격(재화+수) · 못 누름 회색. 크기 L120/M96/S80, 누름 영역 126 이상(닫기 132).\n</li>\n<li>켬/끔 스위치(줄 전체 누름) · 분류 탭 고른 칸 남색(종족 필터 7칸 포함, 로비 싱글/협동만 남색 유리 홈 예외) · 닫기/뒤로 양피지 사각 하나 · 못 누름을 누르면 이유 알림 · 가격 부족은 숫자만 빨강.\n</li>\n<li>판 밖 바탕 규칙(내 것=남색 · 사고 뽑기=나무 천막 · 잠깐 창=양피지 · 이벤트·패스=그림 틀), 업적은 지금 그대로.\n</li>\n<li>결정 0325·0326 · 일시정지·결과 창도 이 주문에서.\n</li>\n<li>확인: merge_check PASS · EditMode 필터 49클래스 690/691 → 옛 색 기대값 고쳐 24/24 · 자체 진단 지적 4 고침 4 · 래칫 기준선 8곳 낮춤.\n</li>\n<li>넘긴 것: «진행 중» 점은 ⑦, 시즌 패스 그림 틀은 따로 주문, 협동 난이도 카드는 그대로.\n</li></ul>\n<h3>CD-0307 병합 — 전투 손맛(#126)</h3>\n<ul>\n<li>공격: 명중마다 깔리던 지름 150 흰 빛 덩어리 → 56px 날카로운 섬광(크림·금 + 짙은 밑그림자), 영웅 단계가 높을수록 1.0→1.38배. 종족 색 없음(결정 1).\n</li>\n<li>맞음: 맞은 몬스터만 0.13초 흰 번쩍(같은 몬스터 0.25초에 1번) · 일반 몬스터 72×9 막대는 맞은 뒤 2초, 깎인 흰 잔상 · 현상금은 머리 위 금 테 막대+이름.\n</li>\n<li>4단계 등장: 보라 #A879F2 빛 모임 → 기둥 → 마법진(칸 안 ≤1.25칸) → 발밑 보라 고리, 흔들림 0.3→0.12.\n</li>\n<li>보스: 1.5배 · 붉은 가장자리 1번 · 흔들림 · 이름 띠 1.6초 → 접혀 상단 띠 밑 체력 띠로 고정.\n</li>\n<li>판 가림: 알림·현상금 띠 → 상단 띠 밑 칩 · 처치 보상은 처치 자리 숫자 · 능력치 카드는 고른 영웅 반대쪽.\n</li>\n<li>협동 띠: 남색 받침 + 빈 동료판 «동료»·기본 초상.\n</li>\n<li>FxTween 풀(매번 생성·삭제 → 재사용, 저사양 GC 줄임) · 값은 look.json.\n</li>\n<li>확인: merge_check PASS · EditMode 72/72 · 자체 진단 지적 3 고침 2. 남김: 이어하기 직후 등 드물게 현상금 «+N» 이 안 뜸(골드는 정상).\n</li>\n<li>빌드 QA 때: PlayMode Cd39OverlapTests(카드 아래 규칙) · 협동 캡처의 동료 초상 빈 것 확인.\n</li>\n<li>후속: #136 흔들림 끄기(CD-0317).\n</li></ul>",
+"at": "2026-12-05 04:07",
+"branch": "main"
 },
 {
 "file": "2026-12-01.md",
@@ -42822,8 +42735,8 @@
 "checks": {
 "core": {
 "name": "Core 규칙 (dotnet test)",
-"at": "2026-12-05 03:45",
-"commit": "03ad2ce1+수정",
+"at": "2026-12-05 04:07",
+"commit": "01a26577+수정",
 "passed": 1485,
 "failed": 0,
 "total": 1486,
@@ -42841,8 +42754,8 @@
 },
 "data": {
 "name": "수치 데이터 검사",
-"at": "2026-12-05 03:45",
-"commit": "03ad2ce1+수정",
+"at": "2026-12-05 04:07",
+"commit": "01a26577+수정",
 "passed": 1,
 "failed": 0,
 "total": 1,
@@ -42850,8 +42763,8 @@
 },
 "art": {
 "name": "그림 규격·목록·장부 (art/tools/check.py)",
-"at": "2026-12-05 03:45",
-"commit": "03ad2ce1+수정",
+"at": "2026-12-05 04:07",
+"commit": "01a26577+수정",
 "passed": 1,
 "failed": 0,
 "total": 1,
@@ -42859,8 +42772,8 @@
 },
 "canon": {
 "name": "설정 검사: 금지어·이름 일치 (tools/canon_lint.py)",
-"at": "2026-12-05 03:45",
-"commit": "03ad2ce1+수정",
+"at": "2026-12-05 04:07",
+"commit": "01a26577+수정",
 "passed": 1,
 "failed": 0,
 "total": 1,
@@ -42868,8 +42781,8 @@
 },
 "notices": {
 "name": "공지 파일 검사 (tools/notices_check.py)",
-"at": "2026-12-05 03:45",
-"commit": "03ad2ce1+수정",
+"at": "2026-12-05 04:07",
+"commit": "01a26577+수정",
 "passed": 1,
 "failed": 0,
 "total": 1,
@@ -42877,8 +42790,8 @@
 },
 "service_status": {
 "name": "점검 파일 검사 (tools/service_status_check.py)",
-"at": "2026-12-05 03:45",
-"commit": "03ad2ce1+수정",
+"at": "2026-12-05 04:07",
+"commit": "01a26577+수정",
 "passed": 1,
 "failed": 0,
 "total": 1,
@@ -42886,8 +42799,8 @@
 },
 "fields": {
 "name": "칸 설명 사전 (tools/workbench/check_fields.py --strict)",
-"at": "2026-12-05 03:45",
-"commit": "03ad2ce1+수정",
+"at": "2026-12-05 04:07",
+"commit": "01a26577+수정",
 "passed": 1,
 "failed": 0,
 "total": 1,
@@ -42895,8 +42808,8 @@
 },
 "hardcode": {
 "name": "하드코딩 래칫 (tools/hardcode_ratchet.py)",
-"at": "2026-12-05 03:45",
-"commit": "03ad2ce1+수정",
+"at": "2026-12-05 04:07",
+"commit": "01a26577+수정",
 "passed": 1,
 "failed": 0,
 "total": 1,
@@ -42904,8 +42817,8 @@
 },
 "text_style": {
 "name": "글자 문체 검사 (tools/text_lint.py)",
-"at": "2026-12-05 03:45",
-"commit": "03ad2ce1+수정",
+"at": "2026-12-05 04:07",
+"commit": "01a26577+수정",
 "passed": 1,
 "failed": 0,
 "total": 1,
@@ -43076,7 +42989,7 @@
 }
 ],
 "releasesUrl": "https://github.com/qtdqtd002-coder/coop-defense/releases",
-"sourceAt": "2026-12-05 03:51",
-"generatedAt": "2026-12-05 03:51",
-"digest": "a89fa95b30f4c4d4"
+"sourceAt": "2026-12-05 04:13",
+"generatedAt": "2026-12-05 04:13",
+"digest": "e78ed217e28b2e85"
 }
