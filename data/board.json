@@ -1315,9 +1315,33 @@
 "lane": "통합(main)",
 "session": "",
 "owns": "모든 줄기가 합쳐지는 곳 · 최종 빌드",
-"order": "CD-0308",
-"head": "0ac3bef",
+"order": "CD-0311",
+"head": "8b728e3",
 "commits": [
+{
+"sha": "8b728e31",
+"at": "2026-12-05 13:05",
+"ts": 1796443507,
+"msg": "기록: CD-0311 병합 — devlog 12-05(뽑기 카드·배너) · checks(main a4c3100d check 통과)"
+},
+{
+"sha": "a4c3100d",
+"at": "2026-12-05 13:01",
+"ts": 1796443299,
+"msg": "병합: cd-0311 — 폴리싱 ⑥ 뽑기 카드 + 배너(#130)"
+},
+{
+"sha": "d0f59048",
+"at": "2026-12-05 12:56",
+"ts": 1796442993,
+"msg": "CD-0311 90-close — ⑦ CD-0312 합침 기록"
+},
+{
+"sha": "426c592c",
+"at": "2026-12-05 12:53",
+"ts": 1796442784,
+"msg": "병합: main → cd-0311 (⑦ CD-0312) — 하드코딩 기준선은 양쪽 낮춘 값 살림(BoxScreen 37 · CharacterScreen 47), 래칫 통과"
+},
 {
 "sha": "0ac3befa",
 "at": "2026-12-05 12:49",
@@ -1325,34 +1349,10 @@
 "msg": "기록: CD-0312 병합 — devlog 12-05(화면 마감) · checks(main 0a598f91 check 통과)"
 },
 {
-"sha": "0a598f91",
-"at": "2026-12-05 12:46",
-"ts": 1796442368,
-"msg": "병합: cd-0312 — 폴리싱 ⑦ 화면 마감 전부(#131)"
-},
-{
-"sha": "77bc412c",
-"at": "2026-12-05 12:40",
-"ts": 1796442059,
-"msg": "병합: main(78080512 — CD-0308·CD-0314) → cd-0312 · validate_data·칸 설명 사전 충돌은 양쪽 블록 모두 살림 · 90-close 빌드 QA PlayMode 목록"
-},
-{
-"sha": "78080512",
-"at": "2026-12-05 12:35",
-"ts": 1796441721,
-"msg": "기록: CD-0314 병합 — devlog 12-05(몬스터 동선 안내) · checks(main 9e2e2bec check 통과)"
-},
-{
-"sha": "9e2e2bec",
-"at": "2026-12-05 12:31",
-"ts": 1796441516,
-"msg": "병합: cd-0314 — 폴리싱 ⑨ 몬스터 동선 안내(#133)"
-},
-{
-"sha": "112321e1",
-"at": "2026-12-05 12:31",
-"ts": 1796441494,
-"msg": "CD-0312 마감 — 자체 진단 고침(컴파일 오류 4·이름 창 조건·랭킹 단상·TMP 태그 등) · 새 .cs meta · 칸 설명 19칸 · 결정 0355~0359 · EditMode 필터 통과 · 90-close · stage 마감"
+"sha": "8713ce34",
+"at": "2026-12-05 12:49",
+"ts": 1796442566,
+"msg": "CD-0311 마감 기록 — 90-close(관제에 넘길 요약·해 볼 것·구조 점검·리뷰) · stage 마감"
 }
 ],
 "dirtyCount": 528,
@@ -1392,10 +1392,10 @@
 ],
 "lastEdit": "2026-12-04 18:40",
 "lastEditTs": 1796377201.6641426,
-"lastCommitTs": 1796442577,
+"lastCommitTs": 1796443507,
 "unpushed": 0,
 "notInMain": 0,
-"today": 34
+"today": 49
 },
 {
 "branch": "cd-0311",
@@ -1403,8 +1403,26 @@
 "session": "",
 "owns": "",
 "order": "CD-0311",
-"head": "8713ce3",
+"head": "d0f5904",
 "commits": [
+{
+"sha": "d0f59048",
+"at": "2026-12-05 12:56",
+"ts": 1796442993,
+"msg": "CD-0311 90-close — ⑦ CD-0312 합침 기록"
+},
+{
+"sha": "426c592c",
+"at": "2026-12-05 12:53",
+"ts": 1796442784,
+"msg": "병합: main → cd-0311 (⑦ CD-0312) — 하드코딩 기준선은 양쪽 낮춘 값 살림(BoxScreen 37 · CharacterScreen 47), 래칫 통과"
+},
+{
+"sha": "0ac3befa",
+"at": "2026-12-05 12:49",
+"ts": 1796442577,
+"msg": "기록: CD-0312 병합 — devlog 12-05(화면 마감) · checks(main 0a598f91 check 통과)"
+},
 {
 "sha": "8713ce34",
 "at": "2026-12-05 12:49",
@@ -1412,98 +1430,26 @@
 "msg": "CD-0311 마감 기록 — 90-close(관제에 넘길 요약·해 볼 것·구조 점검·리뷰) · stage 마감"
 },
 {
+"sha": "0a598f91",
+"at": "2026-12-05 12:46",
+"ts": 1796442368,
+"msg": "병합: cd-0312 — 폴리싱 ⑦ 화면 마감 전부(#131)"
+},
+{
 "sha": "3cbd1134",
 "at": "2026-12-05 12:45",
 "ts": 1796442353,
 "msg": "병합: main → cd-0311 (CD-0314 기록)"
-},
-{
-"sha": "c7ac0edf",
-"at": "2026-12-05 12:45",
-"ts": 1796442349,
-"msg": "CD-0311 Unity 반입 — 배너 그림 2장 카탈로그·Addressables 등록(.meta 는 Unity 생성) · 뒤판 모서리를 창 모서리만큼 투명(RGBA, 그림 규격) · 그림 검사 WIDE 에 두 장 · 받아들이기 도구 같은 결과 · 작업실 칸 설명 kujiBanner·kujiCards 23칸"
-},
-{
-"sha": "cb658e8a",
-"at": "2026-12-05 12:38",
-"ts": 1796441890,
-"msg": "CD-0311 결정 0350~0354 — 뽑기 판 두 구역·카드, 그림은 데이터에서, 10장 카드 뒤집기·P3·P4, 배너 창, 꼬리표 2색·확률 둘째 자리"
-},
-{
-"sha": "8b3f1212",
-"at": "2026-12-05 12:37",
-"ts": 1796441837,
-"msg": "CD-0311 자체 진단 고침 — 카드 꼬리표 글자는 TextStyle.SoftText(BoxScreen 안 private 클래스 접근 오류) · ④ 뒤 돌아온 A 카드에서 반짝임·소리·진동 되풀이 안 함 · 남은 빈 주석 정리"
-},
-{
-"sha": "8747343f",
-"at": "2026-12-05 12:35",
-"ts": 1796441745,
-"msg": "병합: main → cd-0311 (CD-0314 몬스터 동선 안내) — look.json·LookData·장부는 kujiBanner·kujiCards 와 routeGuide 둘 다 살림"
 }
 ],
 "dirtyCount": 0,
 "dirty": [],
 "lastEdit": "",
 "lastEditTs": 0,
-"lastCommitTs": 1796442566,
-"unpushed": 11,
-"notInMain": 11,
-"today": 38
-},
-{
-"branch": "cd-0312",
-"lane": "cd-0312",
-"session": "",
-"owns": "",
-"order": "CD-0314",
-"head": "77bc412",
-"commits": [
-{
-"sha": "77bc412c",
-"at": "2026-12-05 12:40",
-"ts": 1796442059,
-"msg": "병합: main(78080512 — CD-0308·CD-0314) → cd-0312 · validate_data·칸 설명 사전 충돌은 양쪽 블록 모두 살림 · 90-close 빌드 QA PlayMode 목록"
-},
-{
-"sha": "78080512",
-"at": "2026-12-05 12:35",
-"ts": 1796441721,
-"msg": "기록: CD-0314 병합 — devlog 12-05(몬스터 동선 안내) · checks(main 9e2e2bec check 통과)"
-},
-{
-"sha": "9e2e2bec",
-"at": "2026-12-05 12:31",
-"ts": 1796441516,
-"msg": "병합: cd-0314 — 폴리싱 ⑨ 몬스터 동선 안내(#133)"
-},
-{
-"sha": "112321e1",
-"at": "2026-12-05 12:31",
-"ts": 1796441494,
-"msg": "CD-0312 마감 — 자체 진단 고침(컴파일 오류 4·이름 창 조건·랭킹 단상·TMP 태그 등) · 새 .cs meta · 칸 설명 19칸 · 결정 0355~0359 · EditMode 필터 통과 · 90-close · stage 마감"
-},
-{
-"sha": "48f9fcdd",
-"at": "2026-12-05 12:26",
-"ts": 1796441202,
-"msg": "CD-0314 반영 — 몬스터 동선 안내: 웨이브 카운트 동안 꺾쇠가 길을 한 번 훑음(결정 0365~0368)"
-},
-{
-"sha": "136510f5",
-"at": "2026-12-05 12:19",
-"ts": 1796440758,
-"msg": "CD-0312 2단계 1차 — 화면 묶음 A~G 반영(로비·영웅·상점·첫 실행·미션·업적·패스·설정·소셜·결과·판 안 창) · 공통 ScreenFinish/ScreenLook · look.json screen · 글자 ui_text·system_text 합침 · 래칫 기준선 내림(컴파일 확인 전)"
-}
-],
-"dirtyCount": 0,
-"dirty": [],
-"lastEdit": "",
-"lastEditTs": 0,
-"lastCommitTs": 1796442059,
+"lastCommitTs": 1796442993,
 "unpushed": 0,
 "notInMain": 0,
-"today": 32
+"today": 47
 },
 {
 "branch": "cd-0313",
@@ -1550,27 +1496,43 @@
 "msg": "CD-0314 반영 — 몬스터 동선 안내: 웨이브 카운트 동안 꺾쇠가 길을 한 번 훑음(결정 0365~0368)"
 }
 ],
-"dirtyCount": 4,
+"dirtyCount": 38,
 "dirty": [
 {
-"file": "art/tools/map_tone.py",
-"at": "2026-12-05 12:47"
+"file": "studio/orders/CD-0313-폴리싱-맵-색-보정-중간안-132/00-order.md",
+"at": "2026-12-05 13:04"
 },
 {
-"file": "studio/codex-usage.jsonl",
-"at": "2026-12-05 12:45"
+"file": "studio/orders/CD-0313-폴리싱-맵-색-보정-중간안-132/15-draft.md",
+"at": "2026-12-05 13:04"
 },
 {
-"file": "art/tools/check.py",
-"at": "2026-12-05 12:44"
+"file": "studio/assets-ledger.csv",
+"at": "2026-12-05 13:03"
 },
 {
-"file": "art/tools/map_tone.json",
-"at": "2026-12-05 12:44"
+"file": "studio/art-manifest.json",
+"at": "2026-12-05 13:03"
+},
+{
+"file": "UnityProject/Assets/_Game/Resources/Data/maps.json",
+"at": "2026-12-05 13:03"
+},
+{
+"file": "UnityProject/Assets/_Game/Resources/Data/assets.json",
+"at": "2026-12-05 13:03"
+},
+{
+"file": "Data/maps.json",
+"at": "2026-12-05 13:03"
+},
+{
+"file": "studio/orders/CD-0313-폴리싱-맵-색-보정-중간안-132/_research/eval_values.txt",
+"at": "2026-12-05 13:03"
 }
 ],
-"lastEdit": "2026-12-05 12:47",
-"lastEditTs": 1796442455.425742,
+"lastEdit": "2026-12-05 13:04",
+"lastEditTs": 1796443462.0485446,
 "lastCommitTs": 1796442533,
 "unpushed": 3,
 "notInMain": 3,
@@ -1579,11 +1541,11 @@
 ],
 "recent": {
 "hours": 24,
-"commits": 34,
+"commits": 36,
 "byOrder": [
 [
 "CD-0311",
-8
+10
 ],
 [
 "CD-0307",
@@ -1615,6 +1577,16 @@
 ]
 ],
 "latest": [
+{
+"sha": "8b728e31",
+"at": "2026-12-05 13:05",
+"msg": "기록: CD-0311 병합 — devlog 12-05(뽑기 카드·배너) · checks(main a4c3100d check 통과)"
+},
+{
+"sha": "d0f59048",
+"at": "2026-12-05 12:56",
+"msg": "CD-0311 90-close — ⑦ CD-0312 합침 기록"
+},
 {
 "sha": "0ac3befa",
 "at": "2026-12-05 12:49",
@@ -1654,16 +1626,6 @@
 "sha": "6f702c96",
 "at": "2026-12-05 12:35",
 "msg": "CD-0311 반영 — 뽑기 카드·배너 창: 상위상/하위상 구역·크기별 카드·실루엣·10장 뒤집기·NEW·A 카드 뒤 A상 연출(P4)·배너 창 인물 1명"
-},
-{
-"sha": "112321e1",
-"at": "2026-12-05 12:31",
-"msg": "CD-0312 마감 — 자체 진단 고침(컴파일 오류 4·이름 창 조건·랭킹 단상·TMP 태그 등) · 새 .cs meta · 칸 설명 19칸 · 결정 0355~0359 · EditMode 필터 통과 · 90-close · stage 마감"
-},
-{
-"sha": "44ddf2ba",
-"at": "2026-12-05 12:29",
-"msg": "CD-0313 시안·사양 — 맵 바닥 중간안: 맵 6장 전수 측정 · 2챕터 세 안 비교(1080×1920/2400) · 웨이브 후반 100% · 검사 기준 초안 T1~T6 · 맵별 처리표 · 공용 블록 세트 구조 제안"
 }
 ]
 },
@@ -15847,8 +15809,8 @@
 {
 "id": "CD-0311",
 "title": "폴리싱 ⑥ 뽑기 카드 + 배너(#130)",
-"branch": "cd-0311",
-"updated": "2026-12-05 12:49",
+"branch": "main",
+"updated": "2026-12-05 12:56",
 "files": [
 "00-order.md",
 "10-spec.md",
@@ -15905,7 +15867,7 @@
 "id": "CD-0313",
 "title": "폴리싱 ⑧ 맵 색 보정 — 중간안(#132)",
 "branch": "cd-0313",
-"updated": "2026-12-05 12:48",
+"updated": "2026-12-05 13:04",
 "files": [
 "00-order.md",
 "10-spec.md",
@@ -17803,6 +17765,19 @@
 "createdAt": "2026-12-05 02:58",
 "seen": true,
 "url": "https://github.com/qtdqtd002-coder/coop-defense/issues/137"
+},
+{
+"no": 138,
+"title": "화면 마감 남은 것 — 그림 7건 + 코드 후속(⑦ 후속)",
+"state": "open",
+"phase": "done",
+"imp": "mid",
+"orders": [
+"CD-0312"
+],
+"createdAt": "2026-12-05 03:50",
+"seen": true,
+"url": "https://github.com/qtdqtd002-coder/coop-defense/issues/138"
 }
 ],
 "versions": [
@@ -20147,7 +20122,7 @@
 "date": "2026-12-05",
 "by": "",
 "html": "",
-"branch": "cd-0311",
+"branch": "main",
 "dirty": false
 },
 {
@@ -20158,7 +20133,7 @@
 "date": "2026-12-05",
 "by": "",
 "html": "",
-"branch": "cd-0311",
+"branch": "main",
 "dirty": false
 },
 {
@@ -20169,7 +20144,7 @@
 "date": "2026-12-05",
 "by": "",
 "html": "",
-"branch": "cd-0311",
+"branch": "main",
 "dirty": false
 },
 {
@@ -20180,7 +20155,7 @@
 "date": "2026-12-05",
 "by": "",
 "html": "",
-"branch": "cd-0311",
+"branch": "main",
 "dirty": false
 },
 {
@@ -20191,7 +20166,7 @@
 "date": "2026-12-05",
 "by": "",
 "html": "",
-"branch": "cd-0311",
+"branch": "main",
 "dirty": false
 },
 {
@@ -20248,6 +20223,50 @@
 "html": "",
 "branch": "main",
 "dirty": false
+},
+{
+"id": "0360",
+"title": "맵 바닥 검사 기준 T1~T6 — 길 잔무늬 · 길/블록 명도 차 · 장식 칸 · 색 수 · 판 밖 · 길 밝기",
+"status": "",
+"kind": "confirmed",
+"date": "2026-12-05",
+"by": "",
+"html": "",
+"branch": "cd-0313",
+"dirty": true
+},
+{
+"id": "0361",
+"title": "공용 블록 세트 `map/block` — 2톤 체커 + 앞면 테, 목책·기둥 없음, 맵 색은 fortTint",
+"status": "",
+"kind": "confirmed",
+"date": "2026-12-05",
+"by": "",
+"html": "",
+"branch": "cd-0313",
+"dirty": true
+},
+{
+"id": "0362",
+"title": "`viewBoard[n].dim` — 판 밖·장식 칸을 데이터 값(퍼센트)으로 어둡게",
+"status": "",
+"kind": "confirmed",
+"date": "2026-12-05",
+"by": "",
+"html": "",
+"branch": "cd-0313",
+"dirty": true
+},
+{
+"id": "0363",
+"title": "맵별 처리 — 값으로 고친 것 / 다시 그릴 목록(⑩ 이 2챕터 먼저)",
+"status": "",
+"kind": "confirmed",
+"date": "2026-12-05",
+"by": "",
+"html": "",
+"branch": "cd-0313",
+"dirty": true
 },
 {
 "id": "0365",
@@ -25672,11 +25691,15 @@
 "id": "gate_03",
 "name": "목책 관문",
 "viewArt": "map/gate_03",
-"viewFort": "map/fort",
+"viewFort": "map/block",
 "viewTint": null,
 "viewBoard": {
 "1": {
 "art": "map/gate_03/board",
+"fortTint": "#ADC57F",
+"dim": {
+"deco": 10
+},
 "back": {
 "art": "map/gate_03/back",
 "cell": 128,
@@ -25817,18 +25840,21 @@
 "id": "gate_04",
 "name": "갈대 관문",
 "viewArt": "map/gate_04",
-"viewFort": "map/fort",
+"viewFort": "map/block",
 "viewTint": null,
 "viewBoard": {
 "1": {
 "art": "map/gate_04/board",
+"fortTint": "#A1BE95",
+"dim": {
+"deco": 20
+},
 "back": {
 "art": "map/gate_04/back",
 "cell": 128,
 "left": 512,
 "top": 960
 },
-"fortTint": "#C2CAE0",
 "cell": 180,
 "top": 630,
 "sway": "map/gate_04/board_sway",
@@ -26014,11 +26040,16 @@
 "id": "coop_2p",
 "name": "협동 2인 맵",
 "viewArt": "map/coop_2p",
-"viewFort": "map/fort",
+"viewFort": "map/block",
 "viewTint": null,
 "viewBoard": {
 "2": {
 "art": "map/coop_2p/board",
+"fortTint": "#A29D7B",
+"dim": {
+"outside": 45,
+"deco": 25
+},
 "back": {
 "art": "map/coop_2p/back",
 "cell": 128,
@@ -26719,11 +26750,15 @@
 "id": "gate_05",
 "name": "눈 덮인 고개",
 "viewArt": "map/gate_05",
-"viewFort": "map/fort",
+"viewFort": "map/block",
 "viewTint": null,
 "viewBoard": {
 "1": {
 "art": "map/gate_05/board",
+"fortTint": "#C1CDE1",
+"dim": {
+"deco": 15
+},
 "back": {
 "art": "map/gate_05/back",
 "cell": 128,
@@ -26869,11 +26904,12 @@
 "id": "gate_06",
 "name": "용암 협곡",
 "viewArt": "map/gate_06",
-"viewFort": "map/fort",
+"viewFort": "map/block",
 "viewTint": null,
 "viewBoard": {
 "1": {
 "art": "map/gate_06/board",
+"fortTint": "#C1AB8F",
 "back": {
 "art": "map/gate_06/back",
 "cell": 128,
@@ -27051,11 +27087,15 @@
 "id": "gate_07",
 "name": "균열 폐허",
 "viewArt": "map/gate_07",
-"viewFort": "map/fort",
+"viewFort": "map/block",
 "viewTint": null,
 "viewBoard": {
 "1": {
 "art": "map/gate_07/board",
+"fortTint": "#757D79",
+"dim": {
+"deco": 20
+},
 "back": {
 "art": "map/gate_07/back",
 "cell": 128,
@@ -27202,9 +27242,9 @@
 }
 ]
 },
-"at": "2026-11-29 10:21",
-"branch": "main",
-"dirty": false
+"at": "2026-12-05 13:03",
+"branch": "cd-0313",
+"dirty": true
 },
 "missions": {
 "data": {
@@ -34794,6 +34834,24 @@
 "hasFile": true
 },
 {
+"id": "map/block/deck",
+"group": "map",
+"title": "공용 블록 윗면(2톤 체커)",
+"brief": "512x512 RGB, 2x2칸 체커(칸당 256px), 사방 이음 · 밝은 무채 올리브 두 톤 L*86/74 · 맵 색은 fortTint(CD-0313 결정 0361)",
+"status": "draft",
+"address": "map/block/deck",
+"hasFile": true
+},
+{
+"id": "map/block/rim",
+"group": "map",
+"title": "공용 블록 테(9-slice, 아래 = 앞면 테)",
+"brief": "256x256 RGBA, 가운데 빔, 9-slice 위·좌·우 32(밝은 윗테+바깥 잉크)/아래 52(앞면 테 L*54) · 목책·기둥 없음(CD-0313 결정 0361)",
+"status": "draft",
+"address": "map/block/rim",
+"hasFile": true
+},
+{
 "id": "illust/legend/human_waldemar",
 "group": "legend",
 "title": "전설 일러스트 human_waldemar",
@@ -38150,29 +38208,11 @@
 "status": "draft",
 "address": "ui/event_motif_green",
 "hasFile": true
-},
-{
-"id": "box/banner_fig_vermilia",
-"group": "ui",
-"title": "뽑기 배너 «창» 인물: 선물 상자 뒤 베르밀리아(손 흔들기)",
-"brief": "투명 · 폭 768 · 테두리 없음 · 창 폭 × figWidth 로 그림, 뿔·머리 위·날개 끝·손만 창 테 밖 · CD-0311 후보 1(사용자 2026-12-05)",
-"status": "draft",
-"address": "box/banner_fig_vermilia",
-"hasFile": true
-},
-{
-"id": "box/banner_back_stall",
-"group": "ui",
-"title": "뽑기 배너 «창» 뒤판: 천막 무대 + 금빛 햇살",
-"brief": "불투명(모서리만 창 모서리만큼 투명) · 창 비율 cover · 폭 768 · 인물 뒤 · CD-0311",
-"status": "draft",
-"address": "box/banner_back_stall",
-"hasFile": true
 }
 ],
-"at": "2026-12-05 12:42",
-"branch": "cd-0311",
-"dirty": false
+"at": "2026-12-05 13:03",
+"branch": "cd-0313",
+"dirty": true
 },
 "gallery": {
 "v": 1,
@@ -38866,6 +38906,16 @@
 "f": "data/art/dcab1f7629313d4d67b4.bin",
 "w": 256,
 "h": 512
+},
+"map/block/deck": {
+"f": "data/art/60edc5f97245ee88b7a4.bin",
+"w": 512,
+"h": 512
+},
+"map/block/rim": {
+"f": "data/art/74482620198fdd2be8e3.bin",
+"w": 256,
+"h": 256
 },
 "illust/legend/human_waldemar": {
 "f": "data/art/ad7d61bfe345be862ecf.bin",
@@ -40691,16 +40741,6 @@
 "f": "data/art/cff491e9239dbd54baf9.bin",
 "w": 512,
 "h": 512
-},
-"box/banner_fig_vermilia": {
-"f": "data/art/f7bb39b331eb4883b50f.bin",
-"w": 768,
-"h": 553
-},
-"box/banner_back_stall": {
-"f": "data/art/9ff04d183cdd245105c9.bin",
-"w": 768,
-"h": 384
 }
 },
 "keyAt": "2026-11-16 17:14"
@@ -43073,8 +43113,8 @@
 "state": "final"
 }
 ],
-"at": "2026-12-05 12:08",
-"branch": "cd-0311"
+"at": "2026-12-05 12:56",
+"branch": "main"
 }
 },
 "devlog": [
@@ -43088,8 +43128,8 @@
 {
 "file": "2026-12-05.md",
 "title": "2026-12-05",
-"html": "<h3>폴리싱 묶음 — 시안 게이트로 진행</h3>\n<ul>\n<li>사용자 지시(12-05): 벤치마킹 세션의 폴리싱 계획(주문 11개 CD-0306~0316, 결정서 https://claude.ai/artifact/Whrc5XCP3pBTVyVCA6M4n3)을 진행하되, 반영 전에 시안·사양을 요약 보고 → 컨펌 → 반영. 결정서 시안을 그대로 만들지 말고 실서비스 기준으로 한 번 더 폴리싱.\n</li>\n<li>동시 진행: ① UI 부품 규격(CD-0306) · ② 전투 손맛(CD-0307) · ④ 전설 등장 컷인 v2(CD-0309). 셋 다 시안 보고 → 사용자 «추천안대로» 컨펌 → 반영.\n</li>\n<li>후속 접수: #136 설정 «화면 흔들림 끄기»(CD-0317, ② 시안 결정 ④).\n</li></ul>\n<h3>CD-0309 병합 — 전설 등장 컷인 v2(#128)</h3>\n<ul>\n<li>띠 하나 → 흰 실루엣 → 색 → 칭호·이름 가로, 1.1초 + 퇴장 0.2초(«화면을 누르면 계속» 글자 뺌), 탭 0.2초 안 닫힘, 처음 0.2초 연타 무시.\n</li>\n<li>다듬은 점: 진입 살짝 넘침 · 띠 감속 · 전설 전용 흰빛 번쩍 · 이름 도장 · 어두운 원화용 뒤 빛무리 · 소리 0.40초(색 도는 순간).\n</li>\n<li>값은 <code>look.json legendCutin</code>, 원화별 미세 조정 <code>overrides</code>(기본 비움) · 결정 0345.\n</li>\n<li>확인: merge_check PASS · EditMode 필터 11/11 · 자체 진단 지적 6 고침 6.\n</li>\n<li>남은 것: 실피나·베르밀리아 칭호(결정 0210 3번, 사용자 결정 대기 — 정해지면 Data 한 줄) · PlayMode <code>Cd32LegendTests</code> 한 줄 바뀜 → 빌드 QA 때 PlayMode 묶음에서.\n</li></ul>\n<h3>CD-0306 병합 — UI 부품 규격(#125)</h3>\n<ul>\n<li>버튼을 역할로 부름: 주요 주황(화면·창마다 1개) · 보조 청록 · 위험 빨강 · 조용 양피지 · 가격(재화+수) · 못 누름 회색. 크기 L120/M96/S80, 누름 영역 126 이상(닫기 132).\n</li>\n<li>켬/끔 스위치(줄 전체 누름) · 분류 탭 고른 칸 남색(종족 필터 7칸 포함, 로비 싱글/협동만 남색 유리 홈 예외) · 닫기/뒤로 양피지 사각 하나 · 못 누름을 누르면 이유 알림 · 가격 부족은 숫자만 빨강.\n</li>\n<li>판 밖 바탕 규칙(내 것=남색 · 사고 뽑기=나무 천막 · 잠깐 창=양피지 · 이벤트·패스=그림 틀), 업적은 지금 그대로.\n</li>\n<li>결정 0325·0326 · 일시정지·결과 창도 이 주문에서.\n</li>\n<li>확인: merge_check PASS · EditMode 필터 49클래스 690/691 → 옛 색 기대값 고쳐 24/24 · 자체 진단 지적 4 고침 4 · 래칫 기준선 8곳 낮춤.\n</li>\n<li>넘긴 것: «진행 중» 점은 ⑦, 시즌 패스 그림 틀은 따로 주문, 협동 난이도 카드는 그대로.\n</li></ul>\n<h3>CD-0307 병합 — 전투 손맛(#126)</h3>\n<ul>\n<li>공격: 명중마다 깔리던 지름 150 흰 빛 덩어리 → 56px 날카로운 섬광(크림·금 + 짙은 밑그림자), 영웅 단계가 높을수록 1.0→1.38배. 종족 색 없음(결정 1).\n</li>\n<li>맞음: 맞은 몬스터만 0.13초 흰 번쩍(같은 몬스터 0.25초에 1번) · 일반 몬스터 72×9 막대는 맞은 뒤 2초, 깎인 흰 잔상 · 현상금은 머리 위 금 테 막대+이름.\n</li>\n<li>4단계 등장: 보라 #A879F2 빛 모임 → 기둥 → 마법진(칸 안 ≤1.25칸) → 발밑 보라 고리, 흔들림 0.3→0.12.\n</li>\n<li>보스: 1.5배 · 붉은 가장자리 1번 · 흔들림 · 이름 띠 1.6초 → 접혀 상단 띠 밑 체력 띠로 고정.\n</li>\n<li>판 가림: 알림·현상금 띠 → 상단 띠 밑 칩 · 처치 보상은 처치 자리 숫자 · 능력치 카드는 고른 영웅 반대쪽.\n</li>\n<li>협동 띠: 남색 받침 + 빈 동료판 «동료»·기본 초상.\n</li>\n<li>FxTween 풀(매번 생성·삭제 → 재사용, 저사양 GC 줄임) · 값은 look.json.\n</li>\n<li>확인: merge_check PASS · EditMode 72/72 · 자체 진단 지적 3 고침 2. 남김: 이어하기 직후 등 드물게 현상금 «+N» 이 안 뜸(골드는 정상).\n</li>\n<li>빌드 QA 때: PlayMode Cd39OverlapTests(카드 아래 규칙) · 협동 캡처의 동료 초상 빈 것 확인.\n</li>\n<li>후속: #136 흔들림 끄기(CD-0317).\n</li></ul>\n<h3>CD-0308 병합 — 몬스터 반응(#127)</h3>\n<ul>\n<li>31종 리그에 움찔·센 움찔(치명타·전설 스킬)·쓰러짐 클립. 새 그림 없이 확정 그림을 자른 뼈를 움직임(Codex 0회). 몬스터 id 없이 «뼈 역할»(2족 14·4족 8·공중 8·뱀 1)로 한 번에 생성.\n</li>\n<li>움찔: 가장 움츠린 순간을 넉백 꼭짓점 0.06초로 — «번쩍 → 밀림+움츠림 → 되튐» 이 읽힘 · 동시 상한 0.25초에 12번(사용자 A). 쓰러짐: 멈칫 → 무너짐(2족 무릎·4족 배 깔기·공중 추락) → 디졸브, 0.68초(B). 보스 쓰러짐 0.8배 속도(C).\n</li>\n<li>0307 값 조정: 맞음 흰 번쩍 0.75 → 0.6(D, 웨이브 후반 큰 몬스터가 하얗게 덮이던 것).\n</li>\n<li>값은 look.json monsterReact(on=false 면 이전과 같음) · 그래픽 낮음은 지금 그대로.\n</li>\n<li>확인: merge_check PASS · EditMode 33/34(1 원래 건너뜀) · 80마리 최악 조건 +1.23ms·GC 0B · 자체 진단 지적 3 고침 3.\n</li>\n<li>메모리 시험(Cd234 MeasureRigMemory) 실패는 기존 실패: main 도 같은 Library 로 +6.99MB(아틀라스 4.55MB 로 잡힘), 이 주문 몫 +0.05MB → 빌드 QA 때 실기기로 다시 잰다.\n</li></ul>\n<h3>CD-0314 병합 — 몬스터 동선 안내(#133)</h3>\n<ul>\n<li>웨이브 카운트 5초 안에 균열 물결 → 흰 속·짙은 테 꺾쇠가 내 자리 길을 한 번 훑음(길 길이에 맞춰 1.3~2.2초, 가장 긴 길도 3.8초 안) → 관문에 닿으면 고리 + 하트. 글자·어둡게 없음.\n</li>\n<li>공중 첫 웨이브: 하늘색 점선 + 꺾쇠가 실제 비행 길(flyPaths, 꺾인 그대로) + 공중 표식 칩(Codex v1).\n</li>\n<li>맵 id 분기 없이 maps.json paths·flyPaths 만 읽음 · 값은 look.json routeGuide(on=false 로 끔) · 그래픽 낮음은 번짐만 끔.\n</li>\n<li>사용자 결정: 튜토리얼 땐 어둡게 한 판 위·말풍선 아래 · 새 챕터 맵마다 땅·공중 각 1번 · 도착 하트.\n</li>\n<li>확인: merge_check PASS · EditMode 72/72 · PlayMode Cd314 2/2·Cd179 · 자체 진단 지적 3 고침 3 · 결정 0365~0368.\n</li>\n<li>기존 실패 알림: tools/workbench/test_workbench.py 가 main 에서도 map_look_tests 정규식에서 멈춤(이 주문과 무관) → 따로 볼 것.\n</li>\n<li>빌드 QA 때: 튜토리얼 «곧 그림자 무리가 몰려와요» 단계 층 순서 · gate_07 웨이브 62 공중 길 · 협동은 내 자리 길만.\n</li></ul>\n<h3>CD-0312 병합 — 화면 마감 전부(#131)</h3>\n<ul>\n<li>화면 감사 227건 분류 → ⑦ 몫 128건(고칠 것 121 + 사용자 결정 7)을 화면 묶음 A~G 로 반영: 했다 138줄 · 안 함 15줄.\n</li>\n<li>로비: 무대 가운데 알림 → 프로필 띠 아래 칩 · EVENT 입구를 레일로(영어 이름표 없앰) · 발밑 «오늘의 목표» 띠 · 행동력 0 이면 [출전] 비용 숨김.\n</li>\n<li>영웅: [모두 레벨 업] 하단 고정 띠 · 카드 = 이름만 + 굵은 막대 · 상세 «60/2» → «보유 60».\n</li>\n<li>시즌 패스·미션·업적: 받기 칸 아무거나 = 전부 받기(떠 있던 [모두 받기] 없앰) · «보상 N개를 받았어요» 묶음 띠 · «프리미엄 패스» · 계정 레벨 업 창이 먼저, 보상 창은 그 뒤(CD-0287 과 반대).\n</li>\n<li>공통: 창 높이 = 내용 · 겹쳐 뜨는 창은 대기열로 하나씩 · 첫 실행 «확인 중 ···»(1.5초)·«연결이 끊겼어요»(10초) · 새 계정 1-1 첫 승리 뒤 이름 정하기 창 · 칸 팝업 «합성 2/3» · 신고 «차단도 함께» 기본 켬.\n</li>\n<li>구조: View/ScreenLook.cs + UI/ScreenFinish.cs · look.json screen · lobby.json layout · 공용 부품은 안 건드림 · 래칫 기준선 내림(ui_text 513 → 437).\n</li>\n<li>확인: merge_check PASS(③·⑨ 와 겹친 validate_data·workbench look.json 은 양쪽 살림) · Unity 컴파일 + EditMode 필터 21클래스 · 자체 진단 지적 16 고침 13 · 결정 0355~0359.\n</li>\n<li>하지 않음: IG-29(HUD 숫자 줄임, CD-0204 사용자 결정과 충돌).\n</li>\n<li>빌드 QA 때: 고쳤지만 안 돌린 PlayMode 16파일 · 90-close «해 볼 것» 1~9.\n</li>\n<li>남은 것 → 후속 주문: 그림 7건(레일 아이콘·로비 배경 층·인트로 균열·기본 초상 등) · 코드 후속([다시 시도] 실제 재확인·친구 초대 띠·알림 칩·재화 [+] 등).\n</li></ul>",
-"at": "2026-12-05 12:46",
+"html": "<h3>폴리싱 묶음 — 시안 게이트로 진행</h3>\n<ul>\n<li>사용자 지시(12-05): 벤치마킹 세션의 폴리싱 계획(주문 11개 CD-0306~0316, 결정서 https://claude.ai/artifact/Whrc5XCP3pBTVyVCA6M4n3)을 진행하되, 반영 전에 시안·사양을 요약 보고 → 컨펌 → 반영. 결정서 시안을 그대로 만들지 말고 실서비스 기준으로 한 번 더 폴리싱.\n</li>\n<li>동시 진행: ① UI 부품 규격(CD-0306) · ② 전투 손맛(CD-0307) · ④ 전설 등장 컷인 v2(CD-0309). 셋 다 시안 보고 → 사용자 «추천안대로» 컨펌 → 반영.\n</li>\n<li>후속 접수: #136 설정 «화면 흔들림 끄기»(CD-0317, ② 시안 결정 ④).\n</li></ul>\n<h3>CD-0309 병합 — 전설 등장 컷인 v2(#128)</h3>\n<ul>\n<li>띠 하나 → 흰 실루엣 → 색 → 칭호·이름 가로, 1.1초 + 퇴장 0.2초(«화면을 누르면 계속» 글자 뺌), 탭 0.2초 안 닫힘, 처음 0.2초 연타 무시.\n</li>\n<li>다듬은 점: 진입 살짝 넘침 · 띠 감속 · 전설 전용 흰빛 번쩍 · 이름 도장 · 어두운 원화용 뒤 빛무리 · 소리 0.40초(색 도는 순간).\n</li>\n<li>값은 <code>look.json legendCutin</code>, 원화별 미세 조정 <code>overrides</code>(기본 비움) · 결정 0345.\n</li>\n<li>확인: merge_check PASS · EditMode 필터 11/11 · 자체 진단 지적 6 고침 6.\n</li>\n<li>남은 것: 실피나·베르밀리아 칭호(결정 0210 3번, 사용자 결정 대기 — 정해지면 Data 한 줄) · PlayMode <code>Cd32LegendTests</code> 한 줄 바뀜 → 빌드 QA 때 PlayMode 묶음에서.\n</li></ul>\n<h3>CD-0306 병합 — UI 부품 규격(#125)</h3>\n<ul>\n<li>버튼을 역할로 부름: 주요 주황(화면·창마다 1개) · 보조 청록 · 위험 빨강 · 조용 양피지 · 가격(재화+수) · 못 누름 회색. 크기 L120/M96/S80, 누름 영역 126 이상(닫기 132).\n</li>\n<li>켬/끔 스위치(줄 전체 누름) · 분류 탭 고른 칸 남색(종족 필터 7칸 포함, 로비 싱글/협동만 남색 유리 홈 예외) · 닫기/뒤로 양피지 사각 하나 · 못 누름을 누르면 이유 알림 · 가격 부족은 숫자만 빨강.\n</li>\n<li>판 밖 바탕 규칙(내 것=남색 · 사고 뽑기=나무 천막 · 잠깐 창=양피지 · 이벤트·패스=그림 틀), 업적은 지금 그대로.\n</li>\n<li>결정 0325·0326 · 일시정지·결과 창도 이 주문에서.\n</li>\n<li>확인: merge_check PASS · EditMode 필터 49클래스 690/691 → 옛 색 기대값 고쳐 24/24 · 자체 진단 지적 4 고침 4 · 래칫 기준선 8곳 낮춤.\n</li>\n<li>넘긴 것: «진행 중» 점은 ⑦, 시즌 패스 그림 틀은 따로 주문, 협동 난이도 카드는 그대로.\n</li></ul>\n<h3>CD-0307 병합 — 전투 손맛(#126)</h3>\n<ul>\n<li>공격: 명중마다 깔리던 지름 150 흰 빛 덩어리 → 56px 날카로운 섬광(크림·금 + 짙은 밑그림자), 영웅 단계가 높을수록 1.0→1.38배. 종족 색 없음(결정 1).\n</li>\n<li>맞음: 맞은 몬스터만 0.13초 흰 번쩍(같은 몬스터 0.25초에 1번) · 일반 몬스터 72×9 막대는 맞은 뒤 2초, 깎인 흰 잔상 · 현상금은 머리 위 금 테 막대+이름.\n</li>\n<li>4단계 등장: 보라 #A879F2 빛 모임 → 기둥 → 마법진(칸 안 ≤1.25칸) → 발밑 보라 고리, 흔들림 0.3→0.12.\n</li>\n<li>보스: 1.5배 · 붉은 가장자리 1번 · 흔들림 · 이름 띠 1.6초 → 접혀 상단 띠 밑 체력 띠로 고정.\n</li>\n<li>판 가림: 알림·현상금 띠 → 상단 띠 밑 칩 · 처치 보상은 처치 자리 숫자 · 능력치 카드는 고른 영웅 반대쪽.\n</li>\n<li>협동 띠: 남색 받침 + 빈 동료판 «동료»·기본 초상.\n</li>\n<li>FxTween 풀(매번 생성·삭제 → 재사용, 저사양 GC 줄임) · 값은 look.json.\n</li>\n<li>확인: merge_check PASS · EditMode 72/72 · 자체 진단 지적 3 고침 2. 남김: 이어하기 직후 등 드물게 현상금 «+N» 이 안 뜸(골드는 정상).\n</li>\n<li>빌드 QA 때: PlayMode Cd39OverlapTests(카드 아래 규칙) · 협동 캡처의 동료 초상 빈 것 확인.\n</li>\n<li>후속: #136 흔들림 끄기(CD-0317).\n</li></ul>\n<h3>CD-0308 병합 — 몬스터 반응(#127)</h3>\n<ul>\n<li>31종 리그에 움찔·센 움찔(치명타·전설 스킬)·쓰러짐 클립. 새 그림 없이 확정 그림을 자른 뼈를 움직임(Codex 0회). 몬스터 id 없이 «뼈 역할»(2족 14·4족 8·공중 8·뱀 1)로 한 번에 생성.\n</li>\n<li>움찔: 가장 움츠린 순간을 넉백 꼭짓점 0.06초로 — «번쩍 → 밀림+움츠림 → 되튐» 이 읽힘 · 동시 상한 0.25초에 12번(사용자 A). 쓰러짐: 멈칫 → 무너짐(2족 무릎·4족 배 깔기·공중 추락) → 디졸브, 0.68초(B). 보스 쓰러짐 0.8배 속도(C).\n</li>\n<li>0307 값 조정: 맞음 흰 번쩍 0.75 → 0.6(D, 웨이브 후반 큰 몬스터가 하얗게 덮이던 것).\n</li>\n<li>값은 look.json monsterReact(on=false 면 이전과 같음) · 그래픽 낮음은 지금 그대로.\n</li>\n<li>확인: merge_check PASS · EditMode 33/34(1 원래 건너뜀) · 80마리 최악 조건 +1.23ms·GC 0B · 자체 진단 지적 3 고침 3.\n</li>\n<li>메모리 시험(Cd234 MeasureRigMemory) 실패는 기존 실패: main 도 같은 Library 로 +6.99MB(아틀라스 4.55MB 로 잡힘), 이 주문 몫 +0.05MB → 빌드 QA 때 실기기로 다시 잰다.\n</li></ul>\n<h3>CD-0314 병합 — 몬스터 동선 안내(#133)</h3>\n<ul>\n<li>웨이브 카운트 5초 안에 균열 물결 → 흰 속·짙은 테 꺾쇠가 내 자리 길을 한 번 훑음(길 길이에 맞춰 1.3~2.2초, 가장 긴 길도 3.8초 안) → 관문에 닿으면 고리 + 하트. 글자·어둡게 없음.\n</li>\n<li>공중 첫 웨이브: 하늘색 점선 + 꺾쇠가 실제 비행 길(flyPaths, 꺾인 그대로) + 공중 표식 칩(Codex v1).\n</li>\n<li>맵 id 분기 없이 maps.json paths·flyPaths 만 읽음 · 값은 look.json routeGuide(on=false 로 끔) · 그래픽 낮음은 번짐만 끔.\n</li>\n<li>사용자 결정: 튜토리얼 땐 어둡게 한 판 위·말풍선 아래 · 새 챕터 맵마다 땅·공중 각 1번 · 도착 하트.\n</li>\n<li>확인: merge_check PASS · EditMode 72/72 · PlayMode Cd314 2/2·Cd179 · 자체 진단 지적 3 고침 3 · 결정 0365~0368.\n</li>\n<li>기존 실패 알림: tools/workbench/test_workbench.py 가 main 에서도 map_look_tests 정규식에서 멈춤(이 주문과 무관) → 따로 볼 것.\n</li>\n<li>빌드 QA 때: 튜토리얼 «곧 그림자 무리가 몰려와요» 단계 층 순서 · gate_07 웨이브 62 공중 길 · 협동은 내 자리 길만.\n</li></ul>\n<h3>CD-0312 병합 — 화면 마감 전부(#131)</h3>\n<ul>\n<li>화면 감사 227건 분류 → ⑦ 몫 128건(고칠 것 121 + 사용자 결정 7)을 화면 묶음 A~G 로 반영: 했다 138줄 · 안 함 15줄.\n</li>\n<li>로비: 무대 가운데 알림 → 프로필 띠 아래 칩 · EVENT 입구를 레일로(영어 이름표 없앰) · 발밑 «오늘의 목표» 띠 · 행동력 0 이면 [출전] 비용 숨김.\n</li>\n<li>영웅: [모두 레벨 업] 하단 고정 띠 · 카드 = 이름만 + 굵은 막대 · 상세 «60/2» → «보유 60».\n</li>\n<li>시즌 패스·미션·업적: 받기 칸 아무거나 = 전부 받기(떠 있던 [모두 받기] 없앰) · «보상 N개를 받았어요» 묶음 띠 · «프리미엄 패스» · 계정 레벨 업 창이 먼저, 보상 창은 그 뒤(CD-0287 과 반대).\n</li>\n<li>공통: 창 높이 = 내용 · 겹쳐 뜨는 창은 대기열로 하나씩 · 첫 실행 «확인 중 ···»(1.5초)·«연결이 끊겼어요»(10초) · 새 계정 1-1 첫 승리 뒤 이름 정하기 창 · 칸 팝업 «합성 2/3» · 신고 «차단도 함께» 기본 켬.\n</li>\n<li>구조: View/ScreenLook.cs + UI/ScreenFinish.cs · look.json screen · lobby.json layout · 공용 부품은 안 건드림 · 래칫 기준선 내림(ui_text 513 → 437).\n</li>\n<li>확인: merge_check PASS(③·⑨ 와 겹친 validate_data·workbench look.json 은 양쪽 살림) · Unity 컴파일 + EditMode 필터 21클래스 · 자체 진단 지적 16 고침 13 · 결정 0355~0359.\n</li>\n<li>하지 않음: IG-29(HUD 숫자 줄임, CD-0204 사용자 결정과 충돌).\n</li>\n<li>빌드 QA 때: 고쳤지만 안 돌린 PlayMode 16파일 · 90-close «해 볼 것» 1~9.\n</li>\n<li>남은 것 → 후속 주문: 그림 7건(레일 아이콘·로비 배경 층·인트로 균열·기본 초상 등) · 코드 후속([다시 시도] 실제 재확인·친구 초대 띠·알림 칩·재화 [+] 등).\n</li></ul>\n<h3>CD-0311 병합 — 뽑기 카드 + 배너(#130)</h3>\n<ul>\n<li>경품판: 배너 아래 «상위상»(첫 상위상 = 큰 카드, 나머지 세로로) · «하위상»(상 하나에 줄 하나: 꼬리표 · 후보 작은 카드 · 확률 · «남은 n장»). 번호 스티커 없앰.\n</li>\n<li>공용 상품 카드 <code>UI/KujiPrizeCard.cs</code>: 안 뽑은 영웅 = 원화 실루엣 + «?», 큰 카드는 2.4초마다 후보 교차(그래픽 낮음은 멈춤) · 재화 = 아이콘 + 수 · 판·1장·10장·결과판이 같은 부품.\n</li>\n<li>꼬리표 2색(상위상 금 · 하위상 갈색) · 확률 둘째 자리, 줄 누르면 정확한 확률 · 다 뽑힌 상 = «품절» 도장.\n</li>\n<li>결과: 10장은 카드가 한 장씩 뒤집힘(상위상은 맨 끝, 흔들림 예고 뒤) · 새 영웅 NEW · A상 든 묶음은 카드 다 뒤집힌 뒤 A상 연출 → 묶음으로 돌아옴 · 건너뛰기 결과판 = 같은 보상 묶음 4열.\n</li>\n<li>배너: 둥근 창 안 뒤판 + 베르밀리아, 머리·뿔·날개 끝만 테 밖 · 판 id 별 look.json kujiBanner(없으면 옛 배너).\n</li>\n<li>확인: merge_check PASS(⑦ 과 겹친 hardcode_baseline.json 은 양쪽 낮춘 값) · 카탈로그 반입 컴파일 오류 0 · EditMode 6묶음 98/98 · 자체 진단 지적 4 고침 4 · 결정 0350~0354 · Codex 그림 5회.\n</li>\n<li>빌드 QA 때: PlayMode Cd41ShotB·Cd35ShopKuji·Cd15HeroKuji · 뽑기 탭 1080×1920/2400 캡처 · 배너 그림 2장 draft → final 판정.\n</li></ul>",
+"at": "2026-12-05 13:01",
 "branch": "main"
 },
 {
@@ -43285,8 +43325,8 @@
 "checks": {
 "core": {
 "name": "Core 규칙 (dotnet test)",
-"at": "2026-12-05 12:46",
-"commit": "0a598f91+수정",
+"at": "2026-12-05 13:01",
+"commit": "a4c3100d+수정",
 "passed": 1485,
 "failed": 0,
 "total": 1486,
@@ -43304,8 +43344,8 @@
 },
 "data": {
 "name": "수치 데이터 검사",
-"at": "2026-12-05 12:46",
-"commit": "0a598f91+수정",
+"at": "2026-12-05 13:01",
+"commit": "a4c3100d+수정",
 "passed": 1,
 "failed": 0,
 "total": 1,
@@ -43313,8 +43353,8 @@
 },
 "art": {
 "name": "그림 규격·목록·장부 (art/tools/check.py)",
-"at": "2026-12-05 12:46",
-"commit": "0a598f91+수정",
+"at": "2026-12-05 13:01",
+"commit": "a4c3100d+수정",
 "passed": 1,
 "failed": 0,
 "total": 1,
@@ -43322,8 +43362,8 @@
 },
 "canon": {
 "name": "설정 검사: 금지어·이름 일치 (tools/canon_lint.py)",
-"at": "2026-12-05 12:46",
-"commit": "0a598f91+수정",
+"at": "2026-12-05 13:01",
+"commit": "a4c3100d+수정",
 "passed": 1,
 "failed": 0,
 "total": 1,
@@ -43331,8 +43371,8 @@
 },
 "notices": {
 "name": "공지 파일 검사 (tools/notices_check.py)",
-"at": "2026-12-05 12:46",
-"commit": "0a598f91+수정",
+"at": "2026-12-05 13:01",
+"commit": "a4c3100d+수정",
 "passed": 1,
 "failed": 0,
 "total": 1,
@@ -43340,8 +43380,8 @@
 },
 "service_status": {
 "name": "점검 파일 검사 (tools/service_status_check.py)",
-"at": "2026-12-05 12:46",
-"commit": "0a598f91+수정",
+"at": "2026-12-05 13:01",
+"commit": "a4c3100d+수정",
 "passed": 1,
 "failed": 0,
 "total": 1,
@@ -43349,8 +43389,8 @@
 },
 "fields": {
 "name": "칸 설명 사전 (tools/workbench/check_fields.py --strict)",
-"at": "2026-12-05 12:46",
-"commit": "0a598f91+수정",
+"at": "2026-12-05 13:01",
+"commit": "a4c3100d+수정",
 "passed": 1,
 "failed": 0,
 "total": 1,
@@ -43358,8 +43398,8 @@
 },
 "hardcode": {
 "name": "하드코딩 래칫 (tools/hardcode_ratchet.py)",
-"at": "2026-12-05 12:46",
-"commit": "0a598f91+수정",
+"at": "2026-12-05 13:01",
+"commit": "a4c3100d+수정",
 "passed": 1,
 "failed": 0,
 "total": 1,
@@ -43367,8 +43407,8 @@
 },
 "text_style": {
 "name": "글자 문체 검사 (tools/text_lint.py)",
-"at": "2026-12-05 12:46",
-"commit": "0a598f91+수정",
+"at": "2026-12-05 13:01",
+"commit": "a4c3100d+수정",
 "passed": 1,
 "failed": 0,
 "total": 1,
@@ -43539,7 +43579,7 @@
 }
 ],
 "releasesUrl": "https://github.com/qtdqtd002-coder/coop-defense/releases",
-"sourceAt": "2026-12-05 12:49",
-"generatedAt": "2026-12-05 12:49",
-"digest": "17f42e485a957a62"
+"sourceAt": "2026-12-05 13:05",
+"generatedAt": "2026-12-05 13:05",
+"digest": "e74b213705b45d03"
 }
