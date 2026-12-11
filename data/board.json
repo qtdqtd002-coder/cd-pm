@@ -1316,8 +1316,20 @@
 "session": "",
 "owns": "모든 줄기가 합쳐지는 곳 · 최종 빌드",
 "order": "CD-0379",
-"head": "a9098e1",
+"head": "94b6625",
 "commits": [
+{
+"sha": "94b66256",
+"at": "2026-12-11 12:25",
+"ts": 1796959538,
+"msg": "기록: CD-0384 병합 — devlog 12-11"
+},
+{
+"sha": "7df7fc88",
+"at": "2026-12-11 12:25",
+"ts": 1796959537,
+"msg": "병합: CD-0384 — 실결제 후속(#213 · 결정 0490) 2c9ecaf1"
+},
 {
 "sha": "a9098e13",
 "at": "2026-12-11 12:12",
@@ -1341,18 +1353,6 @@
 "at": "2026-12-08 14:55",
 "ts": 1796709345,
 "msg": "병합: CD-0380 — 광고 켜기 전 남은 검사(#214 · 결정 0486) 54e0043c"
-},
-{
-"sha": "4b650018",
-"at": "2026-12-08 14:43",
-"ts": 1796708613,
-"msg": "기록: CD-0379b 병합 — devlog 12-08"
-},
-{
-"sha": "eae476e0",
-"at": "2026-12-08 14:43",
-"ts": 1796708613,
-"msg": "병합: CD-0379b — 로비 레드닷 후속(#216 · 결정 0485) 41ae55a0"
 }
 ],
 "dirtyCount": 1599,
@@ -1392,10 +1392,10 @@
 ],
 "lastEdit": "2026-12-08 21:27",
 "lastEditTs": 1796732838.081777,
-"lastCommitTs": 1796958765,
+"lastCommitTs": 1796959538,
 "unpushed": 0,
 "notInMain": 0,
-"today": 2
+"today": 4
 },
 {
 "branch": "cd-0385",
@@ -1462,8 +1462,32 @@
 "session": "",
 "owns": "",
 "order": "CD-0386",
-"head": "91337c1",
+"head": "c2929c0",
 "commits": [
+{
+"sha": "c2929c0c",
+"at": "2026-12-11 12:14",
+"ts": 1796958852,
+"msg": "CD-0386: 마감 — Unity 반입(그림 2장·IntroPictures)·겹친 멤버 정리·Cd59 시험 새 배치·90-close"
+},
+{
+"sha": "6ffe8c3e",
+"at": "2026-12-11 12:14",
+"ts": 1796958850,
+"msg": "Merge remote-tracking branch 'origin/main' into cd-0386"
+},
+{
+"sha": "a9098e13",
+"at": "2026-12-11 12:12",
+"ts": 1796958765,
+"msg": "기록: CD-0383 병합 — devlog 12-11"
+},
+{
+"sha": "6c92f26f",
+"at": "2026-12-11 12:12",
+"ts": 1796958764,
+"msg": "병합: CD-0383 — UI 부품 통일(#200 · 결정 0489) b1e756e9"
+},
 {
 "sha": "91337c19",
 "at": "2026-12-11 12:01",
@@ -1475,73 +1499,21 @@
 "at": "2026-12-08 15:04",
 "ts": 1796709873,
 "msg": "기록: CD-0386 중단 지점(12-11 이어서)"
-},
-{
-"sha": "d78e104a",
-"at": "2026-12-08 15:02",
-"ts": 1796709726,
-"msg": "CD-0386: 소셜·설정·전환 후속 — 채팅 실패 이유·확인 띠 윗선·로딩 막대·인트로 앞선과 영웅 빛 (#215 · 결정 0492)"
-},
-{
-"sha": "f2fbdec3",
-"at": "2026-12-08 14:55",
-"ts": 1796709346,
-"msg": "기록: CD-0380 병합 — devlog 12-08"
-},
-{
-"sha": "8904ed80",
-"at": "2026-12-08 14:55",
-"ts": 1796709345,
-"msg": "병합: CD-0380 — 광고 켜기 전 남은 검사(#214 · 결정 0486) 54e0043c"
-},
-{
-"sha": "4b650018",
-"at": "2026-12-08 14:43",
-"ts": 1796708613,
-"msg": "기록: CD-0379b 병합 — devlog 12-08"
 }
 ],
-"dirtyCount": 20,
+"dirtyCount": 1,
 "dirty": [
 {
-"file": "studio/orders/CD-0386-소셜-설정-전환-후속/00-order.md",
-"at": "2026-12-11 12:09"
-},
-{
-"file": "studio/orders/CD-0386-소셜-설정-전환-후속/90-close.md",
-"at": "2026-12-11 12:09"
-},
-{
-"file": "studio/orders/CD-0386-소셜-설정-전환-후속/shots/7_loading_bar_crop.jpg",
-"at": "2026-12-11 12:09"
-},
-{
-"file": "studio/orders/CD-0386-소셜-설정-전환-후속/shots/6_loading_ready_confirm.jpg",
-"at": "2026-12-11 12:09"
-},
-{
-"file": "studio/orders/CD-0386-소셜-설정-전환-후속/shots/5_hero_5.6-6.2s.jpg",
-"at": "2026-12-11 12:09"
-},
-{
-"file": "studio/orders/CD-0386-소셜-설정-전환-후속/shots/4_sky_1.6-2.4s.jpg",
-"at": "2026-12-11 12:09"
-},
-{
-"file": "studio/orders/CD-0386-소셜-설정-전환-후속/shots/3_loading_mock_before_after.jpg",
-"at": "2026-12-11 12:09"
-},
-{
-"file": "studio/orders/CD-0386-소셜-설정-전환-후속/shots/2_intro_cloud_edge_sheet.jpg",
-"at": "2026-12-11 12:09"
+"file": "UnityProject/ProjectSettings/Packages/com.unity.services.vivox/Settings.json",
+"at": "2026-12-11 12:07"
 }
 ],
-"lastEdit": "2026-12-11 12:09",
-"lastEditTs": 1796958577.6658463,
-"lastCommitTs": 1796958081,
-"unpushed": 3,
-"notInMain": 3,
-"today": 1
+"lastEdit": "2026-12-11 12:07",
+"lastEditTs": 1796958475.611226,
+"lastCommitTs": 1796958852,
+"unpushed": 5,
+"notInMain": 5,
+"today": 5
 },
 {
 "branch": "cd-0387",
@@ -1549,8 +1521,14 @@
 "session": "",
 "owns": "",
 "order": "CD-0387",
-"head": "1c8c756",
+"head": "16d0bee",
 "commits": [
+{
+"sha": "16d0beee",
+"at": "2026-12-11 12:21",
+"ts": 1796959303,
+"msg": "CD-0387: Unity 확인 — 새 .meta · 알약 키 갱신(PillDriver) · 카드 이름 글자 · Cd36 안내 목록"
+},
 {
 "sha": "1c8c7560",
 "at": "2026-12-08 15:25",
@@ -1580,55 +1558,21 @@
 "at": "2026-12-08 14:20",
 "ts": 1796707215,
 "msg": "기록: CD-0375 병합 — devlog 12-08"
-},
-{
-"sha": "c48acf37",
-"at": "2026-12-08 14:20",
-"ts": 1796707215,
-"msg": "병합: CD-0375 — 레벨 설계 확대 + B1-04·IX-01(#153 ⑧ · 결정 0481) 07539c2b"
 }
 ],
-"dirtyCount": 8,
+"dirtyCount": 1,
 "dirty": [
 {
-"file": "UnityProject/Assets/_Game/UI/MatchScreen.Cards.cs",
-"at": "2026-12-11 12:12"
-},
-{
-"file": "Core/package/Runtime/Config/CardsConfig.cs.meta",
-"at": "2026-12-11 12:11"
-},
-{
-"file": "Core/package/Runtime/Match/GameMatch.Cards.cs.meta",
-"at": "2026-12-11 12:11"
-},
-{
-"file": "UnityProject/Assets/Tests/EditMode/Cd387CardSheetEditModeTests.cs.meta",
-"at": "2026-12-11 12:11"
-},
-{
-"file": "UnityProject/Assets/Tests/PlayMode/Cd387CardShotTests.cs.meta",
-"at": "2026-12-11 12:11"
-},
-{
-"file": "UnityProject/Assets/_Game/Resources/Data/cards.json.meta",
-"at": "2026-12-11 12:11"
-},
-{
-"file": "UnityProject/Assets/_Game/UI/Match/CardSheet.cs.meta",
-"at": "2026-12-11 12:11"
-},
-{
-"file": "UnityProject/Assets/_Game/UI/MatchScreen.Cards.cs.meta",
-"at": "2026-12-11 12:11"
+"file": "UnityProject/ProjectSettings/Packages/com.unity.services.vivox/Settings.json",
+"at": "2026-12-11 12:15"
 }
 ],
-"lastEdit": "2026-12-11 12:12",
-"lastEditTs": 1796958774.8797648,
-"lastCommitTs": 1796711121,
-"unpushed": 2,
-"notInMain": 2,
-"today": 0
+"lastEdit": "2026-12-11 12:15",
+"lastEditTs": 1796958906.2427385,
+"lastCommitTs": 1796959303,
+"unpushed": 3,
+"notInMain": 3,
+"today": 1
 },
 {
 "branch": "cd-0388",
@@ -1687,8 +1631,20 @@
 ],
 "recent": {
 "hours": 24,
-"commits": 3,
+"commits": 6,
 "byOrder": [
+[
+"CD-0384",
+1
+],
+[
+"CD-0387",
+1
+],
+[
+"CD-0386",
+1
+],
 [
 "CD-0383",
 1
@@ -1703,6 +1659,21 @@
 ]
 ],
 "latest": [
+{
+"sha": "94b66256",
+"at": "2026-12-11 12:25",
+"msg": "기록: CD-0384 병합 — devlog 12-11"
+},
+{
+"sha": "16d0beee",
+"at": "2026-12-11 12:21",
+"msg": "CD-0387: Unity 확인 — 새 .meta · 알약 키 갱신(PillDriver) · 카드 이름 글자 · Cd36 안내 목록"
+},
+{
+"sha": "c2929c0c",
+"at": "2026-12-11 12:14",
+"msg": "CD-0386: 마감 — Unity 반입(그림 2장·IntroPictures)·겹친 멤버 정리·Cd59 시험 새 배치·90-close"
+},
 {
 "sha": "a9098e13",
 "at": "2026-12-11 12:12",
@@ -19114,6 +19085,68 @@
 "builtIn": ""
 },
 {
+"id": "CD-0384",
+"title": "실결제 후속 — 빈 계정 id 결제 거절·가져오기 결제 잠김·주인 없는 소비 로그·검증 끄기 문구",
+"branch": "main",
+"updated": "2026-12-11 12:14",
+"files": [
+"00-order.md",
+"10-spec.md",
+"90-close.md"
+],
+"milestone": "M7",
+"stage": "마감",
+"route": "fast",
+"risk": "mid",
+"teams": "core, client",
+"opened": "2026-12-08",
+"closed": "",
+"stageRaw": "마감",
+"stageBad": false,
+"goal": "<p>공개 출시 전에 실결제의 두 번 지급 경로를 닫고(s1), 실결제 QA 의 사소 후속을 정리한다(#213 · 결정 0490).</p>",
+"goalShort": "공개 출시 전에 실결제의 두 번 지급 경로를 닫고(s1), 실결제 QA 의 사소 후속을 정리한다(#213 · 결정 0490).",
+"tasks": [
+{
+"id": "s1",
+"key": "CD-0384/s1",
+"team": "core(server)",
+"title": "계정 id 없는 결제는 프로모션(purchaseType 1)만, 일반 유료는 purchase_invalid(색인 전)",
+"output": "PurchaseCheck.Promo · GooglePlayVerifier.Read · AccountCommands.ShopCompleteAsync",
+"status": "done",
+"why": "주문 마감"
+},
+{
+"id": "s2",
+"key": "CD-0384/s2",
+"team": "core + client",
+"title": "account.import 답에 payStores, 기기가 읽는다",
+"output": "AccountCommands.WithPayStores · ImportCommands · OutgameState.Server",
+"status": "done",
+"why": "주문 마감"
+},
+{
+"id": "s3",
+"key": "CD-0384/s3",
+"team": "core(server)",
+"title": "소비됐는데 색인 주인 없음 → 상품 id·플레이어 로그",
+"output": "IPurchaseNotes · GooglePlayVerifier.ConsumedWithoutOwner",
+"status": "done",
+"why": "주문 마감"
+},
+{
+"id": "s4",
+"key": "CD-0384/s4",
+"team": "client + docs",
+"title": "결제 뒤 not_allowed → «later» 문구·주문 열어 둠 · docs/16 «접속 중에 끄지 않는다»",
+"output": "StorePurchases.NotAllowedError · docs/16",
+"status": "done",
+"why": "주문 마감"
+}
+],
+"phase": "done",
+"builtIn": ""
+},
+{
 "id": "CD-0385",
 "title": "진지 칸 그림 — 무늬 없는 초록 체크를 완성 그림으로",
 "branch": "cd-0385",
@@ -19196,11 +19229,12 @@
 "id": "CD-0387",
 "title": "판 안 선택 카드 — 보스·현상금 처치 때 판 규칙 카드 3택1 (챕터 하나 시범)",
 "branch": "cd-0387",
-"updated": "2026-12-08 15:25",
+"updated": "2026-12-11 12:21",
 "files": [
 "00-order.md",
 "10-spec.md",
 "90-close.md",
+"drafts",
 "sim"
 ],
 "milestone": "M7",
@@ -21989,7 +22023,8 @@
 "phase": "done",
 "imp": "mid",
 "orders": [
-"CD-0343"
+"CD-0343",
+"CD-0384"
 ],
 "createdAt": "2026-12-07 20:02",
 "seen": true,
@@ -25407,6 +25442,17 @@
 {
 "id": "0486",
 "title": "광고 켜기 전 검사는 모든 빌드 입구에서 하고, 광고를 못 띄우면 결과 키가 그렇게 말한다",
+"status": "",
+"kind": "confirmed",
+"date": "2026-12-08",
+"by": "",
+"html": "",
+"branch": "main",
+"dirty": false
+},
+{
+"id": "0490",
+"title": "계정 id 없는 결제는 프로모션만 받고, 가져오기 답에도 결제 상점을 싣는다",
 "status": "",
 "kind": "confirmed",
 "date": "2026-12-08",
@@ -52408,8 +52454,8 @@
 {
 "file": "2026-12-11.md",
 "title": "2026-12-11",
-"html": "<h3>병합: CD-0383 UI 부품 통일(#200 · 결정 0489)</h3>\n<ul>\n<li>b1e756e9 · merge_check PASS · EditMode 74/74 · Data 해시 d90d430b7e0ca9c0 그대로\n</li>\n<li>화면 파일 49개의 색 상수 248개를 UI/Theme.cs 로(옛 이름은 Theme 를 가리킴) · 색 뜻 토큰 10개(PaleGold·LegendTierGold·ParchmentFace 등) · 래칫 color 841→593 기준선 낮춤 · 화면 색 값은 그대로\n</li>\n<li>#200 은 창 틀·아이콘이 남아 열어 둠\n</li></ul>",
-"at": "2026-12-11 12:12",
+"html": "<h3>병합: CD-0383 UI 부품 통일(#200 · 결정 0489)</h3>\n<ul>\n<li>b1e756e9 · merge_check PASS · EditMode 74/74 · Data 해시 d90d430b7e0ca9c0 그대로\n</li>\n<li>화면 파일 49개의 색 상수 248개를 UI/Theme.cs 로(옛 이름은 Theme 를 가리킴) · 색 뜻 토큰 10개(PaleGold·LegendTierGold·ParchmentFace 등) · 래칫 color 841→593 기준선 낮춤 · 화면 색 값은 그대로\n</li>\n<li>#200 은 창 틀·아이콘이 남아 열어 둠\n</li></ul>\n<h3>병합: CD-0384 실결제 후속(#213 · 결정 0490)</h3>\n<ul>\n<li>2c9ecaf1 · merge_check PASS(server·cloudcode 포함) · EditMode 28/28 · 서버 373 · 모듈 93 · Data 해시 그대로\n</li>\n<li>s1 계정 id 없는 결제는 프로모션(purchaseType 1)만 · s2 account.import 답에 payStores · s3 주인 없는 소비 결제 로그(토큰 안 남김) · s4 not_allowed 면 «연결되면 자동으로 받아요» · docs/16 «접속 중엔 검증 끄지 않기»\n</li>\n<li>서버 코드 바뀜 → 0.14.0 배포 때 Cloud Code 모듈 재배포 · 프로모션 토큰 색인 경합은 남음(사용자 확인)\n</li></ul>",
+"at": "2026-12-11 12:25",
 "branch": "main"
 },
 {
@@ -52917,7 +52963,7 @@
 }
 ],
 "releasesUrl": "https://github.com/qtdqtd002-coder/coop-defense/releases",
-"sourceAt": "2026-12-11 12:12",
-"generatedAt": "2026-12-11 12:12",
-"digest": "c28dc6e03ec10c9f"
+"sourceAt": "2026-12-11 12:25",
+"generatedAt": "2026-12-11 12:25",
+"digest": "a65158f6c2f589cd"
 }
