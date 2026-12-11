@@ -1315,9 +1315,21 @@
 "lane": "통합(main)",
 "session": "",
 "owns": "모든 줄기가 합쳐지는 곳 · 최종 빌드",
-"order": "CD-0388",
-"head": "a5ce9cf",
+"order": "CD-0386",
+"head": "6c2e235",
 "commits": [
+{
+"sha": "6c2e235e",
+"at": "2026-12-11 13:32",
+"ts": 1796963547,
+"msg": "기록: CD-0386 병합 — devlog 12-11 · checks.json"
+},
+{
+"sha": "e51bc6f0",
+"at": "2026-12-11 13:32",
+"ts": 1796963547,
+"msg": "병합: CD-0386 — 로딩·인트로 그림 + Vivox 거절 신호(#215 · 결정 0492) c2929c0c"
+},
 {
 "sha": "a5ce9cff",
 "at": "2026-12-11 13:23",
@@ -1341,18 +1353,6 @@
 "at": "2026-12-11 13:11",
 "ts": 1796962298,
 "msg": "병합: CD-0385 — 진지 칸 그림 «A 판석»(#199 · 결정 0491) 17b5668e"
-},
-{
-"sha": "77456dc6",
-"at": "2026-12-11 12:57",
-"ts": 1796961461,
-"msg": "기록: CD-0378b 병합 — devlog 12-11"
-},
-{
-"sha": "f3f48db8",
-"at": "2026-12-11 12:57",
-"ts": 1796961461,
-"msg": "병합: CD-0378b — 확률 창 «새 판» 한 줄(QA 13as 후속 · 결정 0484) 0d8aecc9"
 }
 ],
 "dirtyCount": 1599,
@@ -1392,10 +1392,10 @@
 ],
 "lastEdit": "2026-12-08 21:27",
 "lastEditTs": 1796732838.081777,
-"lastCommitTs": 1796963039,
+"lastCommitTs": 1796963547,
 "unpushed": 0,
 "notInMain": 0,
-"today": 16
+"today": 21
 },
 {
 "branch": "cd-0393",
@@ -1442,43 +1442,43 @@
 "msg": "기록: CD-0378b 병합 — devlog 12-11"
 }
 ],
-"dirtyCount": 9,
+"dirtyCount": 31,
 "dirty": [
 {
-"file": "Server/package/Runtime/CouponCommands.cs",
-"at": "2026-12-11 13:23"
+"file": "Server/cloudcode/README.md",
+"at": "2026-12-11 13:32"
 },
 {
-"file": "Server/package/Runtime/AccountCommands.cs",
-"at": "2026-12-11 13:23"
+"file": "tools/opsite/README.md",
+"at": "2026-12-11 13:32"
 },
 {
-"file": "Server/package/Runtime/ImportCommands.cs",
-"at": "2026-12-11 13:23"
+"file": "tools/opsite/test_opsite_coupon.py",
+"at": "2026-12-11 13:31"
 },
 {
-"file": "Server/package/Runtime/GameServer.cs",
-"at": "2026-12-11 13:23"
+"file": "tools/opsite/web/coupon.js",
+"at": "2026-12-11 13:30"
 },
 {
-"file": "Server/package/Runtime/MemoryStores.cs",
-"at": "2026-12-11 13:23"
+"file": "tools/opsite/pack.py",
+"at": "2026-12-11 13:30"
 },
 {
-"file": "Server/package/Runtime/Abstractions.cs",
-"at": "2026-12-11 13:23"
+"file": "tools/opsite/app.py",
+"at": "2026-12-11 13:30"
 },
 {
-"file": "Core/package/Runtime/Meta/OpsEvents.cs",
-"at": "2026-12-11 13:22"
+"file": "tools/opsite/web/index.html",
+"at": "2026-12-11 13:30"
 },
 {
-"file": "studio/orders/CD-0393-쿠폰-개별-우편/00-order.md",
-"at": "2026-12-11 13:17"
+"file": "tools/opsite/web/more.js",
+"at": "2026-12-11 13:30"
 }
 ],
-"lastEdit": "2026-12-11 13:23",
-"lastEditTs": 1796963038.0532036,
+"lastEdit": "2026-12-11 13:32",
+"lastEditTs": 1796963538.9115343,
 "lastCommitTs": 1796962652,
 "unpushed": 3,
 "notInMain": 3,
@@ -1487,7 +1487,7 @@
 ],
 "recent": {
 "hours": 24,
-"commits": 20,
+"commits": 21,
 "byOrder": [
 [
 "CD-0381",
@@ -1496,6 +1496,10 @@
 [
 "CD-0384",
 3
+],
+[
+"CD-0386",
+2
 ],
 [
 "CD-0388",
@@ -1534,15 +1538,16 @@
 1
 ],
 [
-"CD-0386",
-1
-],
-[
 "CD-0383",
 1
 ]
 ],
 "latest": [
+{
+"sha": "6c2e235e",
+"at": "2026-12-11 13:32",
+"msg": "기록: CD-0386 병합 — devlog 12-11 · checks.json"
+},
 {
 "sha": "a5ce9cff",
 "at": "2026-12-11 13:23",
@@ -1587,11 +1592,6 @@
 "sha": "afce792a",
 "at": "2026-12-11 12:47",
 "msg": "CD-0381b: 저장 실패 뒤 서버가 새 난이도를 받았으면 성공으로(QA 13aw · 결정 0487 b 후속)"
-},
-{
-"sha": "ecc586e5",
-"at": "2026-12-11 12:44",
-"msg": "기록: CD-0382 병합 — devlog 12-11 · checks.json"
 }
 ]
 },
@@ -19238,6 +19238,31 @@
 "builtIn": ""
 },
 {
+"id": "CD-0386",
+"title": "소셜·설정·전환 후속",
+"branch": "main",
+"updated": "2026-12-11 13:24",
+"files": [
+"00-order.md",
+"90-close.md",
+"shots"
+],
+"milestone": "M7",
+"stage": "마감",
+"route": "direct",
+"risk": "mid",
+"teams": "client, art",
+"opened": "2026-12-08",
+"closed": "",
+"stageRaw": "마감",
+"stageBad": false,
+"goal": "",
+"goalShort": "",
+"tasks": [],
+"phase": "done",
+"builtIn": ""
+},
+{
 "id": "CD-0388",
 "title": "빌드 전 EditMode 남은 실패 7개 정리",
 "branch": "main",
@@ -19336,7 +19361,7 @@
 "id": "CD-0393",
 "title": "쿠폰·개별 우편",
 "branch": "cd-0393",
-"updated": "2026-12-11 13:17",
+"updated": "2026-12-11 13:32",
 "files": [
 "00-order.md",
 "10-spec.md"
@@ -19350,9 +19375,55 @@
 "closed": "",
 "stageRaw": "제작",
 "stageBad": false,
-"goal": "",
-"goalShort": "",
-"tasks": [],
+"goal": "<p>#182 ㊲ — 운영자가 쿠폰(코드·기간·횟수·대상·보상)을 만들고, 플레이어가 게임 안에서 입력하면 서버가 검증해 보상을 우편으로 한 번만 준다. 운영자가 특정 유저(목록)에게 보상 우편을 보낸다. 보상 표는 Data 와 같은 검사기로. 서버 판정(㉚) 위에서.</p>",
+"goalShort": "#182 ㊲ — 운영자가 쿠폰(코드·기간·횟수·대상·보상)을 만들고, 플레이어가 게임 안에서 입력하면 서버가 검증해 보상을 우편으로 한 번만 준다.",
+"tasks": [
+{
+"id": "1",
+"key": "CD-0393/1",
+"team": "core",
+"title": "OpsEvents.Merge",
+"output": "Core/…/OpsEvents.cs",
+"status": "todo",
+"why": ""
+},
+{
+"id": "2",
+"key": "CD-0393/2",
+"team": "core(서버)",
+"title": "ISharedStore · coupon.redeem · 개별 우편 합치기 · 거절 단어",
+"output": "Server/package/Runtime/CouponCommands.cs 외 · Server/tests/Cd0393CouponTests.cs",
+"status": "todo",
+"why": ""
+},
+{
+"id": "3",
+"key": "CD-0393/3",
+"team": "core(모듈)",
+"title": "CloudSaveSharedStore(custom 비공개) 연결",
+"output": "Server/cloudcode/GameServerModule · tests",
+"status": "todo",
+"why": ""
+},
+{
+"id": "4",
+"key": "CD-0393/4",
+"team": "client",
+"title": "쿠폰 입력 창 · RedeemCouponAsync · 글자",
+"output": "UI/CouponWindow.cs · LobbyScreen.Coupon.cs · ui_text · EditMode 시험",
+"status": "todo",
+"why": ""
+},
+{
+"id": "5",
+"key": "CD-0393/5",
+"team": "도구",
+"title": "운영 사이트 «쿠폰·우편» 칸 · 작업실 검사 pm_/cp_ 막기",
+"output": "tools/opsite/coupon.py · web/coupon.js · 시험",
+"status": "todo",
+"why": ""
+}
+],
 "phase": "doing",
 "builtIn": ""
 }
@@ -21986,7 +22057,8 @@
 "CD-0369",
 "CD-0370",
 "CD-0371",
-"CD-0385"
+"CD-0385",
+"CD-0388"
 ],
 "createdAt": "2026-12-07 15:51",
 "seen": true,
@@ -22083,7 +22155,8 @@
 "phase": "done",
 "imp": "mid",
 "orders": [
-"CD-0362"
+"CD-0362",
+"CD-0386"
 ],
 "createdAt": "2026-12-07 23:36",
 "seen": true,
@@ -25544,6 +25617,17 @@
 {
 "id": "0497",
 "title": "운영 사이트 재화 고치기는 증감과 writeLock 으로만 하고, 랭킹 지우기는 되돌릴 수 없음을 알린다",
+"status": "",
+"kind": "confirmed",
+"date": "2026-12-11",
+"by": "",
+"html": "",
+"branch": "cd-0393",
+"dirty": false
+},
+{
+"id": "0499",
+"title": "쿠폰과 개별 우편은 서버만 읽는 게임 단위 저장소에 두고, 보상은 우편으로 한 번만 준다",
 "status": "",
 "kind": "confirmed",
 "date": "2026-12-11",
@@ -46537,9 +46621,29 @@
 "address": "ui/padlock",
 "source": "Codex · 주문 CD-0382",
 "hasFile": true
+},
+{
+"id": "ui/loading_bar_frame",
+"group": "ui",
+"title": "타이틀·불러오기: 진행 막대 틀 (금 테 + 남색 빈 속 캡슐, 양 끝 금 마름모)",
+"brief": "폭 512 · 가로 9-slice(양 끝 약 30px 은 늘지 않게, look.json screen.loadingBar.border) · 금 채움·%·글자는 게임이 · CD-0386",
+"status": "draft",
+"address": "ui/loading_bar_frame",
+"source": "Codex · 주문 CD-0386",
+"hasFile": true
+},
+{
+"id": "fx/intro_cloud_edge",
+"group": "intro",
+"title": "인트로 하늘: 폭풍 앞선 구름 가장자리 지도(회색 · 이어 붙는 타일)",
+"brief": "512x512 L · 이어 붙음(wrap Repeat) · 흰 = 구름 덩어리 · 셰이더 frontAt 이 앞선을 굽힘 · Data/intro.json darkFront · CD-0386",
+"status": "draft",
+"address": "fx/intro_cloud_edge",
+"source": "Codex · 주문 CD-0386",
+"hasFile": true
 }
 ],
-"at": "2026-12-11 12:58",
+"at": "2026-12-11 13:24",
 "branch": "main",
 "dirty": false
 },
@@ -49790,6 +49894,16 @@
 "f": "data/art/d0d2a485b4ae4146fdd7.bin",
 "w": 512,
 "h": 512
+},
+"ui/loading_bar_frame": {
+"f": "data/art/586a0c13171862478ea2.bin",
+"w": 512,
+"h": 48
+},
+"fx/intro_cloud_edge": {
+"f": "data/art/ba0cfd06eb3013d7e323.bin",
+"w": 512,
+"h": 512
 }
 },
 "keyAt": "2026-11-16 17:14"
@@ -51242,6 +51356,11 @@
 "state": "final"
 },
 {
+"address": "ui/loading_bar_frame",
+"kind": "ui",
+"state": "final"
+},
+{
 "address": "ui/icon_leave",
 "kind": "ui",
 "state": "final"
@@ -51719,6 +51838,11 @@
 {
 "address": "key/intro_ally_shadow",
 "kind": "key",
+"state": "final"
+},
+{
+"address": "fx/intro_cloud_edge",
+"kind": "fx",
 "state": "final"
 },
 {
@@ -52527,7 +52651,7 @@
 "state": "final"
 }
 ],
-"at": "2026-12-11 12:58",
+"at": "2026-12-11 13:24",
 "branch": "main"
 }
 },
@@ -52542,8 +52666,8 @@
 {
 "file": "2026-12-11.md",
 "title": "2026-12-11",
-"html": "<h3>병합: CD-0383 UI 부품 통일(#200 · 결정 0489)</h3>\n<ul>\n<li>b1e756e9 · merge_check PASS · EditMode 74/74 · Data 해시 d90d430b7e0ca9c0 그대로\n</li>\n<li>화면 파일 49개의 색 상수 248개를 UI/Theme.cs 로(옛 이름은 Theme 를 가리킴) · 색 뜻 토큰 10개(PaleGold·LegendTierGold·ParchmentFace 등) · 래칫 color 841→593 기준선 낮춤 · 화면 색 값은 그대로\n</li>\n<li>#200 은 창 틀·아이콘이 남아 열어 둠\n</li></ul>\n<h3>병합: CD-0384 실결제 후속(#213 · 결정 0490)</h3>\n<ul>\n<li>2c9ecaf1 · merge_check PASS(server·cloudcode 포함) · EditMode 28/28 · 서버 373 · 모듈 93 · Data 해시 그대로\n</li>\n<li>s1 계정 id 없는 결제는 프로모션(purchaseType 1)만 · s2 account.import 답에 payStores · s3 주인 없는 소비 결제 로그(토큰 안 남김) · s4 not_allowed 면 «연결되면 자동으로 받아요» · docs/16 «접속 중엔 검증 끄지 않기»\n</li>\n<li>서버 코드 바뀜 → 0.14.0 배포 때 Cloud Code 모듈 재배포 · 프로모션 토큰 색인 경합은 남음(사용자 확인)\n</li></ul>\n<h3>병합: CD-0381 협동 2인 후속(#212 · 결정 0487)</h3>\n<ul>\n<li>d9c7f948 · merge_check PASS · Data 해시 그대로 · CD-0379 레드닷과의 충돌 풀린 판(초대 점 LobbyDots 경유) · 새 EditMode 시험은 Unity 안 돌림 → 빌드 전 main 전체에서 확인\n</li>\n<li>s6 원격 끄기: Data/remote/service_status.json off 에 coop → 협동 탭·만들기·참가·랜덤·초대 띠·안내 닫힘, 최대 5분(recheckSeconds 300) · 진행 중 판은 끝까지 · 파일은 off [] 그대로(라이브 업로드 안 함)\n</li></ul>\n<h3>병합: CD-0382 접근성 하한 후속(#217 · 결정 0488)</h3>\n<ul>\n<li>aa456e69 · merge_check 충돌(KujiDrawBox.cs, CD-0383 색 이동과 겹침) → 관제가 풂(Theme 참조 유지 + 새 잉크 값 InkSoft #523820·InkFaint #7A5E3C 를 Theme 로) · studio check 통과 · EditMode 전체 2053/2064·Cd39 4/4(줄기에서) · Unity 컴파일은 빌드 전 확인\n</li>\n<li>줄임 하한 32 · 누름 영역 하한 144(HitPad) · 그림 padlock·price_short_mark · 판 밖 위쪽 키 3개 132~140 &lt; 144 는 후속\n</li></ul>\n<h3>병합: CD-0378b 확률 창 후속(결정 0484)</h3>\n<ul>\n<li>0d8aecc9 · merge_check PASS · EditMode 5/5 · ui_text 한 줄 더함\n</li>\n<li>확률 창에 «상위 칸을 뽑으면 새 판» 규칙 · 숫자 칸 240(«미만» 잘림 고침)\n</li></ul>\n<h3>병합: CD-0385 진지 칸 그림 «A 판석»(#199 · 결정 0491)</h3>\n<ul>\n<li>17b5668e · merge_check 충돌(assets-ledger.csv·codex-usage.jsonl, 둘 다 추가만) → 관제가 양쪽 줄 모두 남김 · studio check·art check 통과 · EditMode 20/20·6맵+협동 캡처 검수(줄기)\n</li>\n<li>진지 칸 윗면 = Codex 판석 2x2 체커(map/block_slab/deck.png) · 되돌리기 = look.json fortDeck 한 줄 · 사용자 확인: 판석 그대로 둘지\n</li></ul>\n<h3>디스크 정리</h3>\n<ul>\n<li>C 여유 3.4GB(새 worktree 6개 · 개당 약 5GB) → 빌드 대기 worktree 8개(cd-0385·0386·0387·0388·0384b·0381b·0389·0390) 지움 · 브랜치 유지 · 추적 안 된 작업 파일 87MB 는 CoopDefense-archive\\worktrees-2026-12-11 · 44.7GB\n</li></ul>\n<h3>병합: CD-0388 빌드 전 EditMode 실패 7개 정리(결정 0494)</h3>\n<ul>\n<li>5fbfe6e4 · merge_check PASS · EditMode 필터 128/128 + Game.Tests.SaveTests 6/6 · 제품 코드 변경 없음\n</li>\n<li>시험 6개를 지금 화면·규칙에 맞춤(Cd60 탭 색·Cd36·Cd75 안내·Cd53 채팅 해금·Cd228 재접속·SaveTests LogError) · Cd348 은 CD-0380 이 이미 고침\n</li></ul>",
-"at": "2026-12-11 13:23",
+"html": "<h3>병합: CD-0383 UI 부품 통일(#200 · 결정 0489)</h3>\n<ul>\n<li>b1e756e9 · merge_check PASS · EditMode 74/74 · Data 해시 d90d430b7e0ca9c0 그대로\n</li>\n<li>화면 파일 49개의 색 상수 248개를 UI/Theme.cs 로(옛 이름은 Theme 를 가리킴) · 색 뜻 토큰 10개(PaleGold·LegendTierGold·ParchmentFace 등) · 래칫 color 841→593 기준선 낮춤 · 화면 색 값은 그대로\n</li>\n<li>#200 은 창 틀·아이콘이 남아 열어 둠\n</li></ul>\n<h3>병합: CD-0384 실결제 후속(#213 · 결정 0490)</h3>\n<ul>\n<li>2c9ecaf1 · merge_check PASS(server·cloudcode 포함) · EditMode 28/28 · 서버 373 · 모듈 93 · Data 해시 그대로\n</li>\n<li>s1 계정 id 없는 결제는 프로모션(purchaseType 1)만 · s2 account.import 답에 payStores · s3 주인 없는 소비 결제 로그(토큰 안 남김) · s4 not_allowed 면 «연결되면 자동으로 받아요» · docs/16 «접속 중엔 검증 끄지 않기»\n</li>\n<li>서버 코드 바뀜 → 0.14.0 배포 때 Cloud Code 모듈 재배포 · 프로모션 토큰 색인 경합은 남음(사용자 확인)\n</li></ul>\n<h3>병합: CD-0381 협동 2인 후속(#212 · 결정 0487)</h3>\n<ul>\n<li>d9c7f948 · merge_check PASS · Data 해시 그대로 · CD-0379 레드닷과의 충돌 풀린 판(초대 점 LobbyDots 경유) · 새 EditMode 시험은 Unity 안 돌림 → 빌드 전 main 전체에서 확인\n</li>\n<li>s6 원격 끄기: Data/remote/service_status.json off 에 coop → 협동 탭·만들기·참가·랜덤·초대 띠·안내 닫힘, 최대 5분(recheckSeconds 300) · 진행 중 판은 끝까지 · 파일은 off [] 그대로(라이브 업로드 안 함)\n</li></ul>\n<h3>병합: CD-0382 접근성 하한 후속(#217 · 결정 0488)</h3>\n<ul>\n<li>aa456e69 · merge_check 충돌(KujiDrawBox.cs, CD-0383 색 이동과 겹침) → 관제가 풂(Theme 참조 유지 + 새 잉크 값 InkSoft #523820·InkFaint #7A5E3C 를 Theme 로) · studio check 통과 · EditMode 전체 2053/2064·Cd39 4/4(줄기에서) · Unity 컴파일은 빌드 전 확인\n</li>\n<li>줄임 하한 32 · 누름 영역 하한 144(HitPad) · 그림 padlock·price_short_mark · 판 밖 위쪽 키 3개 132~140 &lt; 144 는 후속\n</li></ul>\n<h3>병합: CD-0378b 확률 창 후속(결정 0484)</h3>\n<ul>\n<li>0d8aecc9 · merge_check PASS · EditMode 5/5 · ui_text 한 줄 더함\n</li>\n<li>확률 창에 «상위 칸을 뽑으면 새 판» 규칙 · 숫자 칸 240(«미만» 잘림 고침)\n</li></ul>\n<h3>병합: CD-0385 진지 칸 그림 «A 판석»(#199 · 결정 0491)</h3>\n<ul>\n<li>17b5668e · merge_check 충돌(assets-ledger.csv·codex-usage.jsonl, 둘 다 추가만) → 관제가 양쪽 줄 모두 남김 · studio check·art check 통과 · EditMode 20/20·6맵+협동 캡처 검수(줄기)\n</li>\n<li>진지 칸 윗면 = Codex 판석 2x2 체커(map/block_slab/deck.png) · 되돌리기 = look.json fortDeck 한 줄 · 사용자 확인: 판석 그대로 둘지\n</li></ul>\n<h3>디스크 정리</h3>\n<ul>\n<li>C 여유 3.4GB(새 worktree 6개 · 개당 약 5GB) → 빌드 대기 worktree 8개(cd-0385·0386·0387·0388·0384b·0381b·0389·0390) 지움 · 브랜치 유지 · 추적 안 된 작업 파일 87MB 는 CoopDefense-archive\\worktrees-2026-12-11 · 44.7GB\n</li></ul>\n<h3>병합: CD-0388 빌드 전 EditMode 실패 7개 정리(결정 0494)</h3>\n<ul>\n<li>5fbfe6e4 · merge_check PASS · EditMode 필터 128/128 + Game.Tests.SaveTests 6/6 · 제품 코드 변경 없음\n</li>\n<li>시험 6개를 지금 화면·규칙에 맞춤(Cd60 탭 색·Cd36·Cd75 안내·Cd53 채팅 해금·Cd228 재접속·SaveTests LogError) · Cd348 은 CD-0380 이 이미 고침\n</li></ul>\n<h3>병합: CD-0386 로딩·인트로 그림 + Vivox 거절 신호(#215 · 결정 0492)</h3>\n<ul>\n<li>c2929c0c · merge_check 충돌(art-manifest·assets-ledger·codex-usage, 항목 추가만) → 관제가 양쪽 남김(manifest JSON 검사 통과) · studio check·art check·서버 374 통과 · EditMode 85+42·PlayMode 캡처 2/2(줄기)\n</li>\n<li>Codex 그림 2번(로딩 막대 틀 ui/loading_bar_frame · 인트로 구름 fx/intro_cloud_edge) · 사용자 확인: 인트로·로딩 비교표(주문 폴더 shots/)\n</li></ul>",
+"at": "2026-12-11 13:32",
 "branch": "main"
 },
 {
@@ -52788,8 +52912,8 @@
 "checks": {
 "core": {
 "name": "Core 규칙 (dotnet test)",
-"at": "2026-12-11 12:59",
-"commit": "77456dc6+수정",
+"at": "2026-12-11 13:25",
+"commit": "a5ce9cff+수정",
 "passed": 1637,
 "failed": 0,
 "total": 1638,
@@ -52807,8 +52931,8 @@
 },
 "data": {
 "name": "수치 데이터 검사",
-"at": "2026-12-11 12:59",
-"commit": "77456dc6+수정",
+"at": "2026-12-11 13:25",
+"commit": "a5ce9cff+수정",
 "passed": 1,
 "failed": 0,
 "total": 1,
@@ -52816,8 +52940,8 @@
 },
 "art": {
 "name": "그림 규격·목록·장부 (art/tools/check.py)",
-"at": "2026-12-11 12:59",
-"commit": "77456dc6+수정",
+"at": "2026-12-11 13:25",
+"commit": "a5ce9cff+수정",
 "passed": 1,
 "failed": 0,
 "total": 1,
@@ -52825,8 +52949,8 @@
 },
 "canon": {
 "name": "설정 검사: 금지어·이름 일치 (tools/canon_lint.py)",
-"at": "2026-12-11 12:59",
-"commit": "77456dc6+수정",
+"at": "2026-12-11 13:25",
+"commit": "a5ce9cff+수정",
 "passed": 1,
 "failed": 0,
 "total": 1,
@@ -52834,8 +52958,8 @@
 },
 "notices": {
 "name": "공지 파일 검사 (tools/notices_check.py)",
-"at": "2026-12-11 12:59",
-"commit": "77456dc6+수정",
+"at": "2026-12-11 13:25",
+"commit": "a5ce9cff+수정",
 "passed": 1,
 "failed": 0,
 "total": 1,
@@ -52843,8 +52967,8 @@
 },
 "service_status": {
 "name": "점검 파일 검사 (tools/service_status_check.py)",
-"at": "2026-12-11 12:59",
-"commit": "77456dc6+수정",
+"at": "2026-12-11 13:25",
+"commit": "a5ce9cff+수정",
 "passed": 1,
 "failed": 0,
 "total": 1,
@@ -52852,8 +52976,8 @@
 },
 "fields": {
 "name": "칸 설명 사전 (tools/workbench/check_fields.py --strict)",
-"at": "2026-12-11 12:59",
-"commit": "77456dc6+수정",
+"at": "2026-12-11 13:25",
+"commit": "a5ce9cff+수정",
 "passed": 1,
 "failed": 0,
 "total": 1,
@@ -52861,8 +52985,8 @@
 },
 "hardcode": {
 "name": "하드코딩 래칫 (tools/hardcode_ratchet.py)",
-"at": "2026-12-11 12:59",
-"commit": "77456dc6+수정",
+"at": "2026-12-11 13:25",
+"commit": "a5ce9cff+수정",
 "passed": 1,
 "failed": 0,
 "total": 1,
@@ -52870,8 +52994,8 @@
 },
 "text_style": {
 "name": "글자 문체 검사 (tools/text_lint.py)",
-"at": "2026-12-11 12:59",
-"commit": "77456dc6+수정",
+"at": "2026-12-11 13:25",
+"commit": "a5ce9cff+수정",
 "passed": 1,
 "failed": 0,
 "total": 1,
@@ -52879,8 +53003,8 @@
 },
 "shake": {
 "name": "화면 흔들림 한 길 (tools/shake_lint.py)",
-"at": "2026-12-11 12:59",
-"commit": "77456dc6+수정",
+"at": "2026-12-11 13:25",
+"commit": "a5ce9cff+수정",
 "passed": 1,
 "failed": 0,
 "total": 1,
@@ -53051,7 +53175,7 @@
 }
 ],
 "releasesUrl": "https://github.com/qtdqtd002-coder/coop-defense/releases",
-"sourceAt": "2026-12-11 13:23",
-"generatedAt": "2026-12-11 13:24",
-"digest": "187a3ff561a7b496"
+"sourceAt": "2026-12-11 13:32",
+"generatedAt": "2026-12-11 13:32",
+"digest": "d408dc292d8206e9"
 }
