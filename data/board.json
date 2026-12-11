@@ -1315,9 +1315,21 @@
 "lane": "통합(main)",
 "session": "",
 "owns": "모든 줄기가 합쳐지는 곳 · 최종 빌드",
-"order": "CD-0384",
-"head": "e693a06",
+"order": "CD-0381",
+"head": "3610220",
 "commits": [
+{
+"sha": "36102208",
+"at": "2026-12-11 14:19",
+"ts": 1796966391,
+"msg": "기록: CD-0381b 병합 — devlog 12-11"
+},
+{
+"sha": "1e7e4b56",
+"at": "2026-12-11 14:19",
+"ts": 1796966391,
+"msg": "병합: CD-0381b — 협동 난이도 저장 성공 판정(#212 · 결정 0487 b) 14b39bf2"
+},
 {
 "sha": "e693a06b",
 "at": "2026-12-11 14:08",
@@ -1341,18 +1353,6 @@
 "at": "2026-12-11 13:57",
 "ts": 1796965023,
 "msg": "병합: CD-0384b — 계정 해시 없으면 결제 시작 막기(#213 · 결정 0490 b) 6f1a6210"
-},
-{
-"sha": "2ca86165",
-"at": "2026-12-11 13:44",
-"ts": 1796964294,
-"msg": "기록: CD-0387 병합 — devlog 12-11"
-},
-{
-"sha": "b390f291",
-"at": "2026-12-11 13:44",
-"ts": 1796964294,
-"msg": "병합: CD-0387 — 판 안 선택 카드(#155 ⑩ · 결정 0493) 16d0beee"
 }
 ],
 "dirtyCount": 1599,
@@ -1392,10 +1392,10 @@
 ],
 "lastEdit": "2026-12-08 21:27",
 "lastEditTs": 1796732838.081777,
-"lastCommitTs": 1796965694,
+"lastCommitTs": 1796966391,
 "unpushed": 0,
 "notInMain": 0,
-"today": 31
+"today": 35
 },
 {
 "branch": "cd-0394",
@@ -1442,43 +1442,43 @@
 "msg": "병합: CD-0386 — 로딩·인트로 그림 + Vivox 거절 신호(#215 · 결정 0492) c2929c0c"
 }
 ],
-"dirtyCount": 25,
+"dirtyCount": 37,
 "dirty": [
 {
-"file": "UnityProject/Assets/_Game/Resources/Data/support.json",
-"at": "2026-12-11 14:06"
+"file": "tools/validate_data.py",
+"at": "2026-12-11 14:13"
 },
 {
-"file": "UnityProject/Assets/_Game/Resources/Data/ui_text.json",
-"at": "2026-12-11 14:06"
+"file": "tools/opsite/test_opsite_support.py",
+"at": "2026-12-11 14:13"
 },
 {
-"file": "Data/ui_text.json",
-"at": "2026-12-11 14:06"
+"file": "tools/opsite/web/site.css",
+"at": "2026-12-11 14:12"
 },
 {
-"file": "UnityProject/Assets/_Game/UI/LobbyScreen.cs",
-"at": "2026-12-11 14:06"
+"file": "tools/opsite/pack.py",
+"at": "2026-12-11 14:12"
 },
 {
-"file": "UnityProject/Assets/_Game/App/GameApp.Support.cs",
-"at": "2026-12-11 14:06"
+"file": "tools/opsite/app.py",
+"at": "2026-12-11 14:12"
 },
 {
-"file": "UnityProject/Assets/_Game/App/GameApp.Account.cs",
-"at": "2026-12-11 14:06"
+"file": "tools/opsite/opsite.json",
+"at": "2026-12-11 14:12"
 },
 {
-"file": "UnityProject/Assets/_Game/App/GameApp.Social.cs",
-"at": "2026-12-11 14:06"
+"file": "tools/opsite/web/index.html",
+"at": "2026-12-11 14:12"
 },
 {
-"file": "UnityProject/Assets/_Game/App/GameApp.cs",
-"at": "2026-12-11 14:06"
+"file": "tools/opsite/web/more.js",
+"at": "2026-12-11 14:12"
 }
 ],
-"lastEdit": "2026-12-11 14:06",
-"lastEditTs": 1796965585.3257234,
+"lastEdit": "2026-12-11 14:13",
+"lastEditTs": 1796966039.0649939,
 "lastCommitTs": 1796964965,
 "unpushed": 5,
 "notInMain": 5,
@@ -1529,43 +1529,43 @@
 "msg": "병합: CD-0387 — 판 안 선택 카드(#155 ⑩ · 결정 0493) 16d0beee"
 }
 ],
-"dirtyCount": 10,
+"dirtyCount": 15,
 "dirty": [
 {
-"file": "UnityProject/Assets/_Game/UI/ChatScreen.cs",
-"at": "2026-12-11 14:07"
-},
-{
-"file": "UnityProject/Assets/_Game/App/GameApp.Social.cs",
-"at": "2026-12-11 14:06"
+"file": "UnityProject/Assets/Tests/EditMode/Cd395RoomChatEditModeTests.cs",
+"at": "2026-12-11 14:19"
 },
 {
 "file": "UnityProject/Assets/_Game/Net/Social/ChatRoom.cs",
-"at": "2026-12-11 14:06"
+"at": "2026-12-11 14:19"
 },
 {
 "file": "UnityProject/Assets/_Game/Net/Social/Unity/UnityChat.cs",
-"at": "2026-12-11 14:06"
+"at": "2026-12-11 14:14"
 },
 {
-"file": "tools/validate_data.py",
-"at": "2026-12-11 14:06"
+"file": "UnityProject/Assets/_Game/UI/Match/MatchChatSheet.cs",
+"at": "2026-12-11 14:14"
 },
 {
-"file": "UnityProject/Assets/_Game/Net/Social/SocialConfig.cs",
-"at": "2026-12-11 14:06"
-},
-{
-"file": "UnityProject/Assets/_Game/Resources/Data/social.json",
-"at": "2026-12-11 14:06"
+"file": "tools/workbench/fields/social.json",
+"at": "2026-12-11 14:09"
 },
 {
 "file": "Data/social.json",
-"at": "2026-12-11 14:06"
+"at": "2026-12-11 14:09"
+},
+{
+"file": "UnityProject/Assets/_Game/Resources/Data/social.json",
+"at": "2026-12-11 14:09"
+},
+{
+"file": "UnityProject/Assets/_Game/UI/MatchScreen.cs",
+"at": "2026-12-11 14:09"
 }
 ],
-"lastEdit": "2026-12-11 14:07",
-"lastEditTs": 1796965659.6823573,
+"lastEdit": "2026-12-11 14:19",
+"lastEditTs": 1796966386.4850118,
 "lastCommitTs": 1796965353,
 "unpushed": 2,
 "notInMain": 2,
@@ -1616,19 +1616,43 @@
 "msg": "병합: CD-0386 — 로딩·인트로 그림 + Vivox 거절 신호(#215 · 결정 0492) c2929c0c"
 }
 ],
-"dirtyCount": 2,
+"dirtyCount": 47,
 "dirty": [
 {
-"file": "studio/orders/CD-0396-UI-부품-통일-남은-것-창-틀-7가족-아이콘-두-벌/00-order.md",
-"at": "2026-12-11 14:03"
+"file": "UnityProject/Assets/_Game/Fonts/NotoSansKR-Black SDF.asset",
+"at": "2026-12-11 14:19"
 },
 {
-"file": "studio/orders/CD-0396-UI-부품-통일-남은-것-창-틀-7가족-아이콘-두-벌/10-spec.md",
-"at": "2026-12-11 14:03"
+"file": "UnityProject/ProjectSettings/ProjectSettings.asset",
+"at": "2026-12-11 14:19"
+},
+{
+"file": "UnityProject/ProjectSettings/Packages/com.unity.services.vivox/Settings.json",
+"at": "2026-12-11 14:19"
+},
+{
+"file": "studio/orders/CD-0396-UI-부품-통일-남은-것-창-틀-7가족-아이콘-두-벌/_shots/cd396_title_keys.png",
+"at": "2026-12-11 14:19"
+},
+{
+"file": "studio/orders/CD-0396-UI-부품-통일-남은-것-창-틀-7가족-아이콘-두-벌/_shots/cd396_reward_band.png",
+"at": "2026-12-11 14:19"
+},
+{
+"file": "studio/orders/CD-0396-UI-부품-통일-남은-것-창-틀-7가족-아이콘-두-벌/_shots/cd396_minigame_ask.png",
+"at": "2026-12-11 14:19"
+},
+{
+"file": "studio/orders/CD-0396-UI-부품-통일-남은-것-창-틀-7가족-아이콘-두-벌/_shots/cd396_event_exchange.png",
+"at": "2026-12-11 14:19"
+},
+{
+"file": "studio/orders/CD-0396-UI-부품-통일-남은-것-창-틀-7가족-아이콘-두-벌/_shots/cd396_shop_buy.png",
+"at": "2026-12-11 14:19"
 }
 ],
-"lastEdit": "2026-12-11 14:03",
-"lastEditTs": 1796965398.7564375,
+"lastEdit": "2026-12-11 14:19",
+"lastEditTs": 1796966394.106914,
 "lastCommitTs": 1796965023,
 "unpushed": 0,
 "notInMain": 0,
@@ -1679,43 +1703,43 @@
 "msg": "병합: CD-0386 — 로딩·인트로 그림 + Vivox 거절 신호(#215 · 결정 0492) c2929c0c"
 }
 ],
-"dirtyCount": 8,
+"dirtyCount": 29,
 "dirty": [
 {
-"file": "Server/package/Runtime/Abstractions.cs",
-"at": "2026-12-11 14:08"
+"file": "Server/tests/Cd0397RankingTests.cs",
+"at": "2026-12-11 14:19"
 },
 {
 "file": "UnityProject/Assets/_Game/Outgame/OutgameState.Server.cs",
-"at": "2026-12-11 14:07"
+"at": "2026-12-11 14:19"
 },
 {
-"file": "UnityProject/Assets/_Game/App/GameApp.cs",
-"at": "2026-12-11 14:07"
+"file": "Server/package/Runtime/RankSync.cs",
+"at": "2026-12-11 14:19"
 },
 {
-"file": "UnityProject/Assets/_Game/App/GameApp.Social.cs",
-"at": "2026-12-11 14:07"
+"file": "UnityProject/Assets/_Game/Resources/Data/ui_text.json",
+"at": "2026-12-11 14:17"
 },
 {
-"file": "UnityProject/Assets/_Game/Outgame/RankingRecords.cs",
-"at": "2026-12-11 14:06"
+"file": "UnityProject/Assets/_Game/Resources/Data/social.json",
+"at": "2026-12-11 14:17"
 },
 {
-"file": "Core/package/Runtime/Meta/RankRecords.cs",
-"at": "2026-12-11 14:05"
+"file": "Server/access-control/README.md",
+"at": "2026-12-11 14:17"
 },
 {
-"file": "studio/orders/CD-0397-랭킹-서버-검증/00-order.md",
-"at": "2026-12-11 14:05"
+"file": "Server/cloudcode/README.md",
+"at": "2026-12-11 14:17"
 },
 {
-"file": "studio/orders/CD-0397-랭킹-서버-검증/10-spec.md",
-"at": "2026-12-11 14:05"
+"file": "docs/16-서버-전환-절차.md",
+"at": "2026-12-11 14:16"
 }
 ],
-"lastEdit": "2026-12-11 14:08",
-"lastEditTs": 1796965696.319278,
+"lastEdit": "2026-12-11 14:19",
+"lastEditTs": 1796966392.1870098,
 "lastCommitTs": 1796965023,
 "unpushed": 0,
 "notInMain": 0,
@@ -1724,18 +1748,18 @@
 ],
 "recent": {
 "hours": 24,
-"commits": 26,
+"commits": 27,
 "byOrder": [
+[
+"CD-0381",
+4
+],
 [
 "CD-0384",
 4
 ],
 [
 "CD-0386",
-3
-],
-[
-"CD-0381",
 3
 ],
 [
@@ -1785,6 +1809,11 @@
 ],
 "latest": [
 {
+"sha": "36102208",
+"at": "2026-12-11 14:19",
+"msg": "기록: CD-0381b 병합 — devlog 12-11"
+},
+{
 "sha": "e693a06b",
 "at": "2026-12-11 14:08",
 "msg": "기록: CD-0389 병합 — devlog 12-11"
@@ -1828,11 +1857,6 @@
 "sha": "70eeb9aa",
 "at": "2026-12-11 13:15",
 "msg": "CD-0391 b: 판정 서버 켜짐 전엔 재화 고치기 잠금(관제 12-11)"
-},
-{
-"sha": "c8525592",
-"at": "2026-12-11 13:11",
-"msg": "기록: CD-0385 병합·디스크 정리 — devlog 12-11 · checks.json"
 }
 ]
 },
@@ -19209,7 +19233,7 @@
 "id": "CD-0381",
 "title": "협동 2인 후속 — 늦은 방·원격 끄기·난이도 저장 시간 초과",
 "branch": "main",
-"updated": "2026-12-11 12:26",
+"updated": "2026-12-11 14:09",
 "files": [
 "00-order.md",
 "10-spec.md",
@@ -19805,34 +19829,35 @@
 "id": "CD-0395",
 "title": "㉜ 채팅 안정화 + 협동 방 채팅",
 "branch": "cd-0395",
-"updated": "2026-12-11 14:02",
+"updated": "2026-12-11 14:19",
 "files": [
 "00-order.md",
 "10-spec.md"
 ],
 "milestone": "M5",
-"stage": "접수",
+"stage": "제작",
 "route": "fast",
 "risk": "mid",
 "teams": "client",
 "opened": "2026-12-11",
 "closed": "",
-"stageRaw": "접수",
+"stageRaw": "제작",
 "stageBad": false,
 "goal": "",
 "goalShort": "",
 "tasks": [],
-"phase": "new",
+"phase": "doing",
 "builtIn": ""
 },
 {
 "id": "CD-0396",
 "title": "UI 부품 통일 남은 것 — 창 틀 7가족·아이콘 두 벌",
 "branch": "cd-0396",
-"updated": "2026-12-11 14:03",
+"updated": "2026-12-11 14:19",
 "files": [
 "00-order.md",
-"10-spec.md"
+"10-spec.md",
+"_shots"
 ],
 "milestone": "M7",
 "stage": "제작",
@@ -19843,9 +19868,64 @@
 "closed": "",
 "stageRaw": "제작",
 "stageBad": false,
-"goal": "",
-"goalShort": "",
-"tasks": [],
+"goal": "<p>#200 UI-17(창 틀 7가족)·UI-19(아이콘 두 벌)의 남은 것을 정리한다. 뜨는 것은 «창 · 확인 띠 · 보상 띠» 셋으로 줄이고, 입구 틀은 하나로, 아이콘은 역할마다 정본 하나로 맞춘다(결정 0502).</p>",
+"goalShort": "#200 UI-17(창 틀 7가족)·UI-19(아이콘 두 벌)의 남은 것을 정리한다.",
+"tasks": [
+{
+"id": "1",
+"key": "CD-0396/1",
+"team": "client",
+"title": "미니게임 «그만둘까요?» → Theme.ConfirmBand",
+"output": "MinigameScreen.cs",
+"status": "todo",
+"why": ""
+},
+{
+"id": "2",
+"key": "CD-0396/2",
+"team": "client",
+"title": "상점 구매창·이벤트 교환창 → 머리띠 창",
+"output": "ShopScreen.cs · EventScreen.cs",
+"status": "todo",
+"why": ""
+},
+{
+"id": "3",
+"key": "CD-0396/3",
+"team": "client",
+"title": "보상 띠 세 벌 → RewardPopup.BandFace",
+"output": "RewardPopup·LevelUpPopup·AccountLevelUpPopup",
+"status": "todo",
+"why": ""
+},
+{
+"id": "4",
+"key": "CD-0396/4",
+"team": "client",
+"title": "타이틀 입구 키 → 로비 레일 유리 사각",
+"output": "LoadingScreen.cs",
+"status": "todo",
+"why": ""
+},
+{
+"id": "5",
+"key": "CD-0396/5",
+"team": "art",
+"title": "안 쓰는 두 번째 벌 아이콘 6장 삭제(그림·meta·장부·목록·카탈로그·도구 줄)",
+"output": "art/final · Art/{Final,Temp}/ui · 장부 · 목록",
+"status": "todo",
+"why": ""
+},
+{
+"id": "6",
+"key": "CD-0396/6",
+"team": "art",
+"title": "창 가족·아이콘 정본 표",
+"output": "docs/20 §11·§12 · 결정 0502",
+"status": "todo",
+"why": ""
+}
+],
 "phase": "doing",
 "builtIn": ""
 },
@@ -26108,6 +26188,17 @@
 "html": "",
 "branch": "cd-0394",
 "dirty": false
+},
+{
+"id": "0502",
+"title": "창 가족은 창 · 확인 띠 · 보상 띠 셋이고, 입구 틀은 로비 유리 하나다",
+"status": "",
+"kind": "confirmed",
+"date": "2026-12-11 · 주문 CD-0396(#200 UI-17·UI-19, CD-0383 후속) · 사용자 부재 — 관제 권장안(12-08 사용자 지시)",
+"by": "",
+"html": "<ol>\n<li>뜨는 것은 세 가족이다. <strong>창</strong>(나무 테 + 머리띠), <strong>확인 띠</strong>(<code>Theme.ConfirmBand</code>), <strong>보상 띠</strong>(<code>RewardPopup.BandFace</code>). 정본은 <code>docs/20</code> §11.\n<ul>\n<li>미니게임 «그만둘까요?» 를 확인 띠로 옮겼다(나무 카드였음).\n</li>\n<li>상점 구매 확인과 이벤트 교환 수량 창은 «창» 이다. 머리띠를 달았다. 이벤트 교환은 옅은 양피지 카드(별도 가족)에서 창으로 옮겼고, 제목은 «구매» 다.\n</li>\n<li>보상 띠의 면·금 선·제목은 세 파일에 복사돼 있었다. 이것을 <code>RewardPopup.BandFace</code> 하나로 모았다(값은 그대로).\n</li></ul>\n</li>\n<li>판 밖 면을 남색과 양피지 중 무엇으로 모을지는 결정 0326(§7)으로 이미 정해졌다. 화면 바탕은 탭 성격을 따르고, 뜨는 창은 양피지다. 그래서 이번에는 다시 묻지 않는다.\n</li>\n<li>입구 키 틀은 로비 레일 키의 둥근 사각 유리 하나로 정했다. 타이틀 «공지»·«계정 연동» 의 금 테 남색 원을 바꿨다.\n</li>\n<li>역할마다 아이콘 정본을 <code>docs/20</code> §12 에 적었다. 코드·Data 가 안 쓰던 두 번째 벌 6장을 지웠다(그림·meta·장부·목록·카탈로그·만드는 도구 줄).\n</li></ol>",
+"branch": "cd-0396",
+"dirty": true
 }
 ],
 "docs": [
@@ -44185,15 +44276,6 @@
 "hasFile": true
 },
 {
-"id": "ui/icon_coin_flat",
-"group": "ui",
-"title": "판매 동전: 두 톤 금색 납작한 동전 + 가운데 오목 별",
-"brief": "CD-0102 결정 0100: 판 안 영웅 «빛 고리 메뉴»(사용자 선택 시안 ③) 조각 — art/tools/ui102_ring.py",
-"status": "confirmed",
-"address": "ui/icon_coin_flat",
-"hasFile": true
-},
-{
 "id": "ui/ring_menu_halo",
 "group": "ui",
 "title": "영웅 메뉴 빛 고리: 영웅을 감싼 얇은 흰 빛 원 + 작은 빛 점(게임이 색·투명도를 입힘)",
@@ -45303,24 +45385,6 @@
 "status": "draft",
 "address": "ui/event_banner_game",
 "source": "Codex · 주문 CD-0219",
-"hasFile": true
-},
-{
-"id": "ui/glyph_back",
-"group": "ui",
-"title": "뒤로 표식(왼쪽 화살)",
-"brief": "CD-0280 A1: 이벤트 페이지 배너 위 뒤로 키(사용자 2026-11-29 «교환소·출석부 세련되게, 리소스만 교체해서 쓸 수 있게» · «뒤로가기 버튼 너무 구려» · 출석 C안). Codex art/raw/ui280g(--ref glyph_mission·glyph_pass, 후보 2 + 다듬기 1). look.json eventPages 로 바꿔 끼움",
-"status": "draft",
-"address": "ui/glyph_back",
-"hasFile": true
-},
-{
-"id": "ui/glyph_close",
-"group": "ui",
-"title": "닫기 표식(X)",
-"brief": "CD-0280 A1: 이벤트 페이지 배너 위 닫기 키(사용자 2026-11-29 «교환소·출석부 세련되게, 리소스만 교체해서 쓸 수 있게» · «뒤로가기 버튼 너무 구려» · 출석 C안). Codex art/raw/ui280g --resume. look.json eventPages 로 바꿔 끼움",
-"status": "draft",
-"address": "ui/glyph_close",
 "hasFile": true
 },
 {
@@ -47116,9 +47180,9 @@
 "hasFile": true
 }
 ],
-"at": "2026-12-11 13:24",
-"branch": "main",
-"dirty": false
+"at": "2026-12-11 14:11",
+"branch": "cd-0396",
+"dirty": true
 },
 "gallery": {
 "v": 1,
@@ -48798,11 +48862,6 @@
 "w": 512,
 "h": 512
 },
-"ui/icon_coin_flat": {
-"f": "data/art/32764b6a04e68371b136.bin",
-"w": 512,
-"h": 512
-},
 "ui/ring_menu_halo": {
 "f": "data/art/1daf66466a2a4ff04010.bin",
 "w": 512,
@@ -49407,16 +49466,6 @@
 "f": "data/art/04ac08fd46a32983cb9a.bin",
 "w": 1200,
 "h": 400
-},
-"ui/glyph_back": {
-"f": "data/art/a1f551f7729d8525d13b.bin",
-"w": 512,
-"h": 512
-},
-"ui/glyph_close": {
-"f": "data/art/99b38168ffaeeb91d2d1.bin",
-"w": 512,
-"h": 512
 },
 "ui/event_ticket": {
 "f": "data/art/b5917c11392c3627d179.bin",
@@ -51569,16 +51618,6 @@
 "state": "final"
 },
 {
-"address": "ui/glyph_back",
-"kind": "ui",
-"state": "final"
-},
-{
-"address": "ui/glyph_close",
-"kind": "ui",
-"state": "final"
-},
-{
 "address": "ui/event_ticket",
 "kind": "ui",
 "state": "final"
@@ -51889,11 +51928,6 @@
 "state": "final"
 },
 {
-"address": "ui/icon_coin_flat",
-"kind": "ui",
-"state": "final"
-},
-{
 "address": "ui/mark_tier_1",
 "kind": "ui",
 "state": "final"
@@ -51970,21 +52004,6 @@
 },
 {
 "address": "ui/icon_close",
-"kind": "ui",
-"state": "temp"
-},
-{
-"address": "ui/icon_attack",
-"kind": "ui",
-"state": "temp"
-},
-{
-"address": "ui/icon_interval",
-"kind": "ui",
-"state": "temp"
-},
-{
-"address": "ui/icon_range",
 "kind": "ui",
 "state": "temp"
 },
@@ -53124,8 +53143,8 @@
 "state": "final"
 }
 ],
-"at": "2026-12-11 13:24",
-"branch": "main"
+"at": "2026-12-11 14:11",
+"branch": "cd-0396"
 }
 },
 "devlog": [
@@ -53139,8 +53158,8 @@
 {
 "file": "2026-12-11.md",
 "title": "2026-12-11",
-"html": "<h3>병합: CD-0383 UI 부품 통일(#200 · 결정 0489)</h3>\n<ul>\n<li>b1e756e9 · merge_check PASS · EditMode 74/74 · Data 해시 d90d430b7e0ca9c0 그대로\n</li>\n<li>화면 파일 49개의 색 상수 248개를 UI/Theme.cs 로(옛 이름은 Theme 를 가리킴) · 색 뜻 토큰 10개(PaleGold·LegendTierGold·ParchmentFace 등) · 래칫 color 841→593 기준선 낮춤 · 화면 색 값은 그대로\n</li>\n<li>#200 은 창 틀·아이콘이 남아 열어 둠\n</li></ul>\n<h3>병합: CD-0384 실결제 후속(#213 · 결정 0490)</h3>\n<ul>\n<li>2c9ecaf1 · merge_check PASS(server·cloudcode 포함) · EditMode 28/28 · 서버 373 · 모듈 93 · Data 해시 그대로\n</li>\n<li>s1 계정 id 없는 결제는 프로모션(purchaseType 1)만 · s2 account.import 답에 payStores · s3 주인 없는 소비 결제 로그(토큰 안 남김) · s4 not_allowed 면 «연결되면 자동으로 받아요» · docs/16 «접속 중엔 검증 끄지 않기»\n</li>\n<li>서버 코드 바뀜 → 0.14.0 배포 때 Cloud Code 모듈 재배포 · 프로모션 토큰 색인 경합은 남음(사용자 확인)\n</li></ul>\n<h3>병합: CD-0381 협동 2인 후속(#212 · 결정 0487)</h3>\n<ul>\n<li>d9c7f948 · merge_check PASS · Data 해시 그대로 · CD-0379 레드닷과의 충돌 풀린 판(초대 점 LobbyDots 경유) · 새 EditMode 시험은 Unity 안 돌림 → 빌드 전 main 전체에서 확인\n</li>\n<li>s6 원격 끄기: Data/remote/service_status.json off 에 coop → 협동 탭·만들기·참가·랜덤·초대 띠·안내 닫힘, 최대 5분(recheckSeconds 300) · 진행 중 판은 끝까지 · 파일은 off [] 그대로(라이브 업로드 안 함)\n</li></ul>\n<h3>병합: CD-0382 접근성 하한 후속(#217 · 결정 0488)</h3>\n<ul>\n<li>aa456e69 · merge_check 충돌(KujiDrawBox.cs, CD-0383 색 이동과 겹침) → 관제가 풂(Theme 참조 유지 + 새 잉크 값 InkSoft #523820·InkFaint #7A5E3C 를 Theme 로) · studio check 통과 · EditMode 전체 2053/2064·Cd39 4/4(줄기에서) · Unity 컴파일은 빌드 전 확인\n</li>\n<li>줄임 하한 32 · 누름 영역 하한 144(HitPad) · 그림 padlock·price_short_mark · 판 밖 위쪽 키 3개 132~140 &lt; 144 는 후속\n</li></ul>\n<h3>병합: CD-0378b 확률 창 후속(결정 0484)</h3>\n<ul>\n<li>0d8aecc9 · merge_check PASS · EditMode 5/5 · ui_text 한 줄 더함\n</li>\n<li>확률 창에 «상위 칸을 뽑으면 새 판» 규칙 · 숫자 칸 240(«미만» 잘림 고침)\n</li></ul>\n<h3>병합: CD-0385 진지 칸 그림 «A 판석»(#199 · 결정 0491)</h3>\n<ul>\n<li>17b5668e · merge_check 충돌(assets-ledger.csv·codex-usage.jsonl, 둘 다 추가만) → 관제가 양쪽 줄 모두 남김 · studio check·art check 통과 · EditMode 20/20·6맵+협동 캡처 검수(줄기)\n</li>\n<li>진지 칸 윗면 = Codex 판석 2x2 체커(map/block_slab/deck.png) · 되돌리기 = look.json fortDeck 한 줄 · 사용자 확인: 판석 그대로 둘지\n</li></ul>\n<h3>디스크 정리</h3>\n<ul>\n<li>C 여유 3.4GB(새 worktree 6개 · 개당 약 5GB) → 빌드 대기 worktree 8개(cd-0385·0386·0387·0388·0384b·0381b·0389·0390) 지움 · 브랜치 유지 · 추적 안 된 작업 파일 87MB 는 CoopDefense-archive\\worktrees-2026-12-11 · 44.7GB\n</li></ul>\n<h3>병합: CD-0388 빌드 전 EditMode 실패 7개 정리(결정 0494)</h3>\n<ul>\n<li>5fbfe6e4 · merge_check PASS · EditMode 필터 128/128 + Game.Tests.SaveTests 6/6 · 제품 코드 변경 없음\n</li>\n<li>시험 6개를 지금 화면·규칙에 맞춤(Cd60 탭 색·Cd36·Cd75 안내·Cd53 채팅 해금·Cd228 재접속·SaveTests LogError) · Cd348 은 CD-0380 이 이미 고침\n</li></ul>\n<h3>병합: CD-0386 로딩·인트로 그림 + Vivox 거절 신호(#215 · 결정 0492)</h3>\n<ul>\n<li>c2929c0c · merge_check 충돌(art-manifest·assets-ledger·codex-usage, 항목 추가만) → 관제가 양쪽 남김(manifest JSON 검사 통과) · studio check·art check·서버 374 통과 · EditMode 85+42·PlayMode 캡처 2/2(줄기)\n</li>\n<li>Codex 그림 2번(로딩 막대 틀 ui/loading_bar_frame · 인트로 구름 fx/intro_cloud_edge) · 사용자 확인: 인트로·로딩 비교표(주문 폴더 shots/)\n</li></ul>\n<h3>병합: CD-0387 판 안 선택 카드(#155 ⑩ · 결정 0493)</h3>\n<ul>\n<li>16d0beee · merge_check PASS · Core·서버·모듈 통과 · EditMode 48/48·PlayMode 캡처 8(줄기) · ★Data 해시 d90d430b7e0ca9c0 → 79d62751e4852bcd(배포 때 Cloud Code 모듈 재배포 · PreviousData 는 여전히 v0.13.2 669321c3)\n</li>\n<li>gate_04_01 보스·현상금 첫 처치 때 카드 3택1(판당 최대 3) · Data/cards.json 한 파일(끄기 = enabled false) · 협동은 호스트 Core 판정 · «공격 속도 +%» 로 종족 간 같은 비율\n</li></ul>\n<h3>병합: CD-0384b 계정 해시 없으면 결제 시작 막기(결정 0490 b · QA 13av 사소 1)</h3>\n<ul>\n<li>6f1a6210 · merge_check PASS · EditMode Cd343Purchase·Cd343bPayLock 9/9 · 기기만\n</li>\n<li>돈을 낸 뒤 서버가 거절해 3일 뒤 환불되던 길을 앞에서 막음 · 안내 ui_text pay.notReady\n</li></ul>\n<h3>병합: CD-0389 ⑰ 종족 조합 깊이 설계(#162 · 결정 0495)</h3>\n<ul>\n<li>104a1bfe · merge_check PASS · 코드·Data 0\n</li>\n<li>섞기(서로 다른 종족 3·5·6) / 모으기(같은 종족 3·6·9) → +4·8·12% 중 큰 쪽 하나 · 두 번째 전설 갈래 = 지금 갈래와 반대 역할 · 잣대 = 결정 0190 «인간 대비» 1.00±0.02·정책 승률 차 ±3% · 숫자는 시안 · 구현은 0.15.0 후속 둘 · 사용자 확인: 두 번째 갈래 이름·컨셉\n</li></ul>",
-"at": "2026-12-11 14:08",
+"html": "<h3>병합: CD-0383 UI 부품 통일(#200 · 결정 0489)</h3>\n<ul>\n<li>b1e756e9 · merge_check PASS · EditMode 74/74 · Data 해시 d90d430b7e0ca9c0 그대로\n</li>\n<li>화면 파일 49개의 색 상수 248개를 UI/Theme.cs 로(옛 이름은 Theme 를 가리킴) · 색 뜻 토큰 10개(PaleGold·LegendTierGold·ParchmentFace 등) · 래칫 color 841→593 기준선 낮춤 · 화면 색 값은 그대로\n</li>\n<li>#200 은 창 틀·아이콘이 남아 열어 둠\n</li></ul>\n<h3>병합: CD-0384 실결제 후속(#213 · 결정 0490)</h3>\n<ul>\n<li>2c9ecaf1 · merge_check PASS(server·cloudcode 포함) · EditMode 28/28 · 서버 373 · 모듈 93 · Data 해시 그대로\n</li>\n<li>s1 계정 id 없는 결제는 프로모션(purchaseType 1)만 · s2 account.import 답에 payStores · s3 주인 없는 소비 결제 로그(토큰 안 남김) · s4 not_allowed 면 «연결되면 자동으로 받아요» · docs/16 «접속 중엔 검증 끄지 않기»\n</li>\n<li>서버 코드 바뀜 → 0.14.0 배포 때 Cloud Code 모듈 재배포 · 프로모션 토큰 색인 경합은 남음(사용자 확인)\n</li></ul>\n<h3>병합: CD-0381 협동 2인 후속(#212 · 결정 0487)</h3>\n<ul>\n<li>d9c7f948 · merge_check PASS · Data 해시 그대로 · CD-0379 레드닷과의 충돌 풀린 판(초대 점 LobbyDots 경유) · 새 EditMode 시험은 Unity 안 돌림 → 빌드 전 main 전체에서 확인\n</li>\n<li>s6 원격 끄기: Data/remote/service_status.json off 에 coop → 협동 탭·만들기·참가·랜덤·초대 띠·안내 닫힘, 최대 5분(recheckSeconds 300) · 진행 중 판은 끝까지 · 파일은 off [] 그대로(라이브 업로드 안 함)\n</li></ul>\n<h3>병합: CD-0382 접근성 하한 후속(#217 · 결정 0488)</h3>\n<ul>\n<li>aa456e69 · merge_check 충돌(KujiDrawBox.cs, CD-0383 색 이동과 겹침) → 관제가 풂(Theme 참조 유지 + 새 잉크 값 InkSoft #523820·InkFaint #7A5E3C 를 Theme 로) · studio check 통과 · EditMode 전체 2053/2064·Cd39 4/4(줄기에서) · Unity 컴파일은 빌드 전 확인\n</li>\n<li>줄임 하한 32 · 누름 영역 하한 144(HitPad) · 그림 padlock·price_short_mark · 판 밖 위쪽 키 3개 132~140 &lt; 144 는 후속\n</li></ul>\n<h3>병합: CD-0378b 확률 창 후속(결정 0484)</h3>\n<ul>\n<li>0d8aecc9 · merge_check PASS · EditMode 5/5 · ui_text 한 줄 더함\n</li>\n<li>확률 창에 «상위 칸을 뽑으면 새 판» 규칙 · 숫자 칸 240(«미만» 잘림 고침)\n</li></ul>\n<h3>병합: CD-0385 진지 칸 그림 «A 판석»(#199 · 결정 0491)</h3>\n<ul>\n<li>17b5668e · merge_check 충돌(assets-ledger.csv·codex-usage.jsonl, 둘 다 추가만) → 관제가 양쪽 줄 모두 남김 · studio check·art check 통과 · EditMode 20/20·6맵+협동 캡처 검수(줄기)\n</li>\n<li>진지 칸 윗면 = Codex 판석 2x2 체커(map/block_slab/deck.png) · 되돌리기 = look.json fortDeck 한 줄 · 사용자 확인: 판석 그대로 둘지\n</li></ul>\n<h3>디스크 정리</h3>\n<ul>\n<li>C 여유 3.4GB(새 worktree 6개 · 개당 약 5GB) → 빌드 대기 worktree 8개(cd-0385·0386·0387·0388·0384b·0381b·0389·0390) 지움 · 브랜치 유지 · 추적 안 된 작업 파일 87MB 는 CoopDefense-archive\\worktrees-2026-12-11 · 44.7GB\n</li></ul>\n<h3>병합: CD-0388 빌드 전 EditMode 실패 7개 정리(결정 0494)</h3>\n<ul>\n<li>5fbfe6e4 · merge_check PASS · EditMode 필터 128/128 + Game.Tests.SaveTests 6/6 · 제품 코드 변경 없음\n</li>\n<li>시험 6개를 지금 화면·규칙에 맞춤(Cd60 탭 색·Cd36·Cd75 안내·Cd53 채팅 해금·Cd228 재접속·SaveTests LogError) · Cd348 은 CD-0380 이 이미 고침\n</li></ul>\n<h3>병합: CD-0386 로딩·인트로 그림 + Vivox 거절 신호(#215 · 결정 0492)</h3>\n<ul>\n<li>c2929c0c · merge_check 충돌(art-manifest·assets-ledger·codex-usage, 항목 추가만) → 관제가 양쪽 남김(manifest JSON 검사 통과) · studio check·art check·서버 374 통과 · EditMode 85+42·PlayMode 캡처 2/2(줄기)\n</li>\n<li>Codex 그림 2번(로딩 막대 틀 ui/loading_bar_frame · 인트로 구름 fx/intro_cloud_edge) · 사용자 확인: 인트로·로딩 비교표(주문 폴더 shots/)\n</li></ul>\n<h3>병합: CD-0387 판 안 선택 카드(#155 ⑩ · 결정 0493)</h3>\n<ul>\n<li>16d0beee · merge_check PASS · Core·서버·모듈 통과 · EditMode 48/48·PlayMode 캡처 8(줄기) · ★Data 해시 d90d430b7e0ca9c0 → 79d62751e4852bcd(배포 때 Cloud Code 모듈 재배포 · PreviousData 는 여전히 v0.13.2 669321c3)\n</li>\n<li>gate_04_01 보스·현상금 첫 처치 때 카드 3택1(판당 최대 3) · Data/cards.json 한 파일(끄기 = enabled false) · 협동은 호스트 Core 판정 · «공격 속도 +%» 로 종족 간 같은 비율\n</li></ul>\n<h3>병합: CD-0384b 계정 해시 없으면 결제 시작 막기(결정 0490 b · QA 13av 사소 1)</h3>\n<ul>\n<li>6f1a6210 · merge_check PASS · EditMode Cd343Purchase·Cd343bPayLock 9/9 · 기기만\n</li>\n<li>돈을 낸 뒤 서버가 거절해 3일 뒤 환불되던 길을 앞에서 막음 · 안내 ui_text pay.notReady\n</li></ul>\n<h3>병합: CD-0389 ⑰ 종족 조합 깊이 설계(#162 · 결정 0495)</h3>\n<ul>\n<li>104a1bfe · merge_check PASS · 코드·Data 0\n</li>\n<li>섞기(서로 다른 종족 3·5·6) / 모으기(같은 종족 3·6·9) → +4·8·12% 중 큰 쪽 하나 · 두 번째 전설 갈래 = 지금 갈래와 반대 역할 · 잣대 = 결정 0190 «인간 대비» 1.00±0.02·정책 승률 차 ±3% · 숫자는 시안 · 구현은 0.15.0 후속 둘 · 사용자 확인: 두 번째 갈래 이름·컨셉\n</li></ul>\n<h3>병합: CD-0381b 협동 난이도 저장 성공 판정(결정 0487 b · QA 13aw 사소 1)</h3>\n<ul>\n<li>14b39bf2 · merge_check PASS · EditMode Cd381CoopSwitch 9/9\n</li>\n<li>SetStageAsync 실패 → ReadStageBack 값이 요청과 같으면 성공 · 방 표시와 «난이도 바꾸기 실패» 안내가 어긋나던 것 고침\n</li></ul>",
+"at": "2026-12-11 14:19",
 "branch": "main"
 },
 {
@@ -53648,7 +53667,7 @@
 }
 ],
 "releasesUrl": "https://github.com/qtdqtd002-coder/coop-defense/releases",
-"sourceAt": "2026-12-11 14:08",
-"generatedAt": "2026-12-11 14:08",
-"digest": "b24479defd2470ba"
+"sourceAt": "2026-12-11 14:19",
+"generatedAt": "2026-12-11 14:19",
+"digest": "19feda28fb4c146b"
 }
