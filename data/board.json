@@ -1316,91 +1316,91 @@
 "session": "",
 "owns": "모든 줄기가 합쳐지는 곳 · 최종 빌드",
 "order": "CD-0411",
-"head": "5e81555",
+"head": "3fcf4d6",
 "commits": [
+{
+"sha": "3fcf4d62",
+"at": "2026-12-12 10:57",
+"ts": 1797040654,
+"msg": "기록: CD-0414 병합 — devlog 12-12"
+},
+{
+"sha": "87540b20",
+"at": "2026-12-12 10:57",
+"ts": 1797040654,
+"msg": "병합: CD-0414 — 화면 글자 두 톤 다듬기 + 첫 약관 창 동의 버튼(결정 0520) 1efa786c"
+},
+{
+"sha": "1efa786c",
+"at": "2026-12-12 10:42",
+"ts": 1797039775,
+"msg": "CD-0414: 마감 — Unity 확인(EditMode 92/92·캡처 5) · 약관 창 철회 안내 한 줄 · 전/후 캡처 쌍 6 기록"
+},
+{
+"sha": "bb643883",
+"at": "2026-12-12 10:22",
+"ts": 1797038542,
+"msg": "CD-0414: 전반 검수 →0414 8개 — 일괄 합성 알림 «{n}번 합성했어요» · 로비 첫 안내 한 줄로 · 기본 스킬 설명 마침표 · 시험 문구 «뽑기 코인» 정리"
+},
+{
+"sha": "f80204ef",
+"at": "2026-12-12 10:20",
+"ts": 1797038453,
+"msg": "CD-0414: 화면 글자 두 톤(시스템 설명·게임 문구) 정리 38곳 + 약관 창 줄마다 [동의] 단추 · 결정 0520"
+},
 {
 "sha": "5e81555c",
 "at": "2026-12-12 03:47",
 "ts": 1797014842,
 "msg": "기록: CD-0412 병합 — devlog 12-12"
-},
-{
-"sha": "77ae4396",
-"at": "2026-12-12 03:47",
-"ts": 1797014842,
-"msg": "병합: CD-0412 — 종족 조합 보너스(0.15.0 O13 · 결정 0518 · 꺼진 채) 77fd6773"
-},
-{
-"sha": "77fd6773",
-"at": "2026-12-12 03:37",
-"ts": 1797014241,
-"msg": "CD-0412: 조합 안내 tip_synergy 를 같은 스위치에 묶음 — needs \"synergy\", 꺼지면 뜨지도 세지도 않음(첫날 안내 60)"
-},
-{
-"sha": "1546d046",
-"at": "2026-12-12 02:59",
-"ts": 1797011986,
-"msg": "병합: origin/main → cd-0412 — 장부·목록·codex 기록 양쪽 살림, 카탈로그는 main 을 받아 BuildCatalog 로 표식 2장만 더함"
-},
-{
-"sha": "6e766acd",
-"at": "2026-12-12 02:53",
-"ts": 1797011635,
-"msg": "기록: CD-0407 병합 — devlog 12-12"
-},
-{
-"sha": "ba14d3a2",
-"at": "2026-12-12 02:53",
-"ts": 1797011635,
-"msg": "병합: CD-0407 — 0.15.0 기획서(시안 21/21 · 전수 감사 · 주문 단위 O01~O30 · 결정 0513) 716501a8"
 }
 ],
-"dirtyCount": 2568,
+"dirtyCount": 2745,
 "dirty": [
 {
-"file": "art-lab/resource-quality/plan-0150/site/img/h_keyart_0408.jpg",
-"at": "2026-12-12 02:34"
+"file": "art-lab/resource-quality/plan-0150/polish/rows.json",
+"at": "2026-12-12 10:15"
 },
 {
-"file": "art-lab/resource-quality/plan-0150/site/index.html",
-"at": "2026-12-12 02:34"
+"file": "art-lab/resource-quality/plan-0150/polish/part2_verdict.json",
+"at": "2026-12-12 10:15"
 },
 {
-"file": "art-lab/resource-quality/plan-0150/site/img/lineup_legend.jpg",
-"at": "2026-12-12 02:34"
+"file": "art-lab/resource-quality/plan-0150/polish/part3_verdict.json",
+"at": "2026-12-12 10:14"
 },
 {
-"file": "art-lab/resource-quality/plan-0150/site/img/lineup_illust.jpg",
-"at": "2026-12-12 02:34"
+"file": "art-lab/resource-quality/plan-0150/polish/part1_verdict.json",
+"at": "2026-12-12 10:14"
 },
 {
-"file": "art-lab/resource-quality/plan-0150/site/img/I3g_after.jpg",
-"at": "2026-12-12 02:34"
+"file": "art-lab/resource-quality/plan-0150/polish/cmp/G3-12.jpg",
+"at": "2026-12-12 10:13"
 },
 {
-"file": "art-lab/resource-quality/plan-0150/site/img/I3g_before.jpg",
-"at": "2026-12-12 02:34"
+"file": "art-lab/resource-quality/plan-0150/polish/cmp/G4b-03.jpg",
+"at": "2026-12-12 10:13"
 },
 {
-"file": "art-lab/resource-quality/plan-0150/site/img/I3f_after.jpg",
-"at": "2026-12-12 02:34"
+"file": "art-lab/resource-quality/plan-0150/polish/cmp/G4a-26.jpg",
+"at": "2026-12-12 10:13"
 },
 {
-"file": "art-lab/resource-quality/plan-0150/site/img/I3f_before.jpg",
-"at": "2026-12-12 02:34"
+"file": "art-lab/resource-quality/plan-0150/polish/cmp/G4a-25.jpg",
+"at": "2026-12-12 10:13"
 }
 ],
-"lastEdit": "2026-12-12 02:34",
-"lastEditTs": 1797010442.3900785,
-"lastCommitTs": 1797014842,
+"lastEdit": "2026-12-12 10:15",
+"lastEditTs": 1797038139.6876965,
+"lastCommitTs": 1797040654,
 "unpushed": 0,
 "notInMain": 0,
-"today": 30
+"today": 35
 }
 ],
 "recent": {
 "hours": 24,
-"commits": 102,
+"commits": 107,
 "byOrder": [
 [
 "CD-0394",
@@ -1425,6 +1425,10 @@
 [
 "CD-0412",
 5
+],
+[
+"CD-0414",
+4
 ],
 [
 "CD-0395",
@@ -1523,6 +1527,10 @@
 2
 ],
 [
+"CD-0413",
+1
+],
+[
 "CD-0325",
 1
 ],
@@ -1544,6 +1552,31 @@
 ]
 ],
 "latest": [
+{
+"sha": "3fcf4d62",
+"at": "2026-12-12 10:57",
+"msg": "기록: CD-0414 병합 — devlog 12-12"
+},
+{
+"sha": "750a6c96",
+"at": "2026-12-12 10:55",
+"msg": "CD-0413: 숫자·긴 글 잘림 전수 — 큰 수 꼴 하나 · 숫자 칸 «…» 금지 · 칸은 글자를 재서 (결정 0519)"
+},
+{
+"sha": "1efa786c",
+"at": "2026-12-12 10:42",
+"msg": "CD-0414: 마감 — Unity 확인(EditMode 92/92·캡처 5) · 약관 창 철회 안내 한 줄 · 전/후 캡처 쌍 6 기록"
+},
+{
+"sha": "bb643883",
+"at": "2026-12-12 10:22",
+"msg": "CD-0414: 전반 검수 →0414 8개 — 일괄 합성 알림 «{n}번 합성했어요» · 로비 첫 안내 한 줄로 · 기본 스킬 설명 마침표 · 시험 문구 «뽑기 코인» 정리"
+},
+{
+"sha": "f80204ef",
+"at": "2026-12-12 10:20",
+"msg": "CD-0414: 화면 글자 두 톤(시스템 설명·게임 문구) 정리 38곳 + 약관 창 줄마다 [동의] 단추 · 결정 0520"
+},
 {
 "sha": "5e81555c",
 "at": "2026-12-12 03:47",
@@ -1568,31 +1601,6 @@
 "sha": "8bbc88f2",
 "at": "2026-12-12 02:44",
 "msg": "기록: CD-0411 병합 — devlog 12-12"
-},
-{
-"sha": "716501a8",
-"at": "2026-12-12 02:42",
-"msg": "기획: CD-0407 0.15.0 기획서 — 전 화면 감사·주문 단위 O01~O30·시안 21장"
-},
-{
-"sha": "e7bc495a",
-"at": "2026-12-12 02:39",
-"msg": "CD-0412: Unity 확인 — 카탈로그 반입·.meta·캡처 시험, 모으기 설명 잘림 고침({s}=minStage), 마감 기록"
-},
-{
-"sha": "ec75f0cc",
-"at": "2026-12-12 02:34",
-"msg": "CD-0412: 종족 조합 보너스 — Core 규칙·Data synergy.json·판 안 칸과 창·표식 2장·시뮬 측정(결정 0518)"
-},
-{
-"sha": "2f7df98c",
-"at": "2026-12-12 02:33",
-"msg": "기록: CD-0411 Codex 사용 기록"
-},
-{
-"sha": "ced15879",
-"at": "2026-12-12 02:33",
-"msg": "CD-0411: 4단계 알갱이 크기·수명 줄임(관제 선택 C) — 가림 시험 통과(길 22.8% · 몬스터 0.100초) · #222 함께 해결"
 }
 ]
 },
@@ -20379,6 +20387,32 @@
 ],
 "phase": "done",
 "builtIn": ""
+},
+{
+"id": "CD-0414",
+"title": "화면 글자 다듬기 + 약관 동의 버튼",
+"branch": "main",
+"updated": "2026-12-12 10:43",
+"files": [
+"00-order.md",
+"10-spec.md",
+"20-text-before-after.md",
+"90-close.md"
+],
+"milestone": "M7",
+"stage": "마감",
+"route": "fast",
+"risk": "mid",
+"teams": "planning, client",
+"opened": "2026-12-12",
+"closed": "",
+"stageRaw": "마감",
+"stageBad": false,
+"goal": "<ol>\n<li>화면 글자를 «시스템 설명» 과 «게임 문구» 두 톤으로 나눠 규칙을 쓰고(docs/19 §7 · cd-canon 한 줄), 규칙에 어긋난 문구를 걷어낸다.\n</li>\n<li>첫 실행 약관 창: 켬/끔 스위치를 없애고 줄마다 [동의] 단추를 따로 둔다. 필수 셋이 모두 동의돼야 [시작하기].\n</li></ol>",
+"goalShort": "1.",
+"tasks": [],
+"phase": "done",
+"builtIn": ""
 }
 ],
 "intake": {
@@ -21258,20 +21292,6 @@
 "createdAt": "2026-11-25 13:33",
 "seen": true,
 "url": "https://github.com/qtdqtd002-coder/coop-defense/issues/76"
-},
-{
-"no": 77,
-"title": "1챕터 맵 «목책 관문» 디자인 전면 재제작 — 통그림 바닥 + 겹 소품, 맵 제작 방식 기준 잡기",
-"state": "closed",
-"phase": "built",
-"imp": "mid",
-"orders": [
-"CD-0168",
-"CD-0169"
-],
-"createdAt": "2026-11-25 13:44",
-"seen": true,
-"url": "https://github.com/qtdqtd002-coder/coop-defense/issues/77"
 },
 {
 "no": 78,
@@ -23207,6 +23227,19 @@
 "createdAt": "2026-12-11 12:19",
 "seen": true,
 "url": "https://github.com/qtdqtd002-coder/coop-defense/issues/222"
+},
+{
+"no": 223,
+"title": "캡처 이름·화면 불일치 7종",
+"state": "open",
+"phase": "done",
+"imp": "mid",
+"orders": [
+"CD-0407"
+],
+"createdAt": "2026-12-12 00:40",
+"seen": true,
+"url": "https://github.com/qtdqtd002-coder/coop-defense/issues/223"
 }
 ],
 "versions": [
@@ -26893,6 +26926,17 @@
 "html": "<ol>\n<li><strong>Core</strong>:\n<ul>\n<li><code>Data/synergy.json</code> → <code>SynergyConfig</code>(선택 파일. 없거나 <code>enabled</code> false 이거나 <code>rules</code> 가 비면 꺼짐).\n</li>\n<li><code>rules[]</code> 는 <code>kind</code>(mixed·same) · <code>minStage</code> · <code>countLegends</code> · <code>steps[{count, damagePct}]</code>(둘 다 오름차순 정수). <code>pick</code> 은 <code>max</code> 만 쓴다.\n</li>\n<li>종족 id 는 표에 없다. Core·validate_data 둘 다 잘못된 표를 막는다.\n</li></ul>\n</li>\n<li><strong>세는 시점</strong>:\n<ul>\n<li>칸이 바뀌는 단일 길목 <code>Player.SetCell</code> 이 판 버전(<code>BoardVersion</code>)을 올린다.\n</li>\n<li>보너스는 버전이 바뀐 뒤 처음 물을 때 한 번 다시 센다(소환·합성·이동·판매·전설·스냅샷 복원 모두 같은 길).\n</li>\n<li>판에서 나오는 값이라 <strong>스냅샷 형식은 그대로</strong>다(복원하면 같은 값이 나온다).\n</li></ul>\n</li>\n<li><strong>피해 순서</strong>:\n<ul>\n<li>레벨 → 초월 → 단계 강화 → <strong>조합(5단계)</strong> → 판 안 카드(6단계)이고, 단계마다 내린다.\n</li>\n<li>기본 공격·여파·전설 스킬(<code>UnitDamage</code>·<code>AftermathDpsOf</code>)과 영웅 정보 카드(<code>GetUnitStats</code>·<code>StatsFor</code>, <code>SynergyDamagePct</code>)가 같은 값을 쓴다.\n</li></ul>\n</li>\n<li><strong>영웅마다 % 하나</strong>:\n<ul>\n<li>섞기는 모든 종족에, 모으기는 그 종족에 닿는다. 영웅은 닿는 % 중 가장 큰 것 하나를 받는다.\n</li>\n<li>전설은 <code>countLegends</code> 에 따라 수에 들지만, 보너스는 늘 자기 종족 몫을 받는다.\n</li></ul>\n</li>\n<li><strong>화면</strong>:\n<ul>\n<li>판 아래 열쇠 줄에 «조합» 칸을 둔다. 자리는 카드 알약(16~192) 오른쪽 200~422, 소환 구슬(434~) 왼쪽이다.\n</li>\n<li>판 크기를 줄이지 않으려고, 시안 B1 의 «판과 단추 사이 띠» 대신 칸 + 자세히 보기 창으로 바꿨다. 시안처럼 띠를 두면 판이 약 190px 줄거나 판 아래 줄을 가린다.\n</li>\n<li>창은 종족 표식(데이터 순서) · 종족별 수 · 갈래별 지금 % · 다음 문턱을 보인다.\n</li>\n<li>글자는 ui_text <code>synergy.*</code> 를 쓰고, 갈래 표식은 Codex 그림 <code>ui/mark_synergy_&lt;kind&gt;</code> 를 쓴다.\n</li></ul>\n</li>\n<li><strong>안내</strong>: 1-3(<code>gate_03_03</code>)에서 보너스가 처음 생기면 <code>tip_synergy</code> 한 줄을 띄운다(조건 낱말 <code>synergy</code>).\n</li>\n<li><strong>시뮬 도구</strong>: 봇 <code>mix</code>(«섞기만») · 모든 명령에 <code>--synergy off</code> 를 더한다. 측정과 그 해석은 주문 CD-0412 <code>90-close.md</code>·<code>sim/</code> 에 둔다.\n</li></ol>\n<ol>\n<li><strong>출시 상태 — 꺼짐</strong>(관제 12-12): 시안 수치를 켜면 챕터 2~5 승률이 +18~24%p 오른다. 그래서 <code>enabled</code> false 로 병합하고, 밸런스 #106 에서 웨이브와 함께 맞춘 뒤 켠다. 꺼진 동안 화면 칸·창·안내는 만들지 않는다.\n<ul>\n<li>실제 Data 가 파일 없는 판과 같은지는 Core 시험 <code>TheShippedDataIsOff_AndPlaysAsBeforeTheBonus</code>(스냅샷 바이트)와 시뮬(80판 runs.jsonl 같음)으로 확인했다.\n</li></ul>\n</li></ol>\n<ul>\n<li>안내 <code>tip_synergy</code> 는 <code>\"needs\": \"synergy\"</code> 로 같은 스위치에 묶었다. 꺼진 동안은 뜨지 않고 첫날 안내 셈에도 들지 않는다. 켜는 날(#106)에는 첫날 단계 상한(60)을 다시 본다(켜면 61).\n</li></ul>",
 "branch": "main",
 "dirty": false
+},
+{
+"id": "0520",
+"title": "화면 글자는 «시스템 설명» 과 «게임 문구» 두 톤 · 약관 창은 줄마다 [동의] 단추",
+"status": "",
+"kind": "confirmed",
+"date": "2026-12-12 · 주문 CD-0414",
+"by": "",
+"html": "<ol>\n<li>화면 글자의 톤은 둘이다(docs/19 §7). <strong>시스템 설명</strong>(버튼·알림·가이드·튜토리얼·이름) = 짧고 정확, 느낌표·«~해 보세요» 권유·응원·덧말 없음. <strong>게임 문구</strong>(대사·판 안 연출 배너) = 세계관 말투, 감탄은 배너에 한 번.\n</li>\n<li>검사기 <code>text_lint</code> 에 <code>try_it</code>(권유 말투)·<code>bang</code>(느낌표)을 더하고 Data 에서 막는다. 연출 배너는 <code>text_style.json</code> <code>voices.game</code> 에 경로로 등록한다.\n</li>\n<li>첫 실행 약관 창(CD-0354)은 줄마다 [동의] 단추(청록) — 누르면 «동의함»(조용한 단추), 다시 누르면 취소. «전체 동의» 도 같은 단추. [보기] 는 조용한 단추로 한 열. 시작 단추는 [시작하기].\n</li></ol>",
+"branch": "main",
+"dirty": false
 }
 ],
 "docs": [
@@ -26968,7 +27012,7 @@
 "id": "human",
 "name": "인간",
 "role": "한 명에게 묵직하게",
-"matchLine": "가까이 온 몬스터 한 마리에게 묵직한 한 방을 날려요.",
+"matchLine": "가까이 온 몬스터 한 마리에게 묵직한 한 방을 날려요",
 "attack": {
 "kind": "single"
 },
@@ -27018,7 +27062,7 @@
 "id": "elf",
 "name": "엘프",
 "role": "멀리서 빠르게",
-"matchLine": "가장 멀리서 몬스터 한 마리씩 빠르게 쏘아요.",
+"matchLine": "가장 멀리서 몬스터 한 마리씩 빠르게 쏘아요",
 "attack": {
 "kind": "single"
 },
@@ -27068,7 +27112,7 @@
 "id": "dwarf",
 "name": "드워프",
 "role": "넓게 포격",
-"matchLine": "느리지만 묵직한 포격으로 둘레의 몬스터까지 함께 맞혀요.",
+"matchLine": "느리지만 묵직한 포격으로 둘레의 몬스터까지 함께 맞혀요",
 "attack": {
 "kind": "splash",
 "radius": 100
@@ -27120,7 +27164,7 @@
 "id": "beast",
 "name": "수인",
 "role": "가까이서 빠르게",
-"matchLine": "아주 가까이서 몬스터 한 마리를 가장 빠르게 쳐요.",
+"matchLine": "아주 가까이서 몬스터 한 마리를 가장 빠르게 쳐요",
 "attack": {
 "kind": "single"
 },
@@ -27170,7 +27214,7 @@
 "id": "spirit",
 "name": "정령",
 "role": "가장 넓게 약하게",
-"matchLine": "피해는 약한 대신 가장 넓은 둘레를 한꺼번에 맞혀요.",
+"matchLine": "피해는 약한 대신 가장 넓은 둘레를 한꺼번에 맞혀요",
 "attack": {
 "kind": "splash",
 "radius": 130
@@ -27222,7 +27266,7 @@
 "id": "dragon",
 "name": "용족",
 "role": "좁게 자주 포격",
-"matchLine": "좁은 둘레를 자주 포격해 몰려오는 몬스터를 맞혀요.",
+"matchLine": "좁은 둘레를 자주 포격해 몰려오는 몬스터를 맞혀요",
 "attack": {
 "kind": "splash",
 "radius": 70
@@ -27271,7 +27315,7 @@
 }
 ]
 },
-"at": "2026-12-08 12:45",
+"at": "2026-12-12 10:43",
 "branch": "main",
 "dirty": false
 },
@@ -41763,7 +41807,7 @@
 "id": "s_hm20",
 "kind": "hidden_missions",
 "goal": 20,
-"text": "숨은 미션 20개 발견",
+"text": "히든 미션 20개 발견",
 "exp": 1000
 },
 {
@@ -41801,7 +41845,7 @@
 }
 ]
 },
-"at": "2026-12-08 10:02",
+"at": "2026-12-12 10:43",
 "branch": "main",
 "dirty": false
 }
@@ -54793,8 +54837,8 @@
 {
 "file": "2026-12-12.md",
 "title": "2026-12-12",
-"html": "<h3>병합: CD-0406 배경음악 8곡(#159 · 결정 0512)</h3>\n<ul>\n<li>3cdc4070 · merge_check PASS · OpenGameArt CC0 8곡(사용자 허락 12-11 «배경음악도 허락할게») · 앱 +10.1MB · 0.15.0 묶음 · 확인 필요: 곡별 음량(−18 LUFS 맞춤) 귀로 듣기\n</li></ul>\n<h3>병합: CD-0409 0.14.1 후보(결정 0515)</h3>\n<ul>\n<li>d4eda983 · merge_check PASS · EditMode 49/49 · PlayMode 7·캡처 5/5(줄기) · 시즌 패스 구매 창·협동 HUD 캡처는 빌드 QA 몫\n</li></ul>\n<h3>병합: CD-0408 전설 폴리싱 시안(결정 0514)</h3>\n<ul>\n<li>67f05540 · merge_check PASS · 게임 파일 0 · Codex 18회 · 실피나 FX 바람 나선·손 사이 구슬(뒤 층 밝은 면 52% WARN → 확정 때 1회 고치기) · 베르밀리아 연꽃 왕관 후광·바닥 고리 발밑 · 사용자 확인: 칭호·금장식·노출\n</li></ul>\n<h3>병합: CD-0410 PlayMode 메모리 증가 고침(O02 · 결정 0516)</h3>\n<ul>\n<li>70297694 · merge_check PASS · 캡처 PlayMode 85분 11GB 원인 = SharedFake·WorldChatSetting.Changed 가 GameApp 붙잡음 · +196MB → +11MB · 다시 찾을 때 CD_MEM_LOG=&lt;폴더&gt;\n</li></ul>\n<h3>병합: CD-0411 판 안 스킬·효과 가독성(O20 · 결정 0517)</h3>\n<ul>\n<li>2f7df98c · merge_check PASS · Cd333 가림 길 22.8%·몬스터 0.100초(배포 뒤 QA 불안정 #222 해결) · 포탄 비행은 빌드에서 눈으로\n</li></ul>\n<h3>병합: CD-0407 0.15.0 기획서(결정 0513)</h3>\n<ul>\n<li>716501a8 · merge_check PASS · 시안 21/21 · 주문 단위 O01~O30 · 사용자 확인 12줄(관제 권장안 붙음) · 링크 https://claude.ai/artifact/3mEKvM9gUdn4zazTHnQJuJ · 빠진 캡처 416장 다시 찍기는 재부팅·정리 뒤\n</li></ul>\n<h3>병합: CD-0412 종족 조합 보너스(O13 · 결정 0518 · 꺼진 채)</h3>\n<ul>\n<li>77fd6773 · merge_check PASS · hash: 39ceaad072b68c5c(파일 추가로 서버 Data 해시 바뀜 → 0.15.0 배포 때 모듈 재배포) · 켜면 챕터 2~5 승률 +18~24%p·섞기−모으기 −3.3%p·첫날 안내 61 → #106 에서 숫자·상한 맞추고 켬\n</li></ul>",
-"at": "2026-12-12 03:47",
+"html": "<h3>병합: CD-0406 배경음악 8곡(#159 · 결정 0512)</h3>\n<ul>\n<li>3cdc4070 · merge_check PASS · OpenGameArt CC0 8곡(사용자 허락 12-11 «배경음악도 허락할게») · 앱 +10.1MB · 0.15.0 묶음 · 확인 필요: 곡별 음량(−18 LUFS 맞춤) 귀로 듣기\n</li></ul>\n<h3>병합: CD-0409 0.14.1 후보(결정 0515)</h3>\n<ul>\n<li>d4eda983 · merge_check PASS · EditMode 49/49 · PlayMode 7·캡처 5/5(줄기) · 시즌 패스 구매 창·협동 HUD 캡처는 빌드 QA 몫\n</li></ul>\n<h3>병합: CD-0408 전설 폴리싱 시안(결정 0514)</h3>\n<ul>\n<li>67f05540 · merge_check PASS · 게임 파일 0 · Codex 18회 · 실피나 FX 바람 나선·손 사이 구슬(뒤 층 밝은 면 52% WARN → 확정 때 1회 고치기) · 베르밀리아 연꽃 왕관 후광·바닥 고리 발밑 · 사용자 확인: 칭호·금장식·노출\n</li></ul>\n<h3>병합: CD-0410 PlayMode 메모리 증가 고침(O02 · 결정 0516)</h3>\n<ul>\n<li>70297694 · merge_check PASS · 캡처 PlayMode 85분 11GB 원인 = SharedFake·WorldChatSetting.Changed 가 GameApp 붙잡음 · +196MB → +11MB · 다시 찾을 때 CD_MEM_LOG=&lt;폴더&gt;\n</li></ul>\n<h3>병합: CD-0411 판 안 스킬·효과 가독성(O20 · 결정 0517)</h3>\n<ul>\n<li>2f7df98c · merge_check PASS · Cd333 가림 길 22.8%·몬스터 0.100초(배포 뒤 QA 불안정 #222 해결) · 포탄 비행은 빌드에서 눈으로\n</li></ul>\n<h3>병합: CD-0407 0.15.0 기획서(결정 0513)</h3>\n<ul>\n<li>716501a8 · merge_check PASS · 시안 21/21 · 주문 단위 O01~O30 · 사용자 확인 12줄(관제 권장안 붙음) · 링크 https://claude.ai/artifact/3mEKvM9gUdn4zazTHnQJuJ · 빠진 캡처 416장 다시 찍기는 재부팅·정리 뒤\n</li></ul>\n<h3>병합: CD-0412 종족 조합 보너스(O13 · 결정 0518 · 꺼진 채)</h3>\n<ul>\n<li>77fd6773 · merge_check PASS · hash: 39ceaad072b68c5c(파일 추가로 서버 Data 해시 바뀜 → 0.15.0 배포 때 모듈 재배포) · 켜면 챕터 2~5 승률 +18~24%p·섞기−모으기 −3.3%p·첫날 안내 61 → #106 에서 숫자·상한 맞추고 켬\n</li></ul>\n<h3>병합: CD-0414 화면 글자 두 톤 + 약관 동의 버튼(결정 0520)</h3>\n<ul>\n<li>1efa786c · merge_check PASS · 사용자 피드백 12-12(불필요·AI 티 문구 · 시스템 설명/게임 문구 구분 · 약관 창 켬/끔 → 동의 버튼) · 문구 42곳 · 전/후 캡처 6쌍 archive\\shots-cd0414(0.15.0 보고서용) · hash: dbb25b2feb79bbff\n</li></ul>",
+"at": "2026-12-12 10:57",
 "branch": "main"
 },
 {
@@ -55323,7 +55367,7 @@
 }
 ],
 "releasesUrl": "https://github.com/qtdqtd002-coder/coop-defense/releases",
-"sourceAt": "2026-12-12 03:47",
-"generatedAt": "2026-12-12 03:47",
-"digest": "f4dc47a29ae58e7a"
+"sourceAt": "2026-12-12 10:57",
+"generatedAt": "2026-12-12 10:57",
+"digest": "6b8eb65841fe42f7"
 }
