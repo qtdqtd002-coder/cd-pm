@@ -1315,52 +1315,48 @@
 "lane": "통합(main)",
 "session": "",
 "owns": "모든 줄기가 합쳐지는 곳 · 최종 빌드",
-"order": "CD-0417",
-"head": "130b500",
+"order": "CD-0424",
+"head": "cf1db90",
 "commits": [
 {
-"sha": "130b500d5",
-"at": "2026-12-12 15:29",
-"ts": 1797056982,
-"msg": "기록: CD-0417 병합 — devlog 12-12"
+"sha": "cf1db904e",
+"at": "2026-12-12 17:23",
+"ts": 1797063832,
+"msg": "기록: CD-0425 병합 — devlog 12-12"
 },
 {
-"sha": "f4fdb76f2",
-"at": "2026-12-12 15:29",
-"ts": 1797056982,
-"msg": "병합: CD-0417 — 뽑기 무대 채우기(결정 0526) bc2526bd"
+"sha": "59ce6e839",
+"at": "2026-12-12 17:23",
+"ts": 1797063832,
+"msg": "병합: CD-0425 — 로비 대표 영웅·말풍선·잠긴 입구는 다음 것만(결정 0530) 8c103fea"
 },
 {
-"sha": "28e9c1095",
-"at": "2026-12-12 15:19",
-"ts": 1797056383,
-"msg": "기록: CD-0421 병합 — devlog 12-12"
+"sha": "44a0dbcdc",
+"at": "2026-12-12 17:13",
+"ts": 1797063200,
+"msg": "기록: CD-0424 병합 — devlog 12-12"
 },
 {
-"sha": "0928c7c9e",
-"at": "2026-12-12 15:19",
-"ts": 1797056382,
-"msg": "병합: CD-0421 — 맵 칸 두 곳(결정 0527) 4eb6fecb"
+"sha": "34ffb0810",
+"at": "2026-12-12 17:13",
+"ts": 1797063195,
+"msg": "병합: CD-0424 — 영웅 상세 화면 가득·미보유·초월 연출(결정 0529) 8696cd00"
 },
 {
-"sha": "bc2526bd8",
-"at": "2026-12-12 15:12",
-"ts": 1797055964,
-"msg": "병합: origin/main(CD-0422 debdb13b) → cd-0417 — 장부는 main 쪽 + 무대 빛 줄 다시 더함"
+"sha": "8696cd003",
+"at": "2026-12-12 17:02",
+"ts": 1797062576,
+"msg": "CD-0424: 마지막 코드까지 Unity 재확인 · 전후 비교 그림 다시 찍음"
 },
 {
-"sha": "4eb6fecba",
-"at": "2026-12-12 15:09",
-"ts": 1797055775,
-"msg": "CD-0421: 맵 칸 두 곳 — 설원 끝 칸을 안으로 · 화산 칸 색을 길과 다르게 (결정 0527)"
+"sha": "8c103feab",
+"at": "2026-12-12 16:59",
+"ts": 1797062379,
+"msg": "CD-0425: 로비에 대표 영웅 한 명·말풍선, 잠긴 입구는 다음 것만 (결정 0530)"
 }
 ],
-"dirtyCount": 2746,
+"dirtyCount": 2745,
 "dirty": [
-{
-"file": "studio/codex-usage.jsonl",
-"at": "2026-12-12 15:29"
-},
 {
 "file": "art-lab/resource-quality/plan-0150/polish/rows.json",
 "at": "2026-12-12 10:15"
@@ -1388,19 +1384,23 @@
 {
 "file": "art-lab/resource-quality/plan-0150/polish/cmp/G4a-26.jpg",
 "at": "2026-12-12 10:13"
+},
+{
+"file": "art-lab/resource-quality/plan-0150/polish/cmp/G4a-25.jpg",
+"at": "2026-12-12 10:13"
 }
 ],
-"lastEdit": "2026-12-12 15:29",
-"lastEditTs": 1797056995.0867488,
-"lastCommitTs": 1797056982,
+"lastEdit": "2026-12-12 10:15",
+"lastEditTs": 1797038139.6876965,
+"lastCommitTs": 1797063832,
 "unpushed": 0,
 "notInMain": 0,
-"today": 67
+"today": 75
 }
 ],
 "recent": {
 "hours": 24,
-"commits": 82,
+"commits": 70,
 "byOrder": [
 [
 "기타",
@@ -1415,12 +1415,8 @@
 5
 ],
 [
-"CD-0394",
-5
-],
-[
-"CD-0397",
-5
+"CD-0424",
+4
 ],
 [
 "CD-0417",
@@ -1451,8 +1447,8 @@
 3
 ],
 [
-"CD-0400",
-3
+"CD-0425",
+2
 ],
 [
 "CD-0422",
@@ -1499,27 +1495,41 @@
 2
 ],
 [
-"CD-0395",
-2
-],
-[
 "CD-0325",
-1
-],
-[
-"CD-0401",
-1
-],
-[
-"CD-0399",
-1
-],
-[
-"CD-0398",
 1
 ]
 ],
 "latest": [
+{
+"sha": "cf1db904e",
+"at": "2026-12-12 17:23",
+"msg": "기록: CD-0425 병합 — devlog 12-12"
+},
+{
+"sha": "44a0dbcdc",
+"at": "2026-12-12 17:13",
+"msg": "기록: CD-0424 병합 — devlog 12-12"
+},
+{
+"sha": "8696cd003",
+"at": "2026-12-12 17:02",
+"msg": "CD-0424: 마지막 코드까지 Unity 재확인 · 전후 비교 그림 다시 찍음"
+},
+{
+"sha": "8c103feab",
+"at": "2026-12-12 16:59",
+"msg": "CD-0425: 로비에 대표 영웅 한 명·말풍선, 잠긴 입구는 다음 것만 (결정 0530)"
+},
+{
+"sha": "ee52a2233",
+"at": "2026-12-12 16:01",
+"msg": "CD-0424: 영웅 상세 — 틀 없이 무대 가득 · 미보유 표시 · 초월 성공 연출 (결정 0529)"
+},
+{
+"sha": "e2e8553d6",
+"at": "2026-12-12 15:30",
+"msg": "주문 열기: CD-0424 O18 영웅 상세 · CD-0425 O19 로비 대표 영웅 · CD-0426 O17 뽑기 연출 (0.15.0 기획서)"
+},
 {
 "sha": "130b500d5",
 "at": "2026-12-12 15:29",
@@ -1539,36 +1549,6 @@
 "sha": "7895b6694",
 "at": "2026-12-12 14:56",
 "msg": "CD-0417: 무대 빛줄기 가장자리 계단 고침 — 빛을 색에 담은 그림(알파 255) · fx/kuji 고품질 압축"
-},
-{
-"sha": "debdb13b7",
-"at": "2026-12-12 14:48",
-"msg": "기록: CD-0422 병합 — devlog 12-12"
-},
-{
-"sha": "10d0522de",
-"at": "2026-12-12 14:37",
-"msg": "CD-0422: 소리·손맛 마감 — 손맛 지도(feel.json) · 진동 네 순간 · 전용 소리 8개 · 일반 효과음 79개 한 결 (결정 0528)"
-},
-{
-"sha": "87bbfdcd7",
-"at": "2026-12-12 14:33",
-"msg": "CD-0417: 무대 빛 주소 등록 · 부족 알림 자리를 놓을 때마다 다시 고름 · 마감 기록"
-},
-{
-"sha": "9d2de7648",
-"at": "2026-12-12 14:21",
-"msg": "주문 열기: CD-0421 맵 칸 두 곳 · CD-0422 소리·손맛 마감 (0.15.0 전반 검수 F·G)"
-},
-{
-"sha": "08a14e1ad",
-"at": "2026-12-12 12:54",
-"msg": "기록: CD-0419 병합 — devlog 12-12"
-},
-{
-"sha": "314016503",
-"at": "2026-12-12 12:44",
-"msg": "CD-0417: 뽑기 결과 무대 빛 층 · 부족 알림이 무료 칩 위로(결정 0526) — Unity 확인 전"
 }
 ]
 },
@@ -20714,6 +20694,155 @@
 ],
 "phase": "done",
 "builtIn": ""
+},
+{
+"id": "CD-0424",
+"title": "O18 영웅 상세 — 화면 가득·미보유·초월 연출",
+"branch": "main",
+"updated": "2026-12-12 17:03",
+"files": [
+"00-order.md",
+"10-spec.md",
+"90-close.md",
+"shots"
+],
+"milestone": "M7",
+"stage": "마감",
+"route": "fast",
+"risk": "mid",
+"teams": "client, art",
+"opened": "2026-12-12",
+"closed": "",
+"stageRaw": "마감",
+"stageBad": false,
+"goal": "<p>영웅 상세에서 캐릭터가 주인공으로 보이게 한다. 그림이 무대를 가득 쓰고, 상태(미보유·초월 성공·+10·재화 부족)는 그 위에 얹는다. 결정 0529.</p>",
+"goalShort": "영웅 상세에서 캐릭터가 주인공으로 보이게 한다.",
+"tasks": [
+{
+"id": "1",
+"key": "CD-0424/1",
+"team": "client",
+"title": "look.json heroDetail 블록과 읽기",
+"output": "View/HeroDetailLook.cs · LookData.HeroDetail()",
+"status": "done",
+"why": "주문 마감"
+},
+{
+"id": "2",
+"key": "CD-0424/2",
+"team": "client",
+"title": "틀 없는 무대 · SD 옆 비켜서기 · 머리 위 여백",
+"output": "UI/CharacterScreen.cs",
+"status": "done",
+"why": "주문 마감"
+},
+{
+"id": "3",
+"key": "CD-0424/3",
+"team": "client",
+"title": "«미보유» 표시 · 초월 결과 글자 · +10 반짝임 · 부족 숫자 색",
+"output": "UI/CharacterScreen.Moment.cs",
+"status": "done",
+"why": "주문 마감"
+},
+{
+"id": "4",
+"key": "CD-0424/4",
+"team": "planning",
+"title": "화면 글자 2줄 · 칸 설명 · 검사기",
+"output": "Data/ui_text.json · tools/workbench/fields/look.json · tools/validate_data.py",
+"status": "done",
+"why": "주문 마감"
+}
+],
+"phase": "done",
+"builtIn": ""
+},
+{
+"id": "CD-0425",
+"title": "O19 로비 대표 영웅·말풍선·첫 로비 자물쇠 벽",
+"branch": "main",
+"updated": "2026-12-12 17:13",
+"files": [
+"00-order.md",
+"10-spec.md",
+"90-close.md"
+],
+"milestone": "M7",
+"stage": "마감",
+"route": "fast",
+"risk": "mid",
+"teams": "client, art",
+"opened": "2026-12-12",
+"closed": "",
+"stageRaw": "마감",
+"stageBad": false,
+"goal": "<p>0.15.0 기획서 O19(I3c · C18). 전반 폴리싱 검수(<code>polish-audit.md</code> §4)의 로비 지적 9건을 묶어 고친다.</p>\n<ol>\n<li><strong>대표 영웅</strong> — 로비 무대에 SD 다섯(키 120px 안팎)이 서 있어 주인공이 없었다. 가진 영웅 한 명의 일러스트를 크게 세운다.\n</li>\n<li><strong>말풍선</strong> — 대표 영웅을 누르면 한 줄을 말한다(누를 때마다 다음 줄).\n</li>\n<li><strong>자물쇠 벽</strong> — 새 계정 로비는 잠긴 입구·탭 9~11곳이 모두 자물쇠를 달고 있었다. 다음에 열릴 것만 보이고 나머지는 치운다.\n</li></ol>",
+"goalShort": "0.15.0 기획서 O19(I3c · C18).",
+"tasks": [
+{
+"id": "1",
+"key": "CD-0425/1",
+"team": "client",
+"title": "대표 영웅 부품 · 무대 연결",
+"output": "UI/LobbyLead.cs · UI/LobbyStage.cs · UI/LobbyScreen.Stage.cs · UI/LobbyTabs.cs(LobbyLayout)",
+"status": "done",
+"why": "주문 마감"
+},
+{
+"id": "2",
+"key": "CD-0425/2",
+"team": "client",
+"title": "잠긴 입구 규칙",
+"output": "UI/LobbyScreen.Wall.cs · UI/LobbyScreen.cs 의 SetEntranceLock 부르는 곳 · UI/LobbyKit.cs",
+"status": "done",
+"why": "주문 마감"
+},
+{
+"id": "3",
+"key": "CD-0425/3",
+"team": "planning",
+"title": "자리 값 · 대사",
+"output": "Data/lobby.json · Data/ui_text.json · tools/text_style.json · tools/validate_data.py",
+"status": "done",
+"why": "주문 마감"
+},
+{
+"id": "4",
+"key": "CD-0425/4",
+"team": "client",
+"title": "시험",
+"output": "Cd425LobbyLeadEditModeTests · Cd425LobbyLeadTests · 옛 시험 맞추기",
+"status": "done",
+"why": "주문 마감"
+}
+],
+"phase": "done",
+"builtIn": ""
+},
+{
+"id": "CD-0426",
+"title": "O17 뽑기 연출 — 등급 예고·10카드·A상",
+"branch": "main",
+"updated": "2026-12-12 15:30",
+"files": [
+"00-order.md",
+"10-spec.md"
+],
+"milestone": "M7",
+"stage": "접수",
+"route": "fast",
+"risk": "mid",
+"teams": "client, art",
+"opened": "2026-12-12",
+"closed": "",
+"stageRaw": "접수",
+"stageBad": false,
+"goal": "",
+"goalShort": "",
+"tasks": [],
+"phase": "new",
+"builtIn": ""
 }
 ],
 "intake": {
@@ -27324,6 +27453,28 @@
 "date": "2026-12-12",
 "by": "",
 "html": "<ol>\n<li><strong>손맛 지도 <code>Data/feel.json</code>(새 파일, 화면 전용).</strong> Core·서버는 읽지 않는다. <code>look.json</code> 에 넣지 않은 까닭: 다른 주문이 같은 파일을 쓰고 있었고, 진동·소리는 생김새와 다른 묶음이다.\n<ul>\n<li><code>haptics.moments.&lt;순간&gt;</code>: <code>tap</code>(buzz · thud · click · tick · rise) · <code>strength</code> · <code>gap</code>(같은 순간이 다시 나기까지) · <code>levels</code>(단계에 따라 갈리는 순간).\n</li>\n<li>순간 이름은 코드의 <code>FeelMoments</code> 가 아는 것만 쓴다. 검사기와 EditMode 시험이 둘을 맞춘다.\n</li>\n<li>줄을 지우면 그 진동만 꺼진다. 파일이 없으면 진동 없이 옛 소리 그대로다.\n</li>\n<li>설정 «진동» 을 끄면 전부 꺼진다(<code>Haptics.Moment</code> 가 맨 먼저 본다).\n</li></ul>\n</li>\n<li><strong>진동이 나는 순간.</strong>\n<ul>\n<li>옮긴 것(그대로 긴 진동): 보스 등장 · 목숨 잃음 · 패배.\n</li>\n<li>더한 것: 합성 3단계(또렷한 한 번) · 4단계 이상(묵직한 한 번) · 내 4단계 스킬(또렷, 1.5초 안에 다시 안 남) · 내 전설 스킬(묵직, 0.8초) · 초월 성공(묵직) · 보상 받기(또렷, 약하게).\n</li>\n<li>스킬은 <strong>내 영웅 것만</strong> 울린다(협동에서 남의 스킬로 내 폰이 울리지 않게).\n</li>\n<li>뽑기 화면의 8곳은 이번에 옮기지 않았다(그 파일을 다른 주문이 고치는 중). 다음에 옮긴다.\n</li></ul>\n</li>\n<li><strong>전용 소리도 같은 지도에.</strong> <code>sounds.transcend_success</code> · <code>transcend_fail</code> · <code>stageSkill.&lt;스킬 등급&gt;</code>(<code>{race}</code> 틀).\n<ul>\n<li>파일이 없으면 옛 소리로 돌아간다(초월 = <code>awaken</code>·<code>ui_deny</code>, 스킬 = <code>look.json</code> 소리 겹).\n</li>\n<li>전설 스킬음은 <code>look.json races.*.legend</code> 그대로다.\n</li></ul>\n</li>\n<li><strong>새 소리 8개는 가진 원본으로 만든다</strong>(합성음·새로 받는 파일 없음, <code>art/tools/audio_cd422.py build</code>).\n<ul>\n<li>초월 성공: 종 세 음이 위로 + 낮은 받침 + 유리 반짝임(1.5초).\n</li>\n<li>초월 실패: 유리 금 + 가라앉는 판 소리(0.8초).\n</li>\n<li>4단계 스킬 6종: 그 종족 평타를 낮춰 무겁게 + 변주 한 번 더 + 여섯 종족 공통 받침·맑은 울림(0.55초). 평타보다 크고 길며 전설 명중음보다 작고 짧다.\n</li></ul>\n</li>\n<li><strong>일반 효과음 79개는 «한 결» 규칙으로 다듬는다</strong>(<code>audio_cd422.py master</code> · 규칙 검사 <code>check</code>).\n<ul>\n<li>형식 44.1kHz 모노 16bit · 30Hz 아래 걷기 · 날카로운 소리(8kHz 위 30% 초과)는 7kHz 위 -3dB · 첫 샘플이 크면 1ms 올림 · 꺼진 뒤 무음 자르기 · 끝이 들리면 내림 · 꼭짓점 -1dB 이하.\n</li>\n<li><strong>평균 크기는 가공 전과 같게 되돌린다.</strong> 묶음별 음량 띠(결정 0068)와 코드 음량을 다시 맞추지 않아도 된다.\n</li>\n<li>전설 스킬음 12개는 CD-0373 이 따로 맞춰서 건드리지 않는다.\n</li>\n<li>가공 전 파일은 <code>art/source/audio-pre-cd422/</code> 에 둔다.\n</li></ul>\n</li></ol>",
+"branch": "main",
+"dirty": false
+},
+{
+"id": "0529",
+"title": "영웅 상세는 틀 없이 그림이 무대를 가득 쓰고, 상태는 그 위에 얹는다",
+"status": "",
+"kind": "confirmed",
+"date": "2026-12-12 · 주문 CD-0424",
+"by": "",
+"html": "<ol>\n<li><strong>1~4단계 영웅도 등급색 틀 없이 무대를 가득 쓴다.</strong> 초월 영웅과 같은 배치(발은 정보 칸 윗선, 머리 위는 이름 줄)다. 등급은 이름 위 꺾쇠·무대 색이 말한다. <code>look.json</code> <code>heroDetail.frame</code> false. 머리 위 여백은 <code>heroTopRoom</code>(이름 줄과 뿔·창 끝이 겹치지 않게).\n</li>\n<li><strong>구석 SD(결정 0498)의 자리는 그대로 두고, 큰 그림이 반대쪽으로 비켜선다</strong>(<code>sdFigureShift</code>). SD 가 없는 화면(잠긴 초월 영웅)은 가운데다.\n</li>\n<li><strong>가지지 못한 상태는 무대에 «미보유» 표시로 말한다</strong>(<code>notOwned.badge</code>). 지금 실제로 보이는 곳은 아직 열지 못한 초월 영웅이다 — 1~4단계 24명은 처음부터 보유(<code>heroes.json startOwned</code>, CD-0076). 얻는 길은 그 화면의 «N-N 클리어» 줄이 맡는다.\n</li>\n<li><strong>초월 성공은 무대에서 말한다.</strong> «초월 +n» 과 이번 단계가 준 것(«공격력 +6%»)이 그림 위에 잠깐 뜨고 빛살이 돈다. +10 에 닿으면 «초월 완료» 와 꽃가루, 그 뒤로 그림 둘레가 계속 반짝인다(«높음» 품질만). 소리·진동은 CD-0422 <code>transcend_success</code> 그대로다. 화면은 이미 새 상태라 그 동안에도 눌린다.\n</li>\n<li><strong>회색 키 위 부족 숫자는 읽히는 빨강</strong>(결정 0523 의 <code>priceShort.wordOnDark</code>)으로 칠한다. 영웅 상세만 옛 빨강(#FF4E42, 회색 위 대비 약 2)을 쓰고 있었다.\n</li>\n<li><strong>«필요 n» 알약은 뺀다</strong>(<code>needPill</code> false). 같은 숫자가 [레벨 업] 키 안에 있다(중복 글자 금지 — 결정 0062).\n</li></ol>",
+"branch": "main",
+"dirty": false
+},
+{
+"id": "0530",
+"title": "로비에는 대표 영웅 한 명이 서고, 잠긴 입구는 다음에 열릴 것만 보인다",
+"status": "",
+"kind": "confirmed",
+"date": "2026-12-12",
+"by": "",
+"html": "<ol>\n<li><strong>대표 영웅</strong>: 가진 영웅 한 명의 일러스트(카탈로그에 있는 768×1024, 새 그림 없음)를 무대 가운데에 세운다. 높이 680 · 발 852 · 폭 상한 640(1080 폭 기준, <code>lobby.json</code> <code>layout.stage.lead</code>).\n</li>\n<li><strong>누가 서나</strong>: 이 기기에서 고른 영웅 → 계정 대표(기본값이 아니고 가지고 있을 때) → 가진 영웅 중 가장 좋은 영웅.\n</li>\n<li><strong>바꾸기</strong>: 둥근 키가 가진 영웅을 차례로 돈다. 1~4단계 영웅은 기존 명령 <code>profile.rep</code> 로 계정 대표도 바꾼다. 초월 영웅은 그 명령이 받지 않아 이 기기 설정에만 둔다. 세이브 형식과 서버 명령은 바꾸지 않는다.\n</li>\n<li><strong>말풍선</strong>: 영웅을 누를 때만 한 줄(4초). 글은 <code>ui_text.json</code> <code>lobby.lead.*</code>, 줄 목록은 <code>lobby.json</code>(영웅 → 종족 → 공통). 초월 영웅은 종족 줄을 쓰지 않는다(다른 인물이다). 말투는 docs/19 «대사»(반말 구어, 게임 정보 없음)이고 <code>tools/text_style.json</code> <code>voices.dialog</code> 에 올렸다.\n</li>\n<li><strong>잠긴 입구</strong>: 잠긴 레일 입구 가운데 가장 먼저 열릴 스테이지의 것만 자물쇠와 여는 스테이지(«1-2»)를 달고 보인다. 나머지는 투명하게 치우고 누름을 받지 않는다. 자리는 옮기지 않는다. 아래 탭은 흐린 그림만 남고 자물쇠는 다음에 열릴 탭에만 단다.\n</li>\n<li><strong>그대로인 것</strong>: 여는 순서(<code>tutorial.json</code>) · 잠긴 탭을 누르면 나오는 안내 글 · 열림 연출 · 튜토리얼 자리 이름. 방금 열린 기능은 연출을 위해 잡아 두는 동안에도 보인다. 여는 스테이지가 없는 기능(꺼 둔 기능 · «곧 열려요»)은 전처럼 보인다.\n</li></ol>",
 "branch": "main",
 "dirty": false
 }
@@ -55398,8 +55549,8 @@
 {
 "file": "2026-12-12.md",
 "title": "2026-12-12",
-"html": "<h3>병합: CD-0406 배경음악 8곡(#159 · 결정 0512)</h3>\n<ul>\n<li>3cdc4070 · merge_check PASS · OpenGameArt CC0 8곡(사용자 허락 12-11 «배경음악도 허락할게») · 앱 +10.1MB · 0.15.0 묶음 · 확인 필요: 곡별 음량(−18 LUFS 맞춤) 귀로 듣기\n</li></ul>\n<h3>병합: CD-0409 0.14.1 후보(결정 0515)</h3>\n<ul>\n<li>d4eda983 · merge_check PASS · EditMode 49/49 · PlayMode 7·캡처 5/5(줄기) · 시즌 패스 구매 창·협동 HUD 캡처는 빌드 QA 몫\n</li></ul>\n<h3>병합: CD-0408 전설 폴리싱 시안(결정 0514)</h3>\n<ul>\n<li>67f05540 · merge_check PASS · 게임 파일 0 · Codex 18회 · 실피나 FX 바람 나선·손 사이 구슬(뒤 층 밝은 면 52% WARN → 확정 때 1회 고치기) · 베르밀리아 연꽃 왕관 후광·바닥 고리 발밑 · 사용자 확인: 칭호·금장식·노출\n</li></ul>\n<h3>병합: CD-0410 PlayMode 메모리 증가 고침(O02 · 결정 0516)</h3>\n<ul>\n<li>70297694 · merge_check PASS · 캡처 PlayMode 85분 11GB 원인 = SharedFake·WorldChatSetting.Changed 가 GameApp 붙잡음 · +196MB → +11MB · 다시 찾을 때 CD_MEM_LOG=&lt;폴더&gt;\n</li></ul>\n<h3>병합: CD-0411 판 안 스킬·효과 가독성(O20 · 결정 0517)</h3>\n<ul>\n<li>2f7df98c · merge_check PASS · Cd333 가림 길 22.8%·몬스터 0.100초(배포 뒤 QA 불안정 #222 해결) · 포탄 비행은 빌드에서 눈으로\n</li></ul>\n<h3>병합: CD-0407 0.15.0 기획서(결정 0513)</h3>\n<ul>\n<li>716501a8 · merge_check PASS · 시안 21/21 · 주문 단위 O01~O30 · 사용자 확인 12줄(관제 권장안 붙음) · 링크 https://claude.ai/artifact/3mEKvM9gUdn4zazTHnQJuJ · 빠진 캡처 416장 다시 찍기는 재부팅·정리 뒤\n</li></ul>\n<h3>병합: CD-0412 종족 조합 보너스(O13 · 결정 0518 · 꺼진 채)</h3>\n<ul>\n<li>77fd6773 · merge_check PASS · hash: 39ceaad072b68c5c(파일 추가로 서버 Data 해시 바뀜 → 0.15.0 배포 때 모듈 재배포) · 켜면 챕터 2~5 승률 +18~24%p·섞기−모으기 −3.3%p·첫날 안내 61 → #106 에서 숫자·상한 맞추고 켬\n</li></ul>\n<h3>병합: CD-0414 화면 글자 두 톤 + 약관 동의 버튼(결정 0520)</h3>\n<ul>\n<li>1efa786c · merge_check PASS · 사용자 피드백 12-12(불필요·AI 티 문구 · 시스템 설명/게임 문구 구분 · 약관 창 켬/끔 → 동의 버튼) · 문구 42곳 · 전/후 캡처 6쌍 archive\\shots-cd0414(0.15.0 보고서용) · hash: dbb25b2feb79bbff\n</li></ul>\n<h3>병합: CD-0413 숫자·긴 글 잘림 전수(결정 0519)</h3>\n<ul>\n<li>750a6c96 · merge_check PASS · 사용자 피드백 12-12 «숫자가 길어지면 텍스트가 잘림» · 감사 잘림 28→0 · 전/후 캡처 8쌍 archive\\shots-0.15.0-cd0413(0.15.0 보고서용) · 후속 후보: 피해 숫자 1000 이상 문자열 할당 · hash: dbb25b2feb79bbff\n</li></ul>\n<h3>병합: CD-0418 잠긴 키·부족 표식(결정 0523)</h3>\n<ul>\n<li>397108fb · merge_check PASS · 폴리싱 검수 퇴보 핵심 ①(부족·못 함을 빨간 «!»·살아 있는 키로) 되돌림 · 상태 표식 규칙 docs/20 §13 + 검사 · 전/후 캡처 archive\\shots-cd0418 · 남음 G4c-23 상점 탭 레드닷 확인 못 함 · hash: dbb25b2feb79bbff\n</li></ul>\n<h3>병합: CD-0420 로비·소셜 알림과 띠 자리(결정 0524)</h3>\n<ul>\n<li>f78f3543 · merge_check PASS · 폴리싱 검수 퇴보 핵심 ②(알림·띠가 다른 것을 가림) 되돌림 · 전/후 캡처 archive\\shots-cd0420-after · 남은 E 4개(상세 SD 겹침·출석 14일 칸·목록 칭호 줄 — 사용자 선택) 후속 · hash: dbb25b2feb79bbff\n</li></ul>\n<h3>병합: CD-0416 인게임 FX 전반 퀄리티(결정 0522)</h3>\n<ul>\n<li>b79d10d9 · merge_check PASS · 사용자 «이펙트 퀄리티 · 크기가 아니라 퀄리티 · 인게임 전반 FX» · CD-0346 스티커 → 빛+가는 선 · 비교판 _design 5장 · 게임 안 hit·summon·4단계 캡처는 RAM 부족으로 못 찍음 → 빌드 QA · hash: dbb25b2feb79bbff\n</li></ul>\n<h3>병합: CD-0419 카드 고르기 창 꾸미기(결정 0525)</h3>\n<ul>\n<li>f0bab93a · merge_check PASS · 글자뿐이던 카드에 갈래 색 판 + 표식 · 전/후 archive\\shots-cd0419 · 사용자 확인: 표식 8장 확정 · «알뜰한 회수» 표식 읽힘 · 협동 덧말 뺌 · hash: dbb25b2feb79bbff\n</li></ul>\n<h3>병합: CD-0422 소리·손맛 마감(결정 0528)</h3>\n<ul>\n<li>10d0522d · merge_check PASS · 폴리싱 검수 주문 G — 손맛 지도 Data/feel.json(새 파일) · 진동 네 순간(합성 3단계↑·내 4단계/전설 스킬·초월 성공·보상 받기) · 전용 소리 8개(초월 성공/실패 · sk4_&lt;종족&gt; 6) · 일반 효과음 79개 결 맞춤(가진 CC0 원본 가공, 새로 받은 파일 없음) · 귀로 듣지 못함 → 폰 확인 다섯 순간은 빌드 QA · 후속: 뽑기 화면 진동 8곳을 지도로(cd-0417 병합 뒤) · hash: dbb25b2feb79bbff\n</li></ul>\n<h3>병합: CD-0421 맵 칸 두 곳(결정 0527)</h3>\n<ul>\n<li>4eb6fecb · merge_check PASS · 폴리싱 검수 주문 F — 설원(gate_05) 양 끝 칸을 안쪽으로(모든 칸이 열 1~6 · 소환 칸 24 그대로 · «출구 지킴» 8→6 은 밸런스 때 볼 것) · 화산(gate_06) 진지 색 #C1AB8F→#8DA6BF(칸·길 색 차 2.1→26.3) · 그림 새로 안 만듦 · 후 캡처 archive\\shots-cd0421-after · 후속 후보: gate_03·04·07·협동의 끝 열 칸 · hash: a56f0cec59c7e6d7(maps.json 바뀜 — 모듈 재배포 대상)\n</li></ul>\n<h3>병합: CD-0417 뽑기 무대 채우기(결정 0526)</h3>\n<ul>\n<li>bc2526bd · merge_check PASS · 폴리싱 검수 주문 B — 결과 바탕 위 무대 빛 층(fx/kuji/stage_light · 값은 look.json kujiJackpot.stage) · «쿠지 티켓이 부족해요» 알림이 무료 칩을 덮지 않게 · 빛줄기 가장자리 계단은 관제가 돌려보내 고침(검정 바탕 그림 + 뽑기 빛 4장 고품질 압축) · 전/후 비교판 _design 4장 · 후 캡처 archive\\shots-cd0417 · 빌드 QA: 기기에서 빛 가장자리 · «잔여 제비» 꼬리표 옅음 · 후속(O17 에): 무료 칩 한 줄 · 뽑기 진동 8곳을 feel.json 으로\n</li></ul>",
-"at": "2026-12-12 15:29",
+"html": "<h3>병합: CD-0406 배경음악 8곡(#159 · 결정 0512)</h3>\n<ul>\n<li>3cdc4070 · merge_check PASS · OpenGameArt CC0 8곡(사용자 허락 12-11 «배경음악도 허락할게») · 앱 +10.1MB · 0.15.0 묶음 · 확인 필요: 곡별 음량(−18 LUFS 맞춤) 귀로 듣기\n</li></ul>\n<h3>병합: CD-0409 0.14.1 후보(결정 0515)</h3>\n<ul>\n<li>d4eda983 · merge_check PASS · EditMode 49/49 · PlayMode 7·캡처 5/5(줄기) · 시즌 패스 구매 창·협동 HUD 캡처는 빌드 QA 몫\n</li></ul>\n<h3>병합: CD-0408 전설 폴리싱 시안(결정 0514)</h3>\n<ul>\n<li>67f05540 · merge_check PASS · 게임 파일 0 · Codex 18회 · 실피나 FX 바람 나선·손 사이 구슬(뒤 층 밝은 면 52% WARN → 확정 때 1회 고치기) · 베르밀리아 연꽃 왕관 후광·바닥 고리 발밑 · 사용자 확인: 칭호·금장식·노출\n</li></ul>\n<h3>병합: CD-0410 PlayMode 메모리 증가 고침(O02 · 결정 0516)</h3>\n<ul>\n<li>70297694 · merge_check PASS · 캡처 PlayMode 85분 11GB 원인 = SharedFake·WorldChatSetting.Changed 가 GameApp 붙잡음 · +196MB → +11MB · 다시 찾을 때 CD_MEM_LOG=&lt;폴더&gt;\n</li></ul>\n<h3>병합: CD-0411 판 안 스킬·효과 가독성(O20 · 결정 0517)</h3>\n<ul>\n<li>2f7df98c · merge_check PASS · Cd333 가림 길 22.8%·몬스터 0.100초(배포 뒤 QA 불안정 #222 해결) · 포탄 비행은 빌드에서 눈으로\n</li></ul>\n<h3>병합: CD-0407 0.15.0 기획서(결정 0513)</h3>\n<ul>\n<li>716501a8 · merge_check PASS · 시안 21/21 · 주문 단위 O01~O30 · 사용자 확인 12줄(관제 권장안 붙음) · 링크 https://claude.ai/artifact/3mEKvM9gUdn4zazTHnQJuJ · 빠진 캡처 416장 다시 찍기는 재부팅·정리 뒤\n</li></ul>\n<h3>병합: CD-0412 종족 조합 보너스(O13 · 결정 0518 · 꺼진 채)</h3>\n<ul>\n<li>77fd6773 · merge_check PASS · hash: 39ceaad072b68c5c(파일 추가로 서버 Data 해시 바뀜 → 0.15.0 배포 때 모듈 재배포) · 켜면 챕터 2~5 승률 +18~24%p·섞기−모으기 −3.3%p·첫날 안내 61 → #106 에서 숫자·상한 맞추고 켬\n</li></ul>\n<h3>병합: CD-0414 화면 글자 두 톤 + 약관 동의 버튼(결정 0520)</h3>\n<ul>\n<li>1efa786c · merge_check PASS · 사용자 피드백 12-12(불필요·AI 티 문구 · 시스템 설명/게임 문구 구분 · 약관 창 켬/끔 → 동의 버튼) · 문구 42곳 · 전/후 캡처 6쌍 archive\\shots-cd0414(0.15.0 보고서용) · hash: dbb25b2feb79bbff\n</li></ul>\n<h3>병합: CD-0413 숫자·긴 글 잘림 전수(결정 0519)</h3>\n<ul>\n<li>750a6c96 · merge_check PASS · 사용자 피드백 12-12 «숫자가 길어지면 텍스트가 잘림» · 감사 잘림 28→0 · 전/후 캡처 8쌍 archive\\shots-0.15.0-cd0413(0.15.0 보고서용) · 후속 후보: 피해 숫자 1000 이상 문자열 할당 · hash: dbb25b2feb79bbff\n</li></ul>\n<h3>병합: CD-0418 잠긴 키·부족 표식(결정 0523)</h3>\n<ul>\n<li>397108fb · merge_check PASS · 폴리싱 검수 퇴보 핵심 ①(부족·못 함을 빨간 «!»·살아 있는 키로) 되돌림 · 상태 표식 규칙 docs/20 §13 + 검사 · 전/후 캡처 archive\\shots-cd0418 · 남음 G4c-23 상점 탭 레드닷 확인 못 함 · hash: dbb25b2feb79bbff\n</li></ul>\n<h3>병합: CD-0420 로비·소셜 알림과 띠 자리(결정 0524)</h3>\n<ul>\n<li>f78f3543 · merge_check PASS · 폴리싱 검수 퇴보 핵심 ②(알림·띠가 다른 것을 가림) 되돌림 · 전/후 캡처 archive\\shots-cd0420-after · 남은 E 4개(상세 SD 겹침·출석 14일 칸·목록 칭호 줄 — 사용자 선택) 후속 · hash: dbb25b2feb79bbff\n</li></ul>\n<h3>병합: CD-0416 인게임 FX 전반 퀄리티(결정 0522)</h3>\n<ul>\n<li>b79d10d9 · merge_check PASS · 사용자 «이펙트 퀄리티 · 크기가 아니라 퀄리티 · 인게임 전반 FX» · CD-0346 스티커 → 빛+가는 선 · 비교판 _design 5장 · 게임 안 hit·summon·4단계 캡처는 RAM 부족으로 못 찍음 → 빌드 QA · hash: dbb25b2feb79bbff\n</li></ul>\n<h3>병합: CD-0419 카드 고르기 창 꾸미기(결정 0525)</h3>\n<ul>\n<li>f0bab93a · merge_check PASS · 글자뿐이던 카드에 갈래 색 판 + 표식 · 전/후 archive\\shots-cd0419 · 사용자 확인: 표식 8장 확정 · «알뜰한 회수» 표식 읽힘 · 협동 덧말 뺌 · hash: dbb25b2feb79bbff\n</li></ul>\n<h3>병합: CD-0422 소리·손맛 마감(결정 0528)</h3>\n<ul>\n<li>10d0522d · merge_check PASS · 폴리싱 검수 주문 G — 손맛 지도 Data/feel.json(새 파일) · 진동 네 순간(합성 3단계↑·내 4단계/전설 스킬·초월 성공·보상 받기) · 전용 소리 8개(초월 성공/실패 · sk4_&lt;종족&gt; 6) · 일반 효과음 79개 결 맞춤(가진 CC0 원본 가공, 새로 받은 파일 없음) · 귀로 듣지 못함 → 폰 확인 다섯 순간은 빌드 QA · 후속: 뽑기 화면 진동 8곳을 지도로(cd-0417 병합 뒤) · hash: dbb25b2feb79bbff\n</li></ul>\n<h3>병합: CD-0421 맵 칸 두 곳(결정 0527)</h3>\n<ul>\n<li>4eb6fecb · merge_check PASS · 폴리싱 검수 주문 F — 설원(gate_05) 양 끝 칸을 안쪽으로(모든 칸이 열 1~6 · 소환 칸 24 그대로 · «출구 지킴» 8→6 은 밸런스 때 볼 것) · 화산(gate_06) 진지 색 #C1AB8F→#8DA6BF(칸·길 색 차 2.1→26.3) · 그림 새로 안 만듦 · 후 캡처 archive\\shots-cd0421-after · 후속 후보: gate_03·04·07·협동의 끝 열 칸 · hash: a56f0cec59c7e6d7(maps.json 바뀜 — 모듈 재배포 대상)\n</li></ul>\n<h3>병합: CD-0417 뽑기 무대 채우기(결정 0526)</h3>\n<ul>\n<li>bc2526bd · merge_check PASS · 폴리싱 검수 주문 B — 결과 바탕 위 무대 빛 층(fx/kuji/stage_light · 값은 look.json kujiJackpot.stage) · «쿠지 티켓이 부족해요» 알림이 무료 칩을 덮지 않게 · 빛줄기 가장자리 계단은 관제가 돌려보내 고침(검정 바탕 그림 + 뽑기 빛 4장 고품질 압축) · 전/후 비교판 _design 4장 · 후 캡처 archive\\shots-cd0417 · 빌드 QA: 기기에서 빛 가장자리 · «잔여 제비» 꼬리표 옅음 · 후속(O17 에): 무료 칩 한 줄 · 뽑기 진동 8곳을 feel.json 으로\n</li></ul>\n<h3>병합: CD-0424 영웅 상세 화면 가득(결정 0529)</h3>\n<ul>\n<li>8696cd00 · merge_check PASS · 0.15.0 기획서 O18 — 1~4단계 등급색 틀을 걷고 일러스트가 무대 가득 · 잠긴 초월 영웅 «미보유» · 초월 성공/+10 «초월 완료» 글자·꽃가루 · 부족 숫자 빨강 · «필요 n» 알약 뺌 · 값은 look.json heroDetail · EditMode 40/40 · 전/후 비교 18장(주문 폴더 shots) · 관제가 돌려보낸 것: 마지막 코드 미컴파일 → Unity 확인 · 초월 글자 뒤 네모 띠 → 지움 · 사용자 확인: 등급색 틀 끔 · 알약 뺌 · +10 그림 자체는 O14·O15 · hash: a56f0cec59c7e6d7\n</li></ul>\n<h3>병합: CD-0425 로비 대표 영웅(결정 0530)</h3>\n<ul>\n<li>8c103fea · merge_check PASS · 0.15.0 기획서 O19 — 로비 가운데 SD 다섯 → 대표 영웅 한 명 + 말풍선 + 바꾸기 키(계정 대표 profile.rep) · 새 계정 첫 로비는 잠긴 입구 중 다음 것만 · EditMode 105/105 · 로비 PlayMode 통과 · 후 캡처 archive\\shots-cd0425-after(관제가 2장 직접 봄) · 세이브·서버 변화 없음 · 새 그림 0 · 빌드 QA: 안내 따라가기 봇이 1-4 를 176번 연속 져서 1-4 뒤 안내 미확인(main 과 비교 안 함) · 사용자 확인: 대표 한 명(lobby.json layout.stage.mode \"five\" 로 되돌림) · 초월 영웅 대표는 기기에만 · 치운 입구 자리 비어 있음 · hash: a56f0cec59c7e6d7\n</li></ul>",
+"at": "2026-12-12 17:23",
 "branch": "main"
 },
 {
@@ -55928,7 +56079,7 @@
 }
 ],
 "releasesUrl": "https://github.com/qtdqtd002-coder/coop-defense/releases",
-"sourceAt": "2026-12-12 15:29",
-"generatedAt": "2026-12-12 15:30",
-"digest": "8e517c7e4fd051b1"
+"sourceAt": "2026-12-12 17:23",
+"generatedAt": "2026-12-12 17:24",
+"digest": "1c2623fc0705c921"
 }
